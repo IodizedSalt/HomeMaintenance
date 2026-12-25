@@ -46,29 +46,43 @@ router.get("/dinner", function (req, res) {
         }
     );
 });
-
-// specific recipe new page
+// Specific recipe new page
 router.get("/dinner/recipe/:title", function (req, res) {
 
-    const recipeFile = req.params.title.toLowerCase() + ".json";
+    const recipeFile = req.params.title
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "") // Remove accents
+        .replace(/['’]/g, "")            // Remove apostrophes
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "_")     // Replace spaces and punctuation
+        .replace(/^_+|_+$/g, "")         // Remove leading/trailing underscores
+        + ".json";
 
     const recipePath = path.join(
         __dirname,
         "data/dinner/recipes",
         recipeFile
     );
-    console.log(recipePath)
+
+    console.log("Loading recipe:", recipeFile);
+
     if (!fs.existsSync(recipePath)) {
         return res.status(404).send("Recipe not found");
     }
 
+    let recipeData;
 
-    const recipeData = JSON.parse(
-        fs.readFileSync(recipePath, "utf8")
-    );
+    try {
+        recipeData = JSON.parse(
+            fs.readFileSync(recipePath, "utf8")
+        );
+    } catch (err) {
+        console.error("Could not parse recipe:", recipePath, err);
+        return res.status(500).send("Could not load recipe");
+    }
+
     const recipeTitle = Object.keys(recipeData)[0];
     const recipe = recipeData[recipeTitle];
-
 
     res.render(
         path.join(__dirname, "html/dinner/recipe_overview.ejs"),
