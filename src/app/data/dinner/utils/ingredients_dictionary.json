@@ -1,35 +1,184 @@
 {
-    "generated_at": "2026-12-25T10:38:10.820Z",
-    "recipe_count": 3,
-    "ingredient_count": 39,
+    "generated_at": "2026-12-25T11:13:09.235Z",
+    "recipe_count": 7,
+    "ingredient_count": 68,
     "ingredients": [
         {
             "id": "olive_oil",
             "label": "Olive Oil",
-            "count": 3,
+            "count": 7,
             "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Confit Leeks with Puy Lentils and Leek Cream",
                 "Mejadra",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Tabbouleh"
+            ]
+        },
+        {
+            "id": "black_pepper",
+            "label": "Black Pepper",
+            "count": 5,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "garlic",
+            "label": "Garlic",
+            "count": 5,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
             "id": "onion",
             "label": "Onion",
-            "count": 3,
+            "count": 5,
             "recipes": [
                 "Mejadra",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Tabbouleh"
             ]
         },
         {
             "id": "parsley",
             "label": "Parsley",
+            "count": 5,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Tabbouleh"
+            ]
+        },
+        {
+            "id": "salt",
+            "label": "Salt",
+            "count": 5,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "cinnamon",
+            "label": "Cinnamon",
+            "count": 3,
+            "recipes": [
+                "Mejadra",
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "flour",
+            "label": "Flour",
+            "count": 3,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Mejadra",
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "lemon",
+            "label": "Lemon",
+            "count": 3,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Tabbouleh"
+            ]
+        },
+        {
+            "id": "sugar",
+            "label": "Sugar",
+            "count": 3,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Mejadra",
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "tomato",
+            "label": "Tomato",
+            "count": 3,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Parmigiana Pie with Tomato Sauce",
+                "Tabbouleh"
+            ]
+        },
+        {
+            "id": "coriander",
+            "label": "Coriander",
+            "count": 2,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "dill",
+            "label": "Dill",
+            "count": 2,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "ginger",
+            "label": "Ginger",
             "count": 2,
             "recipes": [
                 "One pot chickpeas with carrots, dates and marinated feta",
-                "Tabbouleh"
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "milk",
+            "label": "Milk",
+            "count": 2,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "pecorino",
+            "label": "Pecorino",
+            "count": 2,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "turmeric",
+            "label": "Turmeric",
+            "count": 2,
+            "recipes": [
+                "Mejadra",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
@@ -42,11 +191,43 @@
             ]
         },
         {
+            "id": "aleppo_chilli",
+            "label": "Aleppo Chilli",
+            "count": 1,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
             "id": "allspice",
             "label": "Allspice",
             "count": 1,
             "recipes": [
                 "Mejadra"
+            ]
+        },
+        {
+            "id": "apple_cider_vinegar",
+            "label": "Apple Cider Vinegar",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "aubergine",
+            "label": "Aubergine",
+            "count": 1,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "balsamic_vinegar",
+            "label": "Balsamic Vinegar",
+            "count": 1,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
             ]
         },
         {
@@ -66,11 +247,19 @@
             ]
         },
         {
-            "id": "black_pepper",
-            "label": "Black Pepper",
+            "id": "breadcrumbs",
+            "label": "Breadcrumbs",
             "count": 1,
             "recipes": [
-                "One pot chickpeas with carrots, dates and marinated feta"
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "butter",
+            "label": "Butter",
+            "count": 1,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
             ]
         },
         {
@@ -79,6 +268,14 @@
             "count": 1,
             "recipes": [
                 "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "cardamom",
+            "label": "Cardamom",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
@@ -98,19 +295,19 @@
             ]
         },
         {
+            "id": "chicken_stock",
+            "label": "Chicken Stock",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
             "id": "chickpeas",
             "label": "Chickpeas",
             "count": 1,
             "recipes": [
                 "One pot chickpeas with carrots, dates and marinated feta"
-            ]
-        },
-        {
-            "id": "cinnamon",
-            "label": "Cinnamon",
-            "count": 1,
-            "recipes": [
-                "Mejadra"
             ]
         },
         {
@@ -130,6 +327,14 @@
             ]
         },
         {
+            "id": "cumin",
+            "label": "Cumin",
+            "count": 1,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
             "id": "cumin_seed",
             "label": "Cumin Seed",
             "count": 1,
@@ -138,32 +343,48 @@
             ]
         },
         {
-            "id": "flour",
-            "label": "Flour",
+            "id": "dijon_mustard",
+            "label": "Dijon Mustard",
             "count": 1,
             "recipes": [
-                "Mejadra"
+                "Confit Leeks with Puy Lentils and Leek Cream"
+            ]
+        },
+        {
+            "id": "double_cream",
+            "label": "Double Cream",
+            "count": 1,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream"
+            ]
+        },
+        {
+            "id": "egg",
+            "label": "Egg",
+            "count": 1,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "feta",
+            "label": "Feta",
+            "count": 1,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
+            ]
+        },
+        {
+            "id": "fig",
+            "label": "Fig",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
             "id": "fresh_coriander",
             "label": "Fresh Coriander",
-            "count": 1,
-            "recipes": [
-                "One pot chickpeas with carrots, dates and marinated feta"
-            ]
-        },
-        {
-            "id": "garlic",
-            "label": "Garlic",
-            "count": 1,
-            "recipes": [
-                "One pot chickpeas with carrots, dates and marinated feta"
-            ]
-        },
-        {
-            "id": "ginger",
-            "label": "Ginger",
             "count": 1,
             "recipes": [
                 "One pot chickpeas with carrots, dates and marinated feta"
@@ -210,11 +431,27 @@
             ]
         },
         {
-            "id": "lemon",
-            "label": "Lemon",
+            "id": "kataifi_pastry",
+            "label": "Kataifi Pastry",
             "count": 1,
             "recipes": [
-                "Tabbouleh"
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "lamb_shoulder",
+            "label": "Lamb Shoulder",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "leek",
+            "label": "Leek",
+            "count": 1,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream"
             ]
         },
         {
@@ -231,6 +468,14 @@
             "count": 1,
             "recipes": [
                 "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "lentil",
+            "label": "Lentil",
+            "count": 1,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream"
             ]
         },
         {
@@ -258,6 +503,22 @@
             ]
         },
         {
+            "id": "mozzarella",
+            "label": "Mozzarella",
+            "count": 1,
+            "recipes": [
+                "Parmigiana Pie with Tomato Sauce"
+            ]
+        },
+        {
+            "id": "oregano",
+            "label": "Oregano",
+            "count": 1,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
+            ]
+        },
+        {
             "id": "paprik",
             "label": "Paprik",
             "count": 1,
@@ -266,24 +527,24 @@
             ]
         },
         {
+            "id": "pistachio",
+            "label": "Pistachio",
+            "count": 1,
+            "recipes": [
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
+            ]
+        },
+        {
+            "id": "polenta",
+            "label": "Polenta",
+            "count": 1,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
+            ]
+        },
+        {
             "id": "rice",
             "label": "Rice",
-            "count": 1,
-            "recipes": [
-                "Mejadra"
-            ]
-        },
-        {
-            "id": "salt",
-            "label": "Salt",
-            "count": 1,
-            "recipes": [
-                "One pot chickpeas with carrots, dates and marinated feta"
-            ]
-        },
-        {
-            "id": "sugar",
-            "label": "Sugar",
             "count": 1,
             "recipes": [
                 "Mejadra"
@@ -298,11 +559,19 @@
             ]
         },
         {
-            "id": "tomato",
-            "label": "Tomato",
+            "id": "tarragon",
+            "label": "Tarragon",
             "count": 1,
             "recipes": [
-                "Tabbouleh"
+                "Confit Leeks with Puy Lentils and Leek Cream"
+            ]
+        },
+        {
+            "id": "thyme",
+            "label": "Thyme",
+            "count": 1,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream"
             ]
         },
         {
@@ -314,15 +583,186 @@
             ]
         },
         {
-            "id": "turmeric",
-            "label": "Turmeric",
+            "id": "zaatar",
+            "label": "Zaatar",
             "count": 1,
             "recipes": [
-                "Mejadra"
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes"
             ]
         }
     ],
     "recipes": [
+        {
+            "title": "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+            "keywords": [
+                "baked polenta with feta bechamel and zaatar tomatoes",
+                "baked polenta",
+                "polenta with feta",
+                "polenta with bechamel",
+                "zaatar tomatoes",
+                "za'atar tomatoes",
+                "baked polenta with feta and tomatoes",
+                "polenta bake",
+                "feta polenta",
+                "polenta with zaatar",
+                "polenta with za'atar"
+            ],
+            "category": [],
+            "cooking_time": "",
+            "portion_size": "",
+            "ingredients": [
+                "butter",
+                "flour",
+                "milk",
+                "garlic",
+                "polenta",
+                "pecorino",
+                "feta",
+                "oregano",
+                "tomato",
+                "olive_oil",
+                "balsamic_vinegar",
+                "garlic",
+                "zaatar",
+                "sugar",
+                "parsley",
+                "oregano",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_ingredients": [
+                "80 g unsalted butter",
+                "50 g plain flour",
+                "750 ml whole milk",
+                "4 garlic cloves, peeled and crushed",
+                "200 g quick-cook polenta",
+                "65 g pecorino romano, roughly grated",
+                "180 g Greek feta, roughly crumbled",
+                "5 g oregano sprigs (try to use the softer sprigs)",
+                "400 g datterini or cherry tomatoes",
+                "120 ml olive oil",
+                "11⁄2 tbsp balsamic vinegar",
+                "2 garlic cloves, peeled and crushed",
+                "2 tbsp za'atar",
+                "1⁄2 tsp caster sugar",
+                "5 g parsley, roughly chopped",
+                "5 g oregano leaves, roughly chopped",
+                "Salt and black pepper"
+            ],
+            "ingredients_list": [
+                "butter",
+                "flour",
+                "milk",
+                "garlic",
+                "polenta",
+                "pecorino",
+                "feta",
+                "oregano",
+                "tomato",
+                "olive_oil",
+                "balsamic_vinegar",
+                "garlic",
+                "zaatar",
+                "sugar",
+                "parsley",
+                "oregano",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 150°C fan.",
+                "2": "Make the zaatar tomatoes. Put the tomatoes, oil, vinegar, garlic, 1⁄2 teaspoon of salt and a good grind of pepper into a medium baking dish, roughly 30cm x 20cm. Cover tightly with foil and bake for 40-45 minutes, stirring halfway through, or until the tomatoes have just burst but aren’t completely falling apart. Remove the foil, gently stir in the zaatar and sugar and leave to cool completely. Once cool, stir in the herbs (gently, so as not to break up the tomatoes).",
+                "3": "Turn the heat up to 230°C fan. Line a large baking tray roughly 40cm x 30cm in size with baking parchment.",
+                "4": "Put 40g of the butter into a medium saucepan over a medium-high heat. Once melted, add the flour and cook, whisking continuously, for 30 seconds or until it smells like popcorn. Slowly pour in 350ml of the milk, whisking continuously to avoid any lumps, then add the garlic, 1⁄2 teaspoon of salt and plenty of pepper, turn the heat down to medium and cook for 5 minutes, stirring often, until quite thick and no longer floury-tasting. Set aside and cover with a piece of baking parchment, to stop a skin forming.",
+                "5": "Meanwhile, prepare the polenta by first putting the remaining 400ml of milk, 300ml of water, 20g of the butter, 1 1⁄4 teaspoons of salt and a good grind of pepper into a medium saute pan (or saucepan) over a medium-high heat. Once it gently bubbles, turn the heat down to medium-low, slowly add the polenta, whisking continuously to incorporate, and cook for 2 minutes, to thicken. Add the pecorino and the remaining 20g of butter and stir with a spatula until incorporated. Quickly transfer to your prepared baking tray and spread out ina large oblong shape about 1cm thick and 38cm in length. Spoon over the bechamel and spread it so it covers the surface, leaving a 1 1⁄2cm rim exposed around the edges. Top evenly with the feta and the oregano springs and bake for 22 minutes, or until golden and bubbling on top and starting to brown around the edges. Leave to cool for 5-10 minutes.",
+                "6": "Spoon about half the zaatar tomatoes on top of the baked polenta, serving the rest in a bowl alongside. Use a pizza cutter to easily cut into slabs and serve warm."
+            },
+            "image": "/app/images/recipes/baked_polenta_with_feta_bechamel_and_zaatar_tomatoes.jpg",
+            "filename": "baked_polenta_with_feta_bechamel_and_zaatar_tomatoes.json"
+        },
+        {
+            "title": "Confit Leeks with Puy Lentils and Leek Cream",
+            "keywords": [
+                "confit leeks with puy lentils and leek cream",
+                "confit leeks",
+                "puy lentils",
+                "leek cream",
+                "leeks and lentils",
+                "confit leek",
+                "lentils with leeks",
+                "leek and lentil dish",
+                "confit leeks recipe",
+                "puy lentil recipe"
+            ],
+            "category": [
+                "main_dish"
+            ],
+            "cooking_time": "1 hour 50 minutes",
+            "portion_size": "4",
+            "ingredients": [
+                "leek",
+                "garlic",
+                "thyme",
+                "olive_oil",
+                "lentil",
+                "lemon",
+                "parsley",
+                "dill",
+                "tarragon",
+                "salt",
+                "black_pepper",
+                "leek",
+                "garlic",
+                "double_cream",
+                "dijon_mustard",
+                "lemon"
+            ],
+            "recipe_ingredients": [
+                "1 kg leeks, trimmed, cut into 2 cm-thick rounds (white and light green parts only) (620 g)",
+                "10 garlic cloves, peeled",
+                "10 g thyme sprigs",
+                "200 ml olive oil",
+                "150 g dried Puy lentils, washed",
+                "60 ml lemon juice (from 2–3 lemons)",
+                "5 g parsley leaves, roughly chopped",
+                "5 g dill leaves, roughly chopped",
+                "5 g tarragon leaves, roughly chopped",
+                "Salt and black pepper",
+                "100 g cooked confit leeks and 5 confit garlic cloves (see above)",
+                "100 ml double cream",
+                "¾ tbsp Dijon mustard",
+                "1 tbsp lemon juice"
+            ],
+            "ingredients_list": [
+                "leek",
+                "garlic",
+                "thyme",
+                "olive_oil",
+                "lentil",
+                "lemon",
+                "parsley",
+                "dill",
+                "tarragon",
+                "salt",
+                "black_pepper",
+                "leek",
+                "garlic",
+                "double_cream",
+                "dijon_mustard",
+                "lemon"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 160°C fan.",
+                "2": "Soak the cut leek rounds in a large bowl of water to get rid of any excess grit, Drain, then pat dry, being sure to keep the rounds intact.",
+                "3": "Put the leeks, garlic, thyme, 1 teaspoon of salt and a good grind of pepper into a baking dish roughly 30cm x 20cm in size. Mix gently to combine, then pour over the oil. Arrange the leeks so they are cut side up, then cover tightly with foil and bake for 35 minutes. Remove from the oven and gently turn the leeks over. Cover again with foil and return to the oven for 35 minutes more, until completely softened. Remove from the oven and turn the temperature up to 180°C fan.",
+                "4": "Meanwhile, cook the lentils in plenty of boiling water for 12-15 minutes, or until tender but not at all mushy. Drain well and set aside.",
+                "5": "When ready, remove the confit leeks from the oven and transfer 100g of the cooked leeks plus five garlic cloves to a bowl. Add the lentils to the remaining leeks in the baking dish along with ¼ teaspoon of salt and a good grind of pepper and mix gently to combine. Cover again with the foil and return to the oven for 15 minutes. Remove the foil and leave to settle for 10 minutes. Discard the thyme springs.",
+                "6": "While the lentils are in the oven, make the leek cream. Add the measured-out leeks and garlic to a food processor along with the cream, mustard, lemon juice and 1/8 teaspoon of salt, and blitz until smooth.",
+                "7": "When ready, stir the 60ml of lemon juice and the chopped herbs into the lentil and leek mixture. Transfer to a rimmed platter and serve with the leek cream in a bowl alongside."
+            },
+            "image": "/app/images/recipes/confit_leeks_with_puy_lentils_and_leek_cream.jpg",
+            "filename": "confit_leeks_with_puy_lentils_and_leek_cream.json"
+        },
         {
             "title": "Mejadra",
             "keywords": [
@@ -507,6 +947,203 @@
             },
             "image": "/app/images/recipes/one-pot-chickpeas-carrots-feta.jpg",
             "filename": "one_pot_chickpeas_with_carrots_dates_and_marinated_feta.json"
+        },
+        {
+            "title": "Parmigiana Pie with Tomato Sauce",
+            "keywords": [
+                "parmigiana pie with tomato sauce",
+                "parmigiana pie",
+                "parmigiana",
+                "parmagiana",
+                "parmigana",
+                "aubergine parmigiana",
+                "eggplant parmesan pie",
+                "tomato sauce pie",
+                "aubergine pie",
+                "parmesan pie"
+            ],
+            "category": [],
+            "cooking_time": "2 hours",
+            "portion_size": "4",
+            "ingredients": [
+                "aubergine",
+                "flour",
+                "egg",
+                "milk",
+                "breadcrumbs",
+                "olive_oil",
+                "kataifi_pastry",
+                "pecorino",
+                "mozzarella",
+                "salt",
+                "black_pepper",
+                "olive_oil",
+                "onion",
+                "garlic",
+                "aleppo_chilli",
+                "cinnamon",
+                "cumin",
+                "tomato",
+                "sugar",
+                "coriander"
+            ],
+            "recipe_ingredients": [
+                "1 kg aubergines, trimmed and cut lengthways into 1–1½ cm thick slices (about 4–5 per aubergine)",
+                "70 g plain flour",
+                "2 large eggs plus 3 large yolks",
+                "2 tbsp milk or water",
+                "225 g fine dried breadcrumbs",
+                "105 ml olive oil",
+                "40 g kataifi pastry, defrosted and roughly cut into 2–3 cm lengths",
+                "75 g pecorino romano (or Parmesan), finely grated",
+                "300 g buffalo mozzarella, drained of any water and thinly sliced",
+                "Salt and black pepper",
+                "120 ml olive oil",
+                "2 onions, peeled and finely chopped (180 g)",
+                "8 garlic cloves, peeled and crushed",
+                "2 tsp Aleppo chilli",
+                "2½ tsp ground cinnamon",
+                "1½ tbsp ground cumin",
+                "2 tins plum tomatoes (800 g), crushed by hand",
+                "2 tsp caster sugar",
+                "30 g fresh coriander, roughly chopped"
+            ],
+            "ingredients_list": [
+                "aubergine",
+                "flour",
+                "egg",
+                "milk",
+                "breadcrumbs",
+                "olive_oil",
+                "kataifi_pastry",
+                "pecorino",
+                "mozzarella",
+                "salt",
+                "black_pepper",
+                "olive_oil",
+                "onion",
+                "garlic",
+                "aleppo_chilli",
+                "cinnamon",
+                "cumin",
+                "tomato",
+                "sugar",
+                "coriander"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 200°C fan. Line two large baking trays with baking parchment.",
+                "2": "Toss the aubergines in a large bowl with ¾ teaspoon of salt and a good grind of pepper.",
+                "3": "Put the flour into a shallow dish. Put the eggs and yolks into a separate dish with the 2 tablespoons of milk or water and whisk together well. Put the breadcrumbs into a third dish with 1 ¼ teaspoons of salt, mixing to combine.",
+                "4": "Working with one slice at a time, coat the aubergine in the flour, shaking of the excess, followed by the egg wash, then the breadcrumbs. Transfer to your lined trays and continue with the rest. Drizzle the slices all over with 2 tablespoons of the oil per tray and bake for 15 minutes. Switch the trays around, then bake for 15 minutes more, or until nicely golden. Remove from the oven and turn the heat down to 180°C fan.",
+                "5": "Meanwhile, make the tomato sauce. Put the oil into a large saucepan over a medium-high heat. Once hot, add the onions and cook, stirring occasionally, for 10 minutes until softened and lightly colored. Add the garlic and spices and cook, stirring continuously, for 1 minute more, then add the tinned tomatoes, sugar, 400ml of water, 1 ¾ teaspoons of salt and a good grind of pepper. Bring to a simmer, then turn the heat down to medium and cook for 25 minutes, stirring occasionally, until thickened slightly. Stir in the coriander, then measure out 700g of sauce (you’ll use this to build the pie). Keep the rest in the pan, to warm up when serving.",
+                "6": "In a bowl, toss together the kataifi, half the pecorino and the remaining 3 tablespoons of oil.",
+                "7": "Next assemble the pie. Line a 23cm springform cake tin with a piece of baking parchment large enough to cover the base and sides. Cover the base and sides. Cover the base with a third of the aubergine slices (cutting them to fit, as needed). Top with a third of the sauce, a third of the mozzarella and a third of the remaining pecorino. Continue in this way with remaining aubergine, sauce and cheeses. Lastly, top evenly with the kataifi mixture and bake for 35 minutes. Turn the heat up to 200°C fan and bake for 15-20 minutes more, or until nicely golden on top. Remove from the oven and leave to set for about 30 minutes.",
+                "8": "Remove the outer ring of the tin and use the paper to help you lift the pie on to a board. Heat up the extra sauce and serve the pie warm, or at room temperature, with the extra sauce alongside."
+            },
+            "image": "/app/images/recipes/parmigiana_pie_with_tomato_sauce.jpg",
+            "filename": "parmigiana_pie_with_tomato_sauce.json"
+        },
+        {
+            "title": "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+            "keywords": [
+                "slow-cooked lamb shoulder with fig and pistachio salsa",
+                "slow cooked lamb shoulder",
+                "lamb shoulder",
+                "slow cooked lamb",
+                "slow-cooked lamb",
+                "lamb with fig and pistachio salsa",
+                "fig and pistachio salsa",
+                "lamb shoulder with figs",
+                "slow roasted lamb shoulder",
+                "lamb with pistachio salsa"
+            ],
+            "category": [],
+            "cooking_time": "6 hours",
+            "portion_size": "6-8",
+            "ingredients": [
+                "onion",
+                "garlic",
+                "ginger",
+                "cinnamon",
+                "coriander",
+                "turmeric",
+                "dill",
+                "parsley",
+                "olive_oil",
+                "apple_cider_vinegar",
+                "lamb_shoulder",
+                "cinnamon",
+                "cardamom",
+                "fig",
+                "chicken_stock",
+                "salt",
+                "black_pepper",
+                "lemon",
+                "fig",
+                "pistachio",
+                "lemon",
+                "dill",
+                "parsley"
+            ],
+            "recipe_ingredients": [
+                "3 onions (540 g), peeled; 1 roughly chopped and the other 2 cut into 6 wedges each",
+                "6 garlic cloves, peeled and roughly chopped",
+                "30 g fresh ginger, peeled and roughly chopped",
+                "11⁄2 tsp ground cinnamon",
+                "2 tsp ground coriander",
+                "1⁄2 tsp ground turmeric",
+                "10 g dill, roughly chopped",
+                "10 g parsley, roughly chopped",
+                "45 ml olive oil",
+                "2 tbsp apple cider vinegar",
+                "2 kg lamb shoulder, bone in",
+                "3 cinnamon sticks",
+                "12 cardamom pods, roughly bashed open with a pestle and mortar",
+                "100 g soft dried figs, quartered",
+                "750 ml chicken stock",
+                "Salt and black pepper",
+                "1 lemon, cut into 6 wedges, to serve",
+                "50 g soft dried figs, chopped into 1 cm dice",
+                "40 g pistachios, very lightly toasted and roughly chopped",
+                "11⁄2 tbsp lemon juice",
+                "5 g dill, leaves picked",
+                "5 g parsley, leaves picked"
+            ],
+            "ingredients_list": [
+                "onion",
+                "garlic",
+                "ginger",
+                "cinnamon",
+                "coriander",
+                "turmeric",
+                "dill",
+                "parsley",
+                "olive_oil",
+                "apple_cider_vinegar",
+                "lamb_shoulder",
+                "cinnamon",
+                "cardamom",
+                "fig",
+                "chicken_stock",
+                "salt",
+                "black_pepper",
+                "lemon",
+                "fig",
+                "pistachio",
+                "lemon",
+                "dill",
+                "parsley"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 180°C fan.",
+                "2": "Put the chopped onions, garlic, ginger, spices and herbs into a food processor and blitz until finely minced. Add all the oil, vinegar, 1 3⁄4 teaspoons of salt and a generous grind of pepper and blitz into a coarse paste.",
+                "3": "Pat dry the lamb and pierce the flesh all over using a small, sharp knife (about 10-12 times). Coat the lamb well with all the paste. You can cook it right away or leave it to marinate, refrigerated, for 3 hours to overnight.",
+                "4": "Put the onion wedges, cinnamon sticks, cardamom and figs into a large, ovenproof cast-iron saucepan (28cm in diameter) for which you have a lid, Alternatively, use a large, high-sided roasting tin and some foil to cover. Top with the lamb, fatty side up, then pour the chicken stock into the pan (but not over the lamb) and bake uncovered for 45 minutes. Lower the heat to 140°C fan, baste the lamb with the juices, then cover with the lid or foil and roast for 4 1⁄2 hours, basting 3-4 times throughout. The lamb should be quite tender at this point. Turn the heat back up to 180°C fan. Remove the lid (or foil) and cook for 30 minutes more, or until the lamb is well browned and the sauce has reduced slightly. Check it a the 20-minute mark.",
+                "5": "Gently remove the lamb, leaving it to rest on a baking tray. Pour the contents of the saucepan into a large, shallow platter or dish that has a slight lip and top with the lamb.",
+                "6": "Make the fig and pistachio salsa. Combine the chopped figs with the pistachios, lemon juice and the herbs. Spoon this all over the lamb and serve with the lemon wedges alongside."
+            },
+            "image": "/app/images/recipes/slow_cooked_lamb_shoulder_with_fig_and_pistachio_salsa.jpg",
+            "filename": "slow_cooked_lamb_shoulder_with_fig_and_pistachio_salsa.json"
         },
         {
             "title": "Tabbouleh",
