@@ -5,20 +5,20 @@
  * Run from the project root:
  * node src/app/data/dinner/utils/ingredients_parser.js
  */
-
 const fs = require("fs");
 const path = require("path");
 
+const SCRIPT_DIR = __dirname;
+
 const recipesDir = path.resolve(
-    process.cwd(),
-    "dinner/recipes"
+    SCRIPT_DIR,
+    "../recipes"
 );
 
 const outputFile = path.resolve(
-    process.cwd(),
-    "dinner/utils/ingredients_dictionary.json"
+    SCRIPT_DIR,
+    "ingredients_dictionary.json"
 );
-
 
 function toDisplayName(id) {
     return String(id)
@@ -71,20 +71,33 @@ function getRecipesFromFile(data, filename) {
 }
 
 
-function buildDictionary() {
+    function buildDictionary() {
 
-    if (!fs.existsSync(recipesDir)) {
-        throw new Error(
-            "Recipe directory does not exist: " + recipesDir
-        );
-    }
-
-    const files = fs.readdirSync(recipesDir)
-        .filter(function (filename) {
-            return filename.toLowerCase().endsWith(".json");
-        })
-        .sort();
-
+        console.log("Starting dinner ingredient dictionary parser...");
+        console.log("Script directory:", SCRIPT_DIR);
+        console.log("Recipe directory:", recipesDir);
+        console.log("Output file:", outputFile);
+    
+        if (!fs.existsSync(recipesDir) ||
+            !fs.statSync(recipesDir).isDirectory()) {
+            throw new Error(
+                "Recipe directory does not exist: " + recipesDir
+            );
+        }
+    
+        const files = fs.readdirSync(recipesDir)
+            .filter(function (filename) {
+                return filename.toLowerCase().endsWith(".json");
+            })
+            .sort();
+    
+        if (files.length === 0) {
+            throw new Error(
+                "No recipe JSON files found in: " + recipesDir
+            );
+        }
+    
+        // Continue with the rest of your existing function...
     const ingredientMap = new Map();
     const recipes = [];
 
