@@ -1,24 +1,44 @@
 {
-    "generated_at": "2026-11-18T16:54:34.213Z",
-    "recipe_count": 2,
-    "ingredient_count": 21,
+    "generated_at": "2026-12-25T10:38:10.820Z",
+    "recipe_count": 3,
+    "ingredient_count": 39,
     "ingredients": [
         {
             "id": "olive_oil",
             "label": "Olive Oil",
-            "count": 2,
+            "count": 3,
             "recipes": [
                 "Mejadra",
+                "One pot chickpeas with carrots, dates and marinated feta",
                 "Tabbouleh"
             ]
         },
         {
             "id": "onion",
             "label": "Onion",
+            "count": 3,
+            "recipes": [
+                "Mejadra",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Tabbouleh"
+            ]
+        },
+        {
+            "id": "parsley",
+            "label": "Parsley",
+            "count": 2,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "Tabbouleh"
+            ]
+        },
+        {
+            "id": "water",
+            "label": "Water",
             "count": 2,
             "recipes": [
                 "Mejadra",
-                "Tabbouleh"
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
@@ -30,11 +50,59 @@
             ]
         },
         {
+            "id": "bay_leaves",
+            "label": "Bay Leaves",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "bicarbonate_of_soda",
+            "label": "Bicarbonate Of Soda",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "black_pepper",
+            "label": "Black Pepper",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "caraway_seeds",
+            "label": "Caraway Seeds",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "carrots",
+            "label": "Carrots",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
             "id": "champignons",
             "label": "Champignons",
             "count": 1,
             "recipes": [
                 "Tabbouleh"
+            ]
+        },
+        {
+            "id": "chickpeas",
+            "label": "Chickpeas",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
@@ -78,6 +146,62 @@
             ]
         },
         {
+            "id": "fresh_coriander",
+            "label": "Fresh Coriander",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "garlic",
+            "label": "Garlic",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "ginger",
+            "label": "Ginger",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "greek_feta",
+            "label": "Greek Feta",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "green_chilli",
+            "label": "Green Chilli",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "ground_cinnamon",
+            "label": "Ground Cinnamon",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "ground_cumin",
+            "label": "Ground Cumin",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
             "id": "halloumi",
             "label": "Halloumi",
             "count": 1,
@@ -94,11 +218,35 @@
             ]
         },
         {
+            "id": "lemon_juice",
+            "label": "Lemon Juice",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
+            "id": "lemon_zest",
+            "label": "Lemon Zest",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
+            ]
+        },
+        {
             "id": "lentils",
             "label": "Lentils",
             "count": 1,
             "recipes": [
                 "Mejadra"
+            ]
+        },
+        {
+            "id": "medjool_dates",
+            "label": "Medjool Dates",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
@@ -118,19 +266,19 @@
             ]
         },
         {
-            "id": "parsley",
-            "label": "Parsley",
-            "count": 1,
-            "recipes": [
-                "Tabbouleh"
-            ]
-        },
-        {
             "id": "rice",
             "label": "Rice",
             "count": 1,
             "recipes": [
                 "Mejadra"
+            ]
+        },
+        {
+            "id": "salt",
+            "label": "Salt",
+            "count": 1,
+            "recipes": [
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
@@ -158,16 +306,16 @@
             ]
         },
         {
-            "id": "turmeric",
-            "label": "Turmeric",
+            "id": "tomato_paste",
+            "label": "Tomato Paste",
             "count": 1,
             "recipes": [
-                "Mejadra"
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
-            "id": "water",
-            "label": "Water",
+            "id": "turmeric",
+            "label": "Turmeric",
             "count": 1,
             "recipes": [
                 "Mejadra"
@@ -259,6 +407,106 @@
             },
             "image": "/app/images/recipes/mejadra.jpg",
             "filename": "mejadra.json"
+        },
+        {
+            "title": "One pot chickpeas with carrots, dates and marinated feta",
+            "keywords": [
+                "one pot chickpeas with carrots dates and marinated feta",
+                "one-pot chickpeas",
+                "one pot chickpeas",
+                "chickpeas with carrots",
+                "chickpeas with feta",
+                "chickpeas with dates",
+                "carrots dates and feta"
+            ],
+            "category": [
+                "dinner"
+            ],
+            "cooking_time": "30 minutes prep / 2 hours 25 minutes cook",
+            "portion_size": "4-6",
+            "ingredients": [
+                "chickpeas",
+                "bicarbonate_of_soda",
+                "onion",
+                "garlic",
+                "ginger",
+                "green_chilli",
+                "fresh_coriander",
+                "olive_oil",
+                "ground_cumin",
+                "ground_cinnamon",
+                "medjool_dates",
+                "tomato_paste",
+                "carrots",
+                "bay_leaves",
+                "lemon_juice",
+                "parsley",
+                "salt",
+                "black_pepper",
+                "water",
+                "greek_feta",
+                "caraway_seeds",
+                "lemon_zest"
+            ],
+            "recipe_ingredients": [
+                "300 g dried chickpeas, soaked overnight in plenty of cold water with 1 tsp bicarbonate of soda",
+                "1 onion, peeled and roughly chopped (150 g)",
+                "6 garlic cloves, peeled and roughly chopped",
+                "25 g fresh ginger, peeled and roughly chopped",
+                "1 large green chilli, roughly chopped, seeds and all (15 g)",
+                "15 g fresh coriander, roughly chopped",
+                "2 tbsp olive oil",
+                "1½ tsp ground cumin",
+                "1½ tsp ground cinnamon",
+                "2 Medjool dates (45 g), skinned, pitted and roughly chopped (40 g)",
+                "1 tbsp tomato paste",
+                "4 carrots (500 g), peeled and cut at an angle into 2–3 large chunks (450 g)",
+                "2 fresh bay leaves",
+                "¼ tsp bicarbonate of soda",
+                "2 tbsp lemon juice",
+                "5 g parsley, roughly chopped",
+                "Salt and black pepper",
+                "1.2 litres water",
+                "1¾ tsp salt",
+                "150 g Greek feta, roughly crumbled",
+                "1 tsp caraway seeds, toasted and roughly crushed with a pestle and mortar",
+                "1½ tsp finely grated lemon zest",
+                "5 g parsley, roughly chopped",
+                "75 ml olive oil"
+            ],
+            "ingredients_list": [
+                "chickpeas",
+                "bicarbonate_of_soda",
+                "onion",
+                "garlic",
+                "ginger",
+                "green_chilli",
+                "fresh_coriander",
+                "olive_oil",
+                "ground_cumin",
+                "ground_cinnamon",
+                "medjool_dates",
+                "tomato_paste",
+                "carrots",
+                "bay_leaves",
+                "lemon_juice",
+                "parsley",
+                "salt",
+                "black_pepper",
+                "water",
+                "greek_feta",
+                "caraway_seeds",
+                "lemon_zest"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 160°C fan. Drain the chickpeas from their liquid and set aside.",
+                "2": "Put the onion, garlic, ginger and green chilli into a food processor and pulse a few times until very finely chopped but not pureed, scraping down the sides of the bowl as needed. Add the coriander and pulse a couple of times more, to mix through.",
+                "3": "Heat the oil in a large, ovenproof cast-iron pan, for which you have a lid, on a medium-high heat. Add the onion mixture and cook for about 4 minutes, stirring occasionally, then add the cumin, cinnamon, dates and tomato paste and cook for a minute more, or until fragrant. Add the drained chickpeas, carrots, bay leaves, ¼ teaspoon of bicarbonate of soda, 1¾ teaspoons of salt, 1.2 litres of water and a good grind of black pepper and bring to the boil, skimming the scum from the surface as needed. Cover with the lid and bake in the oven for 2 hours, or until the chickpeas are completely softened and the sauce has become thick and rich. Stir in the lemon juice and parsley and leave it to cool for about 10 minutes.",
+                "4": "While the chickpeas are cooking, make the marinated feta by mixing all the ingredients together in a small bowl and setting aside for the flavours to infuse.",
+                "5": "Divide the chickpea mixture between 4–6 bowls and top each with some feta, serving any extra alongside."
+            },
+            "image": "/app/images/recipes/one-pot-chickpeas-carrots-feta.jpg",
+            "filename": "one_pot_chickpeas_with_carrots_dates_and_marinated_feta.json"
         },
         {
             "title": "Tabbouleh",
