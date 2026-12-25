@@ -1,0 +1,48 @@
+{
+    "Parmesan and poppy biscuits": {
+        "image": "/app/images/recipes/parmesan_and_poppy_biscuits.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "",
+        "comments": [],
+        "keywords": [
+            "parmesan and poppy biscuits",
+            "parmesan poppy biscuits",
+            "parmesan biscuits",
+            "poppy seed biscuits",
+            "cheese biscuits",
+            "parmesan crackers",
+            "poppy seed crackers"
+        ],
+        "recipe_ingredients": [
+            "210 g plain flour, plus plenty extra for dusting",
+            "½ tsp baking powder",
+            "½ tsp paprika",
+            "A pinch of cayenne pepper",
+            "165 g unsalted butter at room temperature",
+            "165 g Parmesan cheese, freshly grated",
+            "80 g poppy seeds",
+            "1 egg, beaten",
+            "Salt and black pepper"
+        ],
+        "ingredients_list": [
+            "flour",
+            "baking_powder",
+            "paprika",
+            "cayenne_pepper",
+            "butter",
+            "parmesan",
+            "poppy_seed",
+            "egg",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Sift the flour, baking powder, paprika and cayenne into a bowl and add a pinch of salt and ½ teaspoon of freshly ground black pepper.",
+            "2": "Mix the softened butter with the Parmesan until they are well blended. You can do this either by hand, using a spatula, or in a freestanding mixer fitted with the paddle attachment. Add the dry ingredients and continue mixing until a soft dough is formed.",
+            "3": "Put the dough on a well-floured work surface and divide it in half. Use plenty of flour, both on your hands and on the work surface, to roll each piece into a long log, 3-4 cm in diameter. Wrap each log in cling film and place in the fridge for about 30 minutes to firm up.",
+            "4": "Scatter the poppy seeds over a flat plate or tray. Brush the logs with the beaten egg and then roll them in the poppy seeds until covered. Refrigerate again for 1 hour (at this stage you can also wrap the logs and freeze them).",
+            "5": "Preheat the oven to 190°C/170°C fan. Line a baking sheet with baking parchment. Cut the logs into slices 5-8mm thick and arrange them on the tray, spaced 3 cm apart. Bake for 12 minutes. The biscuits should be dark golden and smell amazing! Leave to cool completely before serving or storing in a tightly sealed container."
+        }
+    }
+}

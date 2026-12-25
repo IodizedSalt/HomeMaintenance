@@ -41,6 +41,11 @@ var current_week_number = getISOWeekNumber(new Date())
 // var current_week_number = 1
 // console.log(current_week_number)
 
+// Load script
+document.addEventListener("DOMContentLoaded", function () {
+    updateTime();
+    setInterval(updateTime, 1000);
+})
 
 function getISOWeekNumber(date) {
     const d = new Date(date);
@@ -391,7 +396,20 @@ function saveText() {
         });
     }
 }
+function updateTime() {
+    var now = new Date();
+    var currentTime = document.getElementById("current_time");
 
-function recipes(){
-    
+    if (currentTime) {
+        currentTime.textContent = now.toLocaleTimeString('en-GB', {
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit'
+        });
+    }
 }
+
+
+// function recipes(){
+    
+// }

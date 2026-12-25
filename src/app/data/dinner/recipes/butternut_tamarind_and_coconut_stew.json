@@ -1,0 +1,58 @@
+{
+    "Butternut, tamarind and coconut stew": {
+        "image": "/app/images/recipes/butternut_tamarind_and_coconut_stew.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "",
+        "comments": [],
+        "keywords": [
+            "butternut tamarind and coconut stew",
+            "butternut tamarind coconut stew",
+            "butternut squash stew",
+            "tamarind stew",
+            "coconut stew",
+            "butternut stew",
+            "butternut squash"
+        ],
+        "recipe_ingredients": [
+            "80 ml vegetable oil",
+            "1 tsp black mustard seeds",
+            "2 large onions, finely diced (400g)",
+            "5g curry leaves",
+            "6 garlic cloves, crushed",
+            "1 green jalapeno chilli, finely chopped (20g)",
+            "1 tsp ground turmeric",
+            "1 tsp hot chilli powder",
+            "1 tsp paprika",
+            "1 ½ tsp ground coriander",
+            "1 large butternut squash, peeled and cut into roughly 4 cm chunks (750g)",
+            "120 ml tamarind concentrate, mixed with 250ml just-boiled water",
+            "150 ml coconut milk",
+            "25 g jaggery, coarsely grated (or dark brown muscovado sugar)",
+            "5 g coriander leaves, roughly chopped, to serve",
+            "salt"
+        ],
+        "ingredients_list": [
+            "vegetable_oil",
+            "mustard_seed",
+            "onion",
+            "curry_leaf",
+            "garlic",
+            "jalapeno_chilli",
+            "turmeric",
+            "chilli_powder",
+            "paprika",
+            "coriander",
+            "butternut_squash",
+            "tamarind",
+            "coconut_milk",
+            "jaggery",
+            "coriander_leaf",
+            "salt"
+        ],
+        "recipe_steps": {
+            "1": "Put the oil into a large sauté pan, for which you have a lid, and place on a medium-high heat. Add the mustard seeds and, when the seeds begin to pop, add the onions and curry leaves. Cook for 20-25 minutes – the onions need this long to turn really golden brown – stirring from time to time and lowering the heat if they start to catch. Add the garlic, chilli and spices and cook for about 2 minutes, until fragrant.",
+            "2": "Add the butternut, tamarind water and 1 teaspoon of salt. Give everything a gentle stir and cook for about 45 minutes, covered, on a low heat, until the chunks of butternut are soft but have not broken down. Add the coconut milk and jaggery, stir gently to combine and cook for another 5 – 10 minutes, uncovered, or until some, but not all, of the butternut begins to break down. Sprinkle over the chopped coriander and serve."
+        }
+    }
+}

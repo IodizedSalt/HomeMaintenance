@@ -24,14 +24,14 @@
     <script src="/app/js/functions.js"></script>
     <script src="/app/js/dinner.js"></script>
 
-    <div style="margin-top: 3em;">
+    <div class="mx-4" style="margin-top: 3em;">
 
         <div class="h-100 d-flex align-items-center justify-content-center">
             <h4>Dinner</h4>
         </div>
         <div class="row mb-4">
             <div class="col-12">
-                <h2>Dinner recipes</h2>
+                <h2>Search recipes</h2>
                 <input
                     type="search"
                     id="recipe-search"
@@ -42,8 +42,8 @@
         </div>
         
         <div class="mb-4">
+           <h3>Filter Ingredients:</h3>
             <div id="ingredient-filters" class="d-flex flex-wrap gap-2">
-              
         <% ingredients.forEach(function(ingredient) { %>
             <div>
                 <input
@@ -82,7 +82,13 @@
             </div>
         </div>
         
-        
+        <div class="mb-4">
+            <div class="d-flex flex-wrap gap-2">
+                <div class="col-12">
+                <h4>All recipes: </h4>
+                </div>
+            </div>
+        </div>
         <div id="recipe-results" class="row g-3">
             <% recipes.forEach(function(recipe) { %>
                 <%- include('dinner/recipe_card', { recipe: recipe }) %>

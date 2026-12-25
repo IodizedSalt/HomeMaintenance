@@ -1,0 +1,40 @@
+{"Oven fries with paprika": {
+    "image": "/app/images/recipes/oven_fries_with_paprika.jpg",
+    "category": ["side"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": [],
+    "keywords": [
+      "oven fries with paprika",
+      "paprika oven fries",
+      "oven baked fries",
+      "oven baked potatoes",
+      "crispy oven fries",
+      "paprika fries",
+      "potato fries"
+    ],
+    "recipe_ingredients": [
+      "6 large floury potatoes, e.g. Ditta or Sava, cut into sticks about 1 ½ cm thick fries (1200 g)",
+      "3 garlic cloves, crushed",
+      "½ tsp smoked paprika",
+      "1 tsp paprika",
+      "½ dl sunflower oil",
+      "2 tsp fine semolina",
+      "Coarse sea salt and black pepper"
+    ],
+    "ingredients_list": [
+      "potato",
+      "garlic",
+      "smoked_paprika",
+      "paprika",
+      "sunflower_oil",
+      "semolina",
+      "sea_salt"
+    ],
+    "recipe_steps": {
+      "1": "Preheat the oven to 240°C.",
+      "2": "Bring a large pot of salted water to boil. Add the potato sticks and blanch them for 5 minutes. Drain and place the potatoes in a bowl. Add the remaining ingredients along with 1 ½ tsp salt and a good amount of pepper. Toss carefully so the potato sticks do not break apart.",
+      "3": "Spread the potatoes on two large baking trays lined with baking paper, leaving plenty of space between them so they brown nicely.",
+      "4": "Bake in the oven for 35 minutes, turning them once during cooking, until they are evenly golden brown and crispy."
+    }
+  }}

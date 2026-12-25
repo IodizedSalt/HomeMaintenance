@@ -1,0 +1,41 @@
+{
+    "Crispy roast potatoes with rosemary and zaatar": {
+        "image": "/app/images/recipes/crispy_roast_potatoes_with_rosemary_and_zaatar.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "6-8 as a side",
+        "comments": [],
+        "keywords": [
+            "crispy roast potatoes with rosemary and zaatar",
+            "crispy roast potatoes",
+            "roast potatoes",
+            "rosemary potatoes",
+            "zaatar potatoes",
+            "crispy potatoes",
+            "roast potato"
+        ],
+        "recipe_ingredients": [
+            "2.5 kg Maris Piper (or other floury) potatoes, peeled and cut into irregular-shaped 4-5cm chunks",
+            "2 tbsp table salt",
+            "3 large rosemary springs: 1 left whole and 2 finely chopped",
+            "150 ml sunflower oil",
+            "2 tbsp rice flour",
+            "1 tsp flaked sea salt",
+            "2 tbsp zaatar"
+        ],
+        "ingredients_list": [
+            "potato",
+            "salt",
+            "rosemary",
+            "sunflower_oil",
+            "rice_flour",
+            "sea_salt",
+            "zaatar"
+        ],
+        "recipe_steps": {
+            "1": "Put the potatoes into a large saucepan and cover with cold water. Add the salt, along with the whole rosemary spring, and bring to the boil on a high heat. Lower the heat to medium-high and cook for 10-15 minutes, or until the potatoes are easily pierced with a sharp knife. Drain well, discard the rosemary and return them to the dry saucepan. Set aside for at least 15 minutes.",
+            "2": "Preheat the oven to 220°C fan.",
+            "3": "Put the oil into a large roasting tray and place in the oven for 10 minutes, to heat up. Add the rice flour to the potatoes and toss gently so that the potatoes are coated and the edges are lightly fluffed. Carefully add the potatoes to the hot oil in the tray, taking care not to splash. Using a spatula, gently spread them out. Roast for 50 minutes, carefully turning halfway through, until deeply golden and crispy. Add the chopped rosemary, gently toss together, and return them to the oven for another 3 minutes. Finally, remove the potatoes and stir in the flaked salt and zaatar. Toss to evenly coat and transfer to a large platter to serve."
+        }
+    }
+}

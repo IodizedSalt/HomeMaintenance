@@ -1,0 +1,51 @@
+{
+    "White chocolate and macadamia cookies": {
+        "image": "/app/images/recipes/white_chocolate_and_macadamia_cookies.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "",
+        "comments": [],
+        "keywords": [
+            "white chocolate and macadamia cookies",
+            "white chocolate macadamia cookies",
+            "macadamia cookies",
+            "white chocolate cookies",
+            "macadamia nut cookies",
+            "white chocolate biscuits",
+            "macadamia biscuits"
+        ],
+        "recipe_ingredients": [
+            "300 g softened unsalted butter, cut into 2cm cubes",
+            "300 g dark soft brown sugar",
+            "75 g caster sugar",
+            "20 g vanilla bean paste",
+            "1 whole egg and 2 yolks",
+            "175 g flour",
+            "150 g jumbo oats, blitzed to a very fine powder",
+            "¾ tsp bicarbonate of soda",
+            "¾ tsp table salt",
+            "1 tsp flaked sea salt",
+            "100 g macadamia nuts, toasted and roughly chopped",
+            "200 g white chocolate, roughly chopped"
+        ],
+        "ingredients_list": [
+            "butter",
+            "brown_sugar",
+            "caster_sugar",
+            "vanilla",
+            "egg",
+            "flour",
+            "oats",
+            "bicarbonate_of_soda",
+            "salt",
+            "sea_salt",
+            "macadamia_nut",
+            "white_chocolate"
+        ],
+        "recipe_steps": {
+            "1": "Weigh out half the butter into a small saucepan and place on a medium-high heat. Cook for about 5 minutes, whisking often, until the butter has turned amber in color and smells nutty. Meanwhile, put the remaining butter, both sugars and the vanilla bean paste into a large bowl. Pour in the hot butter and stir to combine. Set aside for 5 minutes or so, until the rest of the butter has completely melted. Add the egg and yolks and mix about 30 seconds, until well combined and emulsified. Add the rest of the ingredients and mix until there are no more traces of flour. Cover and leave to rest in the fridge for at least 2 hours, until firm.",
+            "2": "Preheat the oven to 180°C fan.",
+            "3": "Using a spoon, scoop out 50-55g of the cookie dough at a time, roll each scoop into a ball, and arrange, spaced well apart, on a large parchment-lined baking tray: you should be able to get 8 cookies per tray. Bake for 7 minutes, then rotate the tray and bake for another 3 minutes, until the cookie edges are lightly golden and the centers are puffy and pale. Leave to cool on the tray for 10 minutes before eating."
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{"Pistachio shortbreads": {
+    "image": "/app/images/recipes/pistachio_shortbreads.jpg",
+    "category": ["baking"],
+    "cooking_time": "",
+    "portion_size": "",
+    "comments": [],
+    "keywords": [
+      "pistachio shortbreads",
+      "pistachio shortbread",
+      "pistachio biscuits",
+      "pistachio cookies",
+      "cardamom shortbread",
+      "pistachio cardamom biscuits",
+      "shortbreads"
+    ],
+    "recipe_ingredients": [
+      "8 cardamom pods (or ¼ tsp ground cardamom)",
+      "200 g unsalted butter",
+      "25 g ground rice",
+      "240 g plain flour",
+      "½ tsp salt",
+      "35 g icing sugar",
+      "60 g shelled pistachio kernels",
+      "1 egg, lightly beaten",
+      "2 tbsp vanilla sugar"
+    ],
+    "ingredients_list": [
+      "cardamom_pod",
+      "butter",
+      "rice",
+      "flour",
+      "salt",
+      "icing_sugar",
+      "pistachio",
+      "egg",
+      "vanilla_sugar"
+    ],
+    "recipe_steps": {
+      "1": "Use a pestle and mortar to crush the cardamom pods, then remove the skins and work the seeds to a fine powder.",
+      "2": "Using an electric mixer with the beater attachment fitted, mix together the butter, ground rice, flour, salt, ground cardamom and icing sugar. Run the machine until they turn into a paste and then stop the mixer at once. You don’t need to incorporate much air (you could also do this by hand using a large plastic scraper, a strong wrist is required!)",
+      "3": "Turn out the dough and, dusting with a little flour, roll it with your hands into a log 3-4cm in diameter. Wrap in cling film and leave in the fridge for at least an hour.",
+      "4": "While the dough is chilling, chop the pistachios finely with a sharp knife, but not as fine as ground almonds. Or, if using a food processor, pulse them a few times until ground with some chunkier bits remaining. Scatter the pistachios on a flat tray.",
+      "5": "Brush the log with the beaten egg and roll it in the ground pistachios. Wrap back in cling film and leave in the fridge to set for at least 30 minutes.",
+      "6": "Preheat the oven to 170°C fan. Remove the cling film and cut the log into slices 5mm-1cm thick. Lay them out on a baking tray lined with baking parchment, spacing them at least 2 cm apart. Dust with the vanilla sugar.",
+      "7": "Bake the biscuits for roughly 20 minutes. They must not take on too much color but should remain golden. Remove from the oven and allow to cool completely before storing in a sealed jar. They will keep for up to a week."
+    }
+  }}

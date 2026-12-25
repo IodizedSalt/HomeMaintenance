@@ -1,0 +1,50 @@
+{"Roast chicken": {
+    "image": "/app/images/recipes/roast_chicken.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "",
+    "comments": [],
+    "keywords": [
+      "roast chicken",
+      "roasted chicken",
+      "whole roast chicken",
+      "spatchcock chicken",
+      "marinated roast chicken",
+      "lime roast chicken",
+      "coconut roast chicken"
+    ],
+    "recipe_ingredients": [
+      "1 whole chicken (1.5 – 1.7kg) - spatchcocked",
+      "5 garlic cloves, roughly chopped",
+      "15 g ginger, peeled and roughly chopped",
+      "50 ml light soy sauce",
+      "6-7 limes, juices to get 110 ml",
+      "55 g palm sugar",
+      "75 ml peanut (or sunflower) oil",
+      "4 tsp ground coriander",
+      "30 g coriander: stems roughly chopped (20g), leaves roughly chopped to serve (10g)",
+      "150 ml coconut milk",
+      "25 ml fish sauce",
+      "salt"
+    ],
+    "ingredients_list": [
+      "chicken",
+      "garlic",
+      "ginger",
+      "soy_sauce",
+      "lime",
+      "palm_sugar",
+      "peanut_oil",
+      "coriander_seed",
+      "coriander",
+      "coconut_milk",
+      "fish_sauce",
+      "salt"
+    ],
+    "recipe_steps": {
+      "1": "Place all the ingredients for the marinade in a blender or food processor, along with ¾ teaspoon of salt. Blend well, until completely smooth. Place the chicken in a large container, for which you have a lid, pour over the marinade and leave in the fridge overnight. Turn the chicken once or twice as it marinates, so that all sides get coated,",
+      "2": "Preheat the oven to 185°C fan.",
+      "3": "Place the chicken, along with half the marinade, in a roughly 24 cm x 32 cm baking dish or tray. Roast for 30 minutes, basting once or twice. After 30 minutes, spoon over the remaining marinade and continue to cook for 25-30 minutes. Turn off the oven but leave the chicken inside to rest for 15 minutes, with the oven door slightly open.",
+      "4": "Transfer the chicken to a serving dish and pour the roasting sauce into a serving jug. Sprinkle the coriander leaves over the chicken and serve, with the sauce alongside."
+    }
+  }}
