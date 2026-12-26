@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-26T10:40:15.705Z",
+    "generated_at": "2026-12-26T10:44:59.856Z",
     "recipe_count": 47,
     "ingredient_count": 223,
     "ingredients": [
@@ -11,6 +11,7 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Bulgur with mushrooms and feta",
                 "Butternut, tamarind and coconut stew",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
@@ -31,7 +32,6 @@
                 "Zaatar salmon and tahini",
                 "blueberry_almond_and_lemon_cake",
                 "broccoli_and_gorgonzola_tart",
-                "bulgur_with_mushrooms_and_feta",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "caramelized_garlic_tart",
                 "fettuccine_with_spiced_cherry_tomato_sauce",
@@ -60,6 +60,7 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Bulgur with mushrooms and feta",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Confit Tandoori Chickpeas",
@@ -74,7 +75,6 @@
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
                 "Zaatar salmon and tahini",
-                "bulgur_with_mushrooms_and_feta",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "caramelized_garlic_tart",
                 "fettuccine_with_spiced_cherry_tomato_sauce",
@@ -182,6 +182,7 @@
             "count": 16,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Bulgur with mushrooms and feta",
                 "Butternut, tamarind and coconut stew",
                 "Crespėou – Omelettes in layers",
                 "Mejadra",
@@ -190,7 +191,6 @@
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
-                "bulgur_with_mushrooms_and_feta",
                 "fried_noodles",
                 "lentil_soup_with_curry_tomatoes_and_coconut_milk",
                 "parsnip_gnocchi_in_clear_soup",
@@ -348,11 +348,11 @@
             "count": 7,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Bulgur with mushrooms and feta",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Parmigiana Pie with Tomato Sauce",
-                "bulgur_with_mushrooms_and_feta",
                 "fried_noodles"
             ]
         },
@@ -375,8 +375,8 @@
             "label": "Thyme",
             "count": 7,
             "recipes": [
+                "Bulgur with mushrooms and feta",
                 "Confit Leeks with Puy Lentils and Leek Cream",
-                "bulgur_with_mushrooms_and_feta",
                 "caramelized_garlic_tart",
                 "honey_glazed_carrots_with_tahini_yogurt",
                 "pan_fried_potatoes_with_rosemary_and_sumac",
@@ -403,10 +403,10 @@
             "label": "Water",
             "count": 7,
             "recipes": [
+                "Bulgur with mushrooms and feta",
                 "Mejadra",
                 "One pot chickpeas with carrots, dates and marinated feta",
                 "broccoli_and_gorgonzola_tart",
-                "bulgur_with_mushrooms_and_feta",
                 "caramelized_garlic_tart",
                 "fried_noodles",
                 "the_ultimate_winter_couscous"
@@ -418,9 +418,9 @@
             "count": 6,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Bulgur with mushrooms and feta",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
-                "bulgur_with_mushrooms_and_feta",
                 "leek_cheese_and_zaatar_rugelach_rogale",
                 "tart_with_all_the_good_things_from_the_mediterranean_garden"
             ]
@@ -508,9 +508,9 @@
             "count": 5,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Bulgur with mushrooms and feta",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "bulgur_with_mushrooms_and_feta",
                 "caramelized_fennel_with_fresh_goat_cheese"
             ]
         },
@@ -699,7 +699,7 @@
             "count": 3,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "bulgur_with_mushrooms_and_feta",
+                "Bulgur with mushrooms and feta",
                 "caramelized_garlic_tart"
             ]
         },
@@ -1417,7 +1417,7 @@
             "label": "Bulgur",
             "count": 1,
             "recipes": [
-                "bulgur_with_mushrooms_and_feta"
+                "Bulgur with mushrooms and feta"
             ]
         },
         {
@@ -1897,7 +1897,7 @@
             "label": "Mushroom",
             "count": 1,
             "recipes": [
-                "bulgur_with_mushrooms_and_feta"
+                "Bulgur with mushrooms and feta"
             ]
         },
         {
@@ -2161,7 +2161,7 @@
             "label": "Urfa Chili Flake",
             "count": 1,
             "recipes": [
-                "bulgur_with_mushrooms_and_feta"
+                "Bulgur with mushrooms and feta"
             ]
         },
         {
@@ -2586,7 +2586,7 @@
             "filename": "broccoli_and_gorgonzola_tart.json"
         },
         {
-            "title": "bulgur_with_mushrooms_and_feta",
+            "title": "Bulgur with mushrooms and feta",
             "keywords": [
                 "bulgur with mushrooms and feta",
                 "mushroom bulgur",
