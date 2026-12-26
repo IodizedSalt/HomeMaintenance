@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Vedersøvej 26</title>
     <link href="/app/css/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="/app/css/bootstrap/bootstrap-icons.min.css" rel="stylesheet">
     <link href="/app/css/custom_css.css" rel="stylesheet">
     <link rel="apple-touch-icon" sizes="180x180" href="/app/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/app/favicon/favicon-32x32.png">
@@ -15,23 +16,24 @@
     <meta name="msapplication-TileColor" content="#da532c">
     <meta name="theme-color" content="#ffffff">
 </head>
-<a href="/">
+<!-- <a href="/">
     <img src="/app/img/misc/android-chrome-512x512.png" style="max-width: 50px; margin: 2em 0em 0em 2em;" alt="Home" class="home-icon">
-</a>
+</a> -->
 
 <body>
     <script src="/app/js/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="/app/js/functions.js"></script>
     <script src="/app/js/dinner.js"></script>
+    <script src="/app/js/theme.js"></script>
+    <%- include('shared_header.ejs') %>
 
-    <div class="mx-4" style="margin-top: 3em;">
-
+    <div class="container" style="margin-top: 3em;">
         <div class="h-100 d-flex align-items-center justify-content-center">
             <h4>Iskender Cookbook of Pince, Bremeat, and More</h4>
         </div>
         <div class="row mb-4">
-            <div class="col-12">
-                <h2>Search recipes</h2>
+            <div class="col-12 mb-4">
+                <h2 class="mb-4">Search recipes</h2>
                 <input
                     type="search"
                     id="recipe-search"
@@ -42,19 +44,19 @@
         </div>
         
         <div class="mb-4">
-           <h3>Filter Ingredients:</h3>
-            <div id="ingredient-filters" class="d-flex flex-wrap gap-2">
-        <% ingredients.forEach(function(ingredient) { %>
-            <div>
-                <input
-                    type="checkbox"
-                    class="btn-check ingredient-filter"
-                    id="ingredient-<%= ingredient.id %>"
-                    value="<%= ingredient.id %>"
-                    autocomplete="off"
-                >
-
-                <label
+            <h3 class="mb-4">Filter Ingredients:</h3>
+           <!-- Checkbox button -->
+           <div id="ingredient-filters" class="d-flex flex-wrap gap-2 mb-4">
+            <% ingredients.forEach(function(ingredient) { %>
+                <label class="btn-check">
+                    <input
+                        type="checkbox"
+                        class="ingredient-filter"
+                        id="ingredient-<%= ingredient.id %>"
+                        value="<%= ingredient.id %>"
+                        autocomplete="off"
+                    >
+                    <label
                     class="btn btn-outline-secondary btn-sm"
                     for="ingredient-<%= ingredient.id %>"
                 >
@@ -63,10 +65,18 @@
                         <%= ingredient.count %>
                     </span>
                 </label>
-            </div>
-        <% }); %>
-            </div>
-            
+                    
+                </label>
+            <% }); %>
+        </div>
+        <!-- <br/>
+        <br/> -->
+                        <!--                     Clear filters -->
+                        <div class="d-flex align-items-center gap-3 mb-2">
+                            <button type="button" id="clear-ingredient-filters" class="theme-primary btn-outline">
+                                Clear filters
+                            </button>
+                        </div>
         </div>
 
         <div class="mb-4">

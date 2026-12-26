@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Vedersøvej 26</title>
     <link href="/app/css/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="/app/css/bootstrap/bootstrap-icons.min.css" rel="stylesheet">
     <link href="/app/css/custom_css.css" rel="stylesheet">
     <link rel="apple-touch-icon" sizes="180x180" href="/app/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/app/favicon/favicon-32x32.png">
@@ -15,16 +16,19 @@
     <meta name="msapplication-TileColor" content="#da532c">
     <meta name="theme-color" content="#ffffff">
 </head>
-<a href="/">
+<!-- <a href="/">
     <img src="/app/img/misc/android-chrome-512x512.png" style="max-width: 50px; margin: 2em 0em 0em 2em;" alt="Home" class="home-icon">
-</a>
+</a> -->
+
+
+<%- include('shared_header.ejs') %>
 
 
 <body onload="getText()">
     <script type="text/javascript" src="/app/js/bootstrap/bootstrap.bundle.min.js"></script>
     <script type="text/javascript" src="/app/js/functions.js" env_type="<%= env_type %>"></script>
+    <script src="/app/js/theme.js"></script>
     <div style="margin-top: 3em;">
-
         <div class="h-100 d-flex align-items-center justify-content-center">
             <h4>Notepad</h4>
         </div>

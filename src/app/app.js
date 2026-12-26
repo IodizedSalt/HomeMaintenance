@@ -19,11 +19,12 @@ app.use(cors({
 app.use(express.static(path.join(__dirname, '../.', '')));
 app.set("view_engine", "ejs");
 app.set("views", path.join(__dirname, '../.'));
-
 app.options('*', cors());
 
-app.get('/', function(req, res){
-  res.sendFile(__dirname + '/index.html');
+app.get('/', function(req, res) {
+  res.render('app/html/index.ejs', {
+    env_type: process.env.SCRIPT_TYPE
+});
 });
 
 app.post('/count', (req, res) => {

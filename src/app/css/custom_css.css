@@ -98,6 +98,30 @@ button.biennially:hover{
     --bs-btn-border-color: #664d03;
 }
 
+/* Checkbox button bootstrapv6.0 */
+.btn-check input:checked + .btn {
+    color: var(--bs-btn-active-color);
+    background-color: var(--bs-btn-active-bg);
+    border-color: var(--bs-btn-active-border-color);
+}
+.btn-check input:checked ~ .btn {
+    color: var(--bs-btn-active-color);
+    background-color: var(--bs-btn-active-bg);
+    border-color: var(--bs-btn-active-border-color);
+}
+
+.home-icon {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin: 0.5em;
+    transition: transform 0.2s ease;
+}
+
+.home-icon:hover {
+    transform: scale(1.1);
+}
+
 /* Stefan size */
 /* Adjust the width for smaller screens (e.g., screens smaller than 992px) */
 @media (max-width: 992px) {

@@ -112,4 +112,13 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
+    document.getElementById('clear-ingredient-filters').addEventListener('click', function() {
+        document.querySelectorAll('.ingredient-filter:checked').forEach(function(checkbox) {
+            checkbox.checked = false;
+        });
+    
+        // Reapply recipe filtering
+        filterRecipes();
+    });
+
 });
