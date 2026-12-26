@@ -1,0 +1,51 @@
+{
+    "Roasted hispi cabbage with miso butter": {
+        "image": "/app/images/recipes/roasted_hispi_cabbage_with_miso_butter.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "roasted hispi cabbage with miso butter",
+            "hispi cabbage",
+            "roasted cabbage",
+            "miso butter cabbage",
+            "hispi",
+            "hispi cabbages"
+        ],
+        "recipe_ingredients": [
+            "125 g unsalted butter, at room temperature",
+            "1 garlic clove, peeled and left whole",
+            "2 tbsp white miso paste",
+            "15g ginger, peeled and finely grated",
+            "2 tsp toasted sesame oil",
+            "1 tsp rice vinegar (or lemon juice)",
+            "2 tbsp toasted sesame seeds, plus 1 tsp extra to garnish",
+            "½ tsp chilli flakes",
+            "1tbsp light soy sauce",
+            "4 spring onions, thinly sliced (45g)",
+            "2-3 hispi cabbages (about 1.5kg)",
+            "salt"
+        ],
+        "ingredients_list": [
+            "butter",
+            "garlic",
+            "miso_paste",
+            "ginger",
+            "sesame_oil",
+            "rice_vinegar",
+            "sesame_seed",
+            "chilli_flake",
+            "soy_sauce",
+            "spring_onion",
+            "hispi_cabbage",
+            "salt"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 180°C fan.",
+            "2": "Place the first eight ingredients in the small bowl of a food processor along with 2 teaspoons of the soy sauce, half the spring onions and ¾ teaspoon of salt. Blitz until smooth, then divide the mixture equally between the cabbage wedges, spreading it all over the cut sides.",
+            "3": "Place the cabbages, cut side up, in a parchment-lined baking tray or dish, about 35cm x 25cm. Cover the tray tightly with foil and roast for 50-60 minutes. Remove the foil and increase the oven temperature to 200°C fan. Mix the remaining teaspoon of soy sauce with 1 tablespoon of water and add to the pan. Roast for another 15-20 minutes, until nicely browned.",
+            "4": "Transfer the cabbages to a serving plate and serve, with the remaining spring onions and sesame seeds scattered over."
+        }
+    }
+}

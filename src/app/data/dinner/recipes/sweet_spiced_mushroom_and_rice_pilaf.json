@@ -1,0 +1,63 @@
+{
+    "Sweet spiced mushroom and rice pilaf": {
+        "image": "/app/images/recipes/sweet_spiced_mushroom_and_rice_pilaf.jpg",
+        "category": [],
+        "cooking_time": "1hour 55 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "sweet spiced mushroom and rice pilaf",
+            "mushroom pilaf",
+            "mushroom and rice pilaf",
+            "spiced mushroom rice",
+            "mushroom rice",
+            "rice pilaf",
+            "vegetarian mushroom pilaf",
+            "mushroom pulao"
+        ],
+        "recipe_ingredients": [
+            "1-2 dried ancho chillies (15g), stems removed",
+            "30g dried porcini mushrooms",
+            "500ml vegetable stock (or chicken stock, if not vegan)",
+            "500g oyster mushrooms, left whole",
+            "500g large portobello mushrooms, stems discarded, each mushroom roughly broken by hand into 6 chunks",
+            "1 large onion, halved and cut into ½cm-thick slices",
+            "10 garlic cloves, peeled",
+            "3 cinnamon sticks",
+            "4 whole star anise",
+            "150g soft dried apricots (the plump orange kind), quartered",
+            "150ml olive oil",
+            "350g basmati rice, washed until the water runs clear and drained well",
+            "3 spring onions, thinly sliced at an angle (45g)",
+            "5g picked parsley leaves, with some stem attached",
+            "Salt and black pepper"
+        ],
+        "ingredients_list": [
+            "ancho_chilli",
+            "porcini_mushroom",
+            "vegetable_stock",
+            "oyster_mushroom",
+            "portobello_mushroom",
+            "onion",
+            "garlic",
+            "cinnamon",
+            "star_anise",
+            "dried_apricot",
+            "olive_oil",
+            "basmati_rice",
+            "spring_onion",
+            "parsley",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 220°C fan.",
+            "2": "Put the ancho chillies into a heatproof bowl and pour over enough boiling water to cover. Rehydrate for 20 minutes, then drain off the soaking liquid (save it for another use) and roughly chop the chillies, seeds and all.",
+            "3": "Meanwhile, put the dried mushrooms, stock, 350ml of water, 1 ¼ teaspoons of salt and a good grind of pepper into a medium saucepan on a medium-high heat. Bring to a simmer, then set aside.",
+            "4": "Put the oyster and portobello mushrooms, onion, garlic, chopped chillies, whole spices, apricots, 120ml of oil, 1 teaspoon of salt and a good grind of pepper into a roasting tin about 34cm x 26cm in size. Give everything a good stir, then bake for 40 minutes, stirring halfway through, until well browned.",
+            "5": "Remove from the oven and transfer about half the mixture to a medium bowl. Stir the rice into the remaining mixture in the toasting tin and set aside.",
+            "6": "Bring the porcini mixture back up to a simmer. Pour this over the rice mixture and, without stirring, cover the tin tightly with foil. Bake for 25 minutes, until the rice is cooked through. Leave to sit, covered, for 10 minutes. Remove the foil and gently mix everything together.",
+            "7": "Add spring onions, parsley and remaining 2 tablespoons of oil to the reserved mushroom mixture, stirring to combine. Spoon this over the rice and serve."
+        }
+    }
+}

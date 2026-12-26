@@ -1,0 +1,48 @@
+{
+    "Baked pumpkin with Chili-yoghurt and Coriander sauce": {
+        "image": "/app/images/recipes/baked_pumpkin_with_chili_yoghurt_and_coriander_sauce.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "baked pumpkin with chili yoghurt and coriander sauce",
+            "baked pumpkin",
+            "pumpkin with chili yoghurt",
+            "pumpkin coriander sauce",
+            "chili yoghurt",
+            "hokkaido pumpkin",
+            "butternut squash"
+        ],
+        "recipe_ingredients": [
+            "1 small Hokkaido pumpkin or 1 large butternut squash (1400 g)",
+            "1 tsp ground cinnamon",
+            "just under 1 dl olive oil",
+            "50 g coriander, stalks and leaves, plus extra leaves for garnish",
+            "1 small garlic clove, crushed",
+            "20 g pumpkin seeds",
+            "200 g Greek yogurt",
+            "1½ tsp Sriracha (or another salty chili sauce)",
+            "salt and black pepper"
+        ],
+        "ingredients_list": [
+            "pumpkin",
+            "cinnamon",
+            "olive_oil",
+            "coriander",
+            "garlic",
+            "pumpkin_seed",
+            "greek_yogurt",
+            "sriracha",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 220°C.",
+            "2": "Cut the pumpkin in half lengthwise, scrape out the seeds, and then cut the two halves into wedges approximately 2 × 7 cm. The pumpkin should not be peeled. Place the pumpkin pieces in a large bowl together with cinnamon, 2 tbsp olive oil, ¾ tsp salt and a good grind of black pepper. Toss everything together so that the pieces are evenly coated with oil and spices. Then spread them out on two baking trays with the skin side facing down and roast them in the oven for 35–40 minutes, until they are tender and beginning to develop some color. Remove them and let them cool.",
+            "3": "Now prepare the herb oil: Chop the coriander, garlic, 4 tbsp oil and a good pinch of salt together into a smooth purée in a small food processor.",
+            "4": "Turn the oven down to 180°C. Spread the pumpkin seeds out on a baking tray and roast them in the oven for 8 minutes, until the skins crack and they are light and crisp. Then remove them from the oven and let them cool.",
+            "5": "Lightly stir the yogurt and Sriracha sauce together just before serving. Arrange the pumpkin pieces on a platter, and drizzle them with the spicy yogurt sauce, followed by the herb oil (the two can also be stirred lightly together if you prefer). Sprinkle the pumpkin seeds and extra coriander leaves over the top and serve."
+        }
+    }
+}

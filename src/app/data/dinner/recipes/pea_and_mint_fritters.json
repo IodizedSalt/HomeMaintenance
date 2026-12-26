@@ -1,0 +1,60 @@
+{
+    "Pea and Mint fritters": {
+        "image": "/app/images/recipes/pea_and_mint_fritters.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "pea and mint fritters",
+            "pea fritters",
+            "mint fritters",
+            "green pea fritters",
+            "peas",
+            "vegetarian fritters",
+            "pea patties"
+        ],
+        "recipe_ingredients": [
+            "3 tbsp olive oil",
+            "6 spring onions, finely chopped (300 g)",
+            "1 tbsp white wine vinegar",
+            "700 g frozen peas",
+            "20 g mint leaves, finely chopped",
+            "1 clove garlic, crushed",
+            "4 eggs",
+            "100 g flour",
+            "150 g panko rasp",
+            "Sunflower oil for frying",
+            "Salt and black pepper",
+            "1 tsp dried mint",
+            "120 g crème fraiche 9%",
+            "1 tbsp olive oil"
+        ],
+        "ingredients_list": [
+            "olive_oil",
+            "spring_onion",
+            "white_wine_vinegar",
+            "pea",
+            "mint",
+            "garlic",
+            "egg",
+            "flour",
+            "panko",
+            "sunflower_oil",
+            "salt",
+            "black_pepper",
+            "mint",
+            "creme_fraiche"
+        ],
+        "recipe_steps": {
+            "1": "First, prepare the cold sauce. Combine all the ingredients for the sauce in a bowl with ¼ tsp salt and a little black pepper. Stir thoroughly and leave the sauce in the refrigerator until ready to use.",
+            "2": "Heat the olive oil in a medium-sized sauté pan. Add the spring onions and sauté over medium heat for 15 – 20 minutes, stirring frequently, until they are soft. Add the vinegar and cook for another 2 minutes, then remove the pan from the heat.",
+            "3": "Pour the peas into a food processor and chop them briefly into a coarse paste. Add the spring onions, mint, garlic, 1 egg, ¼ tsp salt and a good grind of black pepper.",
+            "4": "Place baking paper in a roasting pan that can fit in the freezer and shape the pea mixture into 16 fritters (approximately 60 g each), 2 cm thick and 7 cm in diameter. Freeze them for a couple of hours so that they become firm.",
+            "5": "Beat the remaining eggs in a bowl and whisk them lightly together. Pour the flour into a separate bowl and panko rasp in another one. Take the fritters out of the freezer and one at a time dip them first in the flour, then in the eggs, and finally in the rasp. You can now either place them back to the freezer for the later use or let them thaw for 1 hour. It is important that they are halfway thawed before frying.",
+            "6": "Preheat the oven to 220°C.",
+            "7": "Pour sunflower oil into a medium-sized frying pan to a depth of approximately 2½ cm. Heat the oil in a middle heat for 5 minutes. Lower the heat and fry the fritters for 5 minutes. Turn them halfway through so that they become golden brown.",
+            "8": "Place them on a baking tray and heat them through in the oven for 5 minutes. Serve the fritters immediately with the sauce drizzled over or alongside."
+        }
+    }
+}

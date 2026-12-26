@@ -47,22 +47,61 @@ router.get("/dinner", function (req, res) {
     );
 });
 // Specific recipe new page
+// Specific recipe new page
 router.get("/dinner/recipe/:title", function (req, res) {
 
-    const recipeFile = req.params.title
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "") // Remove accents
-        .replace(/['’]/g, "")            // Remove apostrophes
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "_")     // Replace spaces and punctuation
-        .replace(/^_+|_+$/g, "")         // Remove leading/trailing underscores
-        + ".json";
+    const normalizeTitle = function (title) {
+        return title
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/['’]/g, "")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "_")
+            .replace(/^_+|_+$/g, "");
+    };
 
-    const recipePath = path.join(
+    const normalizedTitle = normalizeTitle(req.params.title);
+
+    const recipeDirectory = path.join(
         __dirname,
-        "data/dinner/recipes",
-        recipeFile
+        "data/dinner/recipes"
     );
+
+    let recipeFile = normalizedTitle + ".json";
+
+    let recipePath = path.join(recipeDirectory, recipeFile);
+
+    // If exact filename doesn't exist, find the best word match
+    if (!fs.existsSync(recipePath)) {
+        const titleWords = normalizedTitle.split("_");
+
+        const files = fs.readdirSync(recipeDirectory)
+            .filter(function (file) {
+                return file.endsWith(".json");
+            });
+
+        const matches = files.map(function (file) {
+            const fileWords = normalizeTitle(file.replace(/\.json$/, "")).split("_");
+
+            const matchingWords = titleWords.filter(function (word) {
+                return fileWords.includes(word);
+            });
+
+            return {
+                file: file,
+                score: matchingWords.length / titleWords.length
+            };
+        });
+
+        matches.sort(function (a, b) {
+            return b.score - a.score;
+        });
+
+        if (matches.length && matches[0].score >= 0.6) {
+            recipeFile = matches[0].file;
+            recipePath = path.join(recipeDirectory, recipeFile);
+        }
+    }
 
     console.log("Loading recipe:", recipeFile);
 

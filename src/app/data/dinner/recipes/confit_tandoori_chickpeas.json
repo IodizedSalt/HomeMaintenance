@@ -1,0 +1,63 @@
+{
+    "Confit Tandoori Chickpeas": {
+        "image": "/app/images/recipes/confit_tandoori_chickpeas.jpg",
+        "category": [],
+        "cooking_time": "1 hour 20 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "confit tandoori chickpeas",
+            "tandoori chickpeas",
+            "confit chickpeas",
+            "chickpeas",
+            "chickpea",
+            "spiced chickpeas",
+            "indian chickpeas",
+            "chickpeas with yoghurt"
+        ],
+        "recipe_ingredients": [
+            "2 tins of chickpeas (800 g), drained (480 g)",
+            "11 garlic cloves, peeled, 10 left whole and 1 crushed",
+            "30 g fresh ginger, peeled and julienned",
+            "400 g datterini or regular cherry tomatoes",
+            "3 red chillies, mild or spicy, a slit cut down their length",
+            "1 tbsp tomato paste",
+            "2 tsp coriander seeds, roughly crushed with a pestle and mortar",
+            "2 tsp ground turmeric",
+            "½ tsp chilli flakes",
+            "2 tsp red Kashmiri chilli powder",
+            "1 tsp caster sugar",
+            "200 ml olive oil",
+            "180 g Greek-style yoghurt",
+            "15 g picked mint leaves",
+            "30 g fresh coriander, roughly chopped",
+            "2–3 limes, juiced to get 1 tbsp, plus the rest cut into wedges to serve",
+            "Salt"
+        ],
+        "ingredients_list": [
+            "chickpea",
+            "garlic",
+            "ginger",
+            "cherry_tomato",
+            "red_chilli",
+            "tomato_paste",
+            "coriander_seed",
+            "turmeric",
+            "chilli_flakes",
+            "kashmiri_chilli_powder",
+            "caster_sugar",
+            "olive_oil",
+            "greek_yoghurt",
+            "mint",
+            "coriander",
+            "lime",
+            "salt"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 150°C fan.",
+            "2": "Put the chickpeas, whole garlic cloves, ginger, tomatoes, chillies, tomato paste, spices, sugar, oil and 1 teaspoon of salt into a large saute pan, for which you have a lid, and mix everything together to combine. Cover with the lid, transfer to the oven and cook for 75 minutes, stirring halfway through, until the aromatics have softened and the tomatoes have nicely broken down.",
+            "3": "Meanwhile, put the yoghurt, mint, fresh coriander, lime juice, crushed garlic and ¼ teaspoon of salt into a food processor and blitz until smooth and the herbs are finely chopped.",
+            "4": "Serve the chickpeas directly from the pan, with the yoghurt and lime wedges alongside."
+        }
+    }
+}

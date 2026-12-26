@@ -1,0 +1,57 @@
+{
+  "sweet_potato_racuchy": {
+    "image": "/app/images/recipes/sweet_potato_racuchy.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": [],
+    "keywords": [
+      "sweet potato racuchy",
+      "sweet potato pancakes",
+      "sweet potato fritters",
+      "racuchy",
+      "racuchy pancakes",
+      "sweetpotato racuchy",
+      "potato racuchy"
+    ],
+    "recipe_ingredients": [
+      "1 kg sweet potatoes, peeled and cut into large chunks",
+      "2 tsp soy sauce",
+      "100 g flour",
+      "1 tsp salt",
+      "½ tsp sugar",
+      "3 tbsp finely chopped spring onions",
+      "½ tsp finely chopped fresh red chili (or more, if desired)",
+      "Butter, for frying",
+      "50 g Greek yogurt",
+      "50 g sour cream",
+      "2 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "1 tbsp chopped coriander (cilantro)",
+      "Salt and black pepper"
+    ],
+    "ingredients_list": [
+      "sweet_potato",
+      "soy_sauce",
+      "flour",
+      "salt",
+      "sugar",
+      "spring_onion",
+      "red_chili",
+      "butter",
+      "greek_yogurt",
+      "sour_cream",
+      "olive_oil",
+      "lemon",
+      "coriander",
+      "salt",
+      "black_pepper"
+    ],
+    "recipe_steps": {
+      "1": "Boil the sweet potatoes until very tender. Drain them and leave them in a colander for at least 1 hour so excess moisture can evaporate.",
+      "2": "Meanwhile, mix all the sauce ingredients together and set aside.",
+      "3": "Transfer the sweet potatoes to a bowl once they have released most of their liquid. Add the remaining pancake ingredients (except the butter). Mix everything together, preferably by hand, until the batter is smooth and uniform. Avoid overmixing. The batter should be sticky and fairly thick. Add a little more flour if it seems too loose.",
+      "4": "Melt a little butter in a non-stick frying pan. Place a tablespoon of batter in the pan and flatten it with the back of the spoon into a rough circle about 5 cm in diameter and 1 cm thick. Fry the sweet potato pancakes over medium heat for about 6 minutes on each side, or until they develop a beautiful golden-brown crust. Transfer the cooked pancakes to paper towels to absorb excess butter. Serve warm or lukewarm with yogurt sauce."
+    }
+  }
+}

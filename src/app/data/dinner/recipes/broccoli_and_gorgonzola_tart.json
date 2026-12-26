@@ -1,0 +1,56 @@
+{
+  "broccoli_and_gorgonzola_tart": {
+    "image": "/app/images/recipes/broccoli_and_gorgonzola_tart.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "6",
+    "comments": ["Ottolenghi, Plenty, p. 92"],
+    "keywords": [
+      "broccoli and gorgonzola tart",
+      "broccoli gorgonzola tart",
+      "gorgonzola and broccoli pie",
+      "broccoli cheese tart",
+      "blue cheese broccoli tart",
+      "broccoli tart",
+      "gorgonzola tart"
+    ],
+    "recipe_ingredients": [
+      "500 g puff pastry",
+      "2 broccoli (700 g in total), cut into florets",
+      "25 g butter",
+      "3 – 4 leeks sliced in thin slices",
+      "1 ½ dl whipped cream",
+      "¾ dl water",
+      "15 g chives, chopped",
+      "15 g tarragon",
+      "3 tbsp mustard",
+      "1 tsp salt",
+      "Black pepper",
+      "200 g gorgonzola, cut into medium-size pieces",
+      "1 whipped egg"
+    ],
+    "ingredients_list": [
+      "puff_pastry",
+      "broccoli",
+      "butter",
+      "leek",
+      "whipping_cream",
+      "water",
+      "chive",
+      "tarragon",
+      "mustard",
+      "salt",
+      "black_pepper",
+      "gorgonzola",
+      "egg"
+    ],
+    "recipe_steps": {
+      "1": "Preheat the oven to 200°C. Roll two thirds of the puff pastry out into a circle that is 2 mm thick and large enough to line a tart tin with a loose base measuring 25 cm in diameter. Cut off any excess pastry. Roll the remaining pastry into a thinner circle, large enough to cover the surface of the tart, and place it on a plate. Place both tart base and tart lid in the freezer for 10 minutes.",
+      "2": "Place a large sheet of baking paper over the tart shell and fill it with baking beans (dried or ceramic). Pre-bake for 15-20 minutes, or until lightly golden. Remove the beans and paper and bake the base for another 5 minutes, or until the bottom is also golden. Leave to cool.",
+      "3": "While the tart base is still in the oven, cook the broccoli florets in boiling water for 2 minutes, or until tender but still firm. Pour into a colander, rinse with plenty of cold water and leave to drain.",
+      "4": "Melt the butter in a saucepan and fry the leeks over low heat for 10-15 minutes until soft, but not brown. Add the cream, water, chives, tarragon, mustard, salt and a little black pepper. Stir thoroughly and take the pan off heat.",
+      "5": "Spread the leek mixture over the bottom of the tart. Scatter the broccoli florets over it, then arrange the gorgonzola pieces on top. Brush the rim of the tart with beaten egg and place the tart lid on. Press it lightly down around the edges to seal.",
+      "6": "Brush the lid with the remaining egg and bake the tart for about 30 minutes, or until the tart is beautifully golden brown. Let the tart cool slightly before removing it from the tin."
+    }
+  }
+}

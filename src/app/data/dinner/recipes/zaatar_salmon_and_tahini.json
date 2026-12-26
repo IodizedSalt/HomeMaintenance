@@ -1,0 +1,51 @@
+{
+    "Zaatar salmon and tahini": {
+        "image": "/app/images/recipes/zaatar_salmon_and_tahini.jpg",
+        "category": [],
+        "cooking_time": "20 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "zaatar salmon and tahini",
+            "zaatar salmon",
+            "za'atar salmon",
+            "salmon with tahini",
+            "tahini salmon",
+            "zaatar",
+            "salmon"
+        ],
+        "recipe_ingredients": [
+            "4 salmon fillets (600g), skin on and pin bones removed",
+            "2 tbsp zaatar",
+            "2 tsp sumac, plus ½ tsp extra for sprinkling",
+            "60ml olive oil",
+            "250g baby spinach",
+            "90g tahini",
+            "3 garlic cloves, crushed",
+            "3½ tbsp lemon juice",
+            "1½ tbsp roughly chopped coriander leaves",
+            "Salt and black pepper"
+        ],
+        "ingredients_list": [
+            "salmon",
+            "zaatar",
+            "sumac",
+            "olive_oil",
+            "spinach",
+            "tahini",
+            "garlic",
+            "lemon_juice",
+            "coriander",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 220°C fan.",
+            "2": "Pat dry the salmon and sprinkle with salt and pepper. In a small bowl, combine the zaatar and sumac, then sprinkle this all over the top of the salmon to create a crust.",
+            "3": "Place a large ovenproof saute pan on a medium-high heat and add a tablespoon of oil. Once hot, add the spinach and a pinch each of salt and pepper and cook for 2-3 minutes, until just wilted.",
+            "4": "Top with the salmon, skin side down, and drizzle the top of the fish with 2 tablespoons of olive oil. Bake for 5 minutes.",
+            "5": "Meanwhile, in a small bowl whisk together the tahini, garlic, 2 1/2 tablespoons of lemon juice, a good pinch of salt and 100ml of water until smooth and quite runny.",
+            "6": "When ready, remove the pan from the oven and pour the tahini all around the salmon (but not on the fish at all). Bake for another 5 minutes, or until the fish is cooked through and the tahini is bubbling. Spoon over the remaining tablespoon each of lemon juice and oil and top with the coriander and extra sumac."
+        }
+    }
+}

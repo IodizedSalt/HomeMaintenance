@@ -1,0 +1,59 @@
+{
+  "fried_noodles": {
+    "image": "/app/images/recipes/fried_noodles.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "2",
+    "comments": ["Ottolenghi, Plenty, p. 185"],
+    "keywords": [
+      "fried noodles",
+      "stir fried noodles",
+      "stir-fried noodles",
+      "asian fried noodles",
+      "tofu noodles",
+      "vegetable fried noodles",
+      "fried egg noodles"
+    ],
+    "recipe_ingredients": [
+      "2 tbsp peanut oil",
+      "½ onion, chopped in dices",
+      "220 g firm tofu, cut into 1 cm thick strips",
+      "100 g green beans, trimmed and cut in half diagonally",
+      "100 g choi sum (or pak choi), cut into large pieces (both stems and leaves)",
+      "300 g fresh egg noodles",
+      "1 ½ tsp ground coriander",
+      "1 tsp ground cumin",
+      "2 tbsp sambal oelek (or other not-too-sweet chili sauce), plus extra for serving",
+      "2 tsp soy sauce",
+      "2 tsp light soy sauce",
+      "1 tbsp water",
+      "50 g bean sprouts",
+      "1 handful iceberg lettuce, finely shredded",
+      "1 tbsp roasted shallots (roasted onions also work)",
+      "Lemon wedges"
+    ],
+    "ingredients_list": [
+      "peanut_oil",
+      "onion",
+      "tofu",
+      "green_bean",
+      "choi_sum",
+      "egg_noodle",
+      "coriander",
+      "cumin",
+      "sambal_oelek",
+      "soy_sauce",
+      "light_soy_sauce",
+      "water",
+      "bean_sprout",
+      "iceberg_lettuce",
+      "shallot",
+      "lemon"
+    ],
+    "recipe_steps": {
+      "1": "Heat a wok or large frying pan over high heat. Pour in the oil. When the wok is very hot, add the onions and stir-fry for about 1 minute. Add the tofu and green beans and cook for another 2–3 minutes, until the tofu has taken on a little color. Stir carefully so the tofu does not break apart.",
+      "2": "Add the choi sum pieces. Add the noodles when the vegetables are starting to soften. Turn the ingredients gently and stir-fry the noodles for about 2 minutes. Add the spices, sambal oelek, soy sauce, water and bean sprouts. Let everything cook carefully for around 1 minute until the noodles are almost tender.",
+      "3": "Remove the wok from the heat. Sprinkle the shredded iceberg lettuce over the whole dish. Portion the dish and sprinkle with the roasted shallots. Serve the noodles with lemon wedges and a small bowl of extra sambal oelek."
+    }
+  }
+}

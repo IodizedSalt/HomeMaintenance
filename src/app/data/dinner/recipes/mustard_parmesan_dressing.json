@@ -1,0 +1,32 @@
+{
+    "Mustard Parmesan dressing": {
+        "image": "/app/images/recipes/mustard_parmesan_dressing.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "",
+        "comments": [],
+        "keywords": [
+            "mustard parmesan dressing"
+        ],
+        "recipe_ingredients": [
+            "¾ tbsp Dijon mustard",
+            "2 garlic cloves, crushed",
+            "25g Parmesan, finely grated",
+            "3 tbsp lemon juice",
+            "75ml olive oil",
+            "Salt and pepper"
+        ],
+        "ingredients_list": [
+            "dijon_mustard",
+            "garlic",
+            "parmesan",
+            "lemon_juice",
+            "olive_oil",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Make the dressing by putting all the ingredients into a bowl with ¼ teaspoon of salt and a good grind of pepper and whisking until combined."
+        }
+    }
+}

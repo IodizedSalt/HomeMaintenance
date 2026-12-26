@@ -1,0 +1,62 @@
+{
+  "halloween_souffles": {
+    "image": "/app/images/recipes/halloween_souffles.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": [],
+    "keywords": [
+      "halloween souffles",
+      "halloween soufflés",
+      "pumpkin souffles",
+      "pumpkin soufflés",
+      "pumpkin souffle",
+      "pumpkin soufflé",
+      "pumpkin cheese souffle"
+    ],
+    "recipe_ingredients": [
+      "350 to 450 g pumpkin (with skin)",
+      "Olive oil",
+      "¾ tsp fine brown sugar",
+      "35 g hazelnuts",
+      "30 g butter, melted, for greasing",
+      "25 g unsalted butter",
+      "25 g flour",
+      "2½ dl milk",
+      "2 large, pasteurized egg yolks",
+      "¼ tsp chili flakes",
+      "1 tbsp chopped marjoram",
+      "70 g mature goat cheese, grated",
+      "3 large, pasteurized egg whites",
+      "70 g sour cream",
+      "2 tbsp chopped chives",
+      "Salt"
+    ],
+    "ingredients_list": [
+      "pumpkin",
+      "olive_oil",
+      "brown_sugar",
+      "hazelnut",
+      "butter",
+      "butter",
+      "flour",
+      "milk",
+      "egg_yolk",
+      "chili_flake",
+      "marjoram",
+      "goat_cheese",
+      "egg_white",
+      "sour_cream",
+      "chive",
+      "salt"
+    ],
+    "recipe_steps": {
+      "1": "Preheat the oven to 180°C. Cut the pumpkin into quarters or eighths, depending on its size. Scoop out the seeds with a spoon. Place the pumpkin pieces skin-side down in a roasting pan. Drizzle with a little olive oil and sprinkle with the brown sugar and ½ tsp salt. Bake for 45 minutes, or until tender. Let cool slightly. Scoop out the flesh and blend or mash until smooth. You will need exactly 120 g pumpkin purée for the soufflés.",
+      "2": "Increase the oven temperature to 200°C and place a baking tray on the top shelf. This helps the soufflés rise. Chill the soufflé dishes or deep plates in the refrigerator until completely cold.",
+      "3": "Finely grind the hazelnuts in a blender or food processor. Brush the chilled dishes thoroughly with the melted butter, add the ground hazelnuts, and rotate the dishes so that the base and sides are evenly coated. Shake out any excess and set aside.",
+      "4": "Melt 25 g unsalted butter in a large saucepan over medium heat. Stir in the flour and cook for 1 minute. Gradually add the milk, stirring constantly with a wooden spoon, until the sauce is thick and bubbling. Mix the 120 g pumpkin purée with the egg yolks, chili flakes, marjoram, goat cheese, and ¾ tsp salt. Add the sauce and stir until smooth.",
+      "5": "Beat the egg whites in a large clean glass or stainless-steel bowl until stiff but not dry. Fold a small amount of the egg whites into the pumpkin mixture to loosen it, then gently fold in the remaining egg whites using a large metal spoon, keeping as much air in the mixture as possible.",
+      "6": "Fill the prepared dishes to within 1 cm of the rim. Place them on the hot baking tray and bake for 10 to 14 minutes, or until well risen and golden. Meanwhile, stir the chives into the sour cream. Serve the soufflés immediately with the chive sour cream."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+    "Barley and Lentils with Mushrooms and sweet spices": {
+        "image": "/app/images/recipes/barley_and_lentils_with_mushrooms_and_sweet_spices.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "barley and lentils with mushrooms and sweet spices",
+            "barley and lentils",
+            "lentils with mushrooms",
+            "mushroom barley",
+            "barley lentil dish",
+            "ottolenghi barley",
+            "spiced lentils"
+        ],
+        "recipe_ingredients": [
+            "20 g dried porcini mushrooms",
+            "120 g whole barley, soaked in cold water overnight",
+            "170 g brown lentils",
+            "2 medium onions (240 g); one peeled, halved and cut into thin slices; the other peeled, halved and cut into 2 cm wide wedges",
+            "2 tbsp plain flour",
+            "Approx. 6 dl sunflower oil, for deep-frying",
+            "2 tbsp olive oil",
+            "1½ tsp ground cumin",
+            "1 tsp ground allspice",
+            "1 tsp ground cinnamon",
+            "3 large portobello mushrooms, cut into 1 cm slices (250 g)",
+            "Peel of 1 lemon, peeled off in long strips",
+            "½ tsp sugar",
+            "1 tbsp dried mint",
+            "1 tbsp lemon juice",
+            "10 g dill, coarsely chopped",
+            "10 g parsley, coarsely chopped",
+            "60 g crème fraiche 9% (can be omitted)",
+            "Salt and black pepper"
+        ],
+        "ingredients_list": [
+            "porcini_mushroom",
+            "barley",
+            "lentil",
+            "onion",
+            "flour",
+            "sunflower_oil",
+            "olive_oil",
+            "cumin",
+            "allspice",
+            "cinnamon",
+            "portobello_mushroom",
+            "lemon",
+            "sugar",
+            "mint",
+            "lemon_juice",
+            "dill",
+            "parsley",
+            "creme_fraiche",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Place the dried porcini mushrooms in a bowl, pour 4 dl boiling water over them, and leave them to soak for 1 hour. Then remove the rehydrated mushrooms and pour the soaking liquid through a fine sieve so that any sand that may be present is filtered out. Return the mushrooms to the water.",
+            "2": "Drain the water from the barley, rinse it under cold running water, and place it in a large pot together with the lentils. Pour plenty of water over them, so that it stands approximately 5 cm above the barley and lentils and bring to a boil over high heat. Turn down to medium-high heat and let everything simmer for 15–20 minutes, until both the lentils and barley are tender but still hold their shape. Drain the water and let the barley and lentils cool in a medium-sized bowl.",
+            "3": "Place the onion slices in a small bowl, sprinkle with flour, and shake the bowl gently. Pour sufficient sunflower oil into a medium-sized saucepan so that it reaches 2 cm up the sides. Heat it over high heat and fry half of the flour-coated onions for 3–4 minutes, until golden brown. Remove them with a slotted spoon and place them on a plate lined with kitchen paper. Repeat with the remaining onion slices, set them aside, and let them cool.",
+            "4": "Fry the onion wedges in the olive oil in a large sauté pan over high heat for 5 minutes, stirring frequently, until brown and tender. Add the ground spices, fry in the oil for 30 seconds, and then add the portobello mushrooms, strips of lemon peel, sugar and ½ tsp salt. Fry everything for another 3 minutes, stirring regularly, until the mushrooms begin to soften and take on colour. Add the porcini mushrooms and soaking liquid, and let everything cook for 5 minutes, until only approximately 6 tbsp liquid remains in the pan. Turn down to low heat, add the lentils and barley together with the dried mint, ¾ tsp salt and a large grind of black pepper. Gently mix everything together and let it heat through for 1 minute. Remove the pan from the heat and add the lemon juice, dill, parsley and crispy onions. Arrange everything on a serving platter or on individual plates, and serve the dish warm, optionally with a spoonful of crème fraiche on top."
+        }
+    }
+}

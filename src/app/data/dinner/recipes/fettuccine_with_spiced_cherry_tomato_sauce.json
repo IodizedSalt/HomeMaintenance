@@ -1,0 +1,44 @@
+{
+  "fettuccine_with_spiced_cherry_tomato_sauce": {
+    "image": "/app/images/recipes/fettuccine_with_spiced_cherry_tomato_sauce.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": [],
+    "keywords": [
+      "fettuccine with spiced cherry tomato sauce",
+      "fettuccine",
+      "spiced cherry tomato sauce",
+      "cherry tomato pasta",
+      "tomato fettuccine",
+      "fettuccini",
+      "fettucine"
+    ],
+    "recipe_ingredients": [
+      "About 1 dl olive oil",
+      "2 garlic cloves, sliced into thin pieces",
+      "1 kg cherry tomatoes, halved",
+      "½ tsp sugar (or a little more or less, depending on the tomatoes' acidity)",
+      "1 dried ancho chili, broken into smaller pieces",
+      "20 g basil leaves",
+      "400 g fettuccine (or spaghetti)",
+      "35 g Parmesan, finely grated",
+      "Salt"
+    ],
+    "ingredients_list": [
+      "olive_oil",
+      "garlic",
+      "cherry_tomato",
+      "sugar",
+      "ancho_chili",
+      "basil",
+      "fettuccine",
+      "parmesan",
+      "salt"
+    ],
+    "recipe_steps": {
+      "1": "Heat ¾ of the olive oil in a large sauté pan over medium-high heat. Add the garlic and fry for 1 minute, stirring regularly, until it begins to brown. Add the tomatoes carefully so that the oil does not splatter, together with the sugar, chili, and ½ tsp salt. Pour in 2 dl water and stir for about 4 minutes, until the tomatoes start to soften and the liquid bubbles. Reduce to medium-low heat and let everything simmer gently for about 1 hour, stirring occasionally, until the tomatoes and ancho chili have cooked down and the sauce has thickened. Stir in the basil and let the sauce stand warm until needed.",
+      "2": "Bring a large pot of salted water to a boil and cook the pasta according to the package instructions until al dente (10-12 minutes). Drain the pasta and toss it with the sauce. Divide between bowls and sprinkle with the Parmesan before serving."
+    }
+  }
+}

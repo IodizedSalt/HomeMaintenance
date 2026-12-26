@@ -1,0 +1,51 @@
+{
+  "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili": {
+    "image": "/app/images/recipes/roasted_butternut_squash_with_sweet_spices_lime_and_green_chili.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "4 - 6",
+    "comments": ["Ottolenghi, Plenty, p. 65"],
+    "keywords": [
+      "roasted butternut squash with sweet spices lime and green chili",
+      "roasted butternut squash",
+      "butternut squash with lime",
+      "spiced butternut squash",
+      "roasted squash with green chili",
+      "butternut squash with cardamom",
+      "butternut squash with allspice"
+    ],
+    "recipe_ingredients": [
+      "2 whole limes",
+      "4 tbsp olive oil",
+      "1 medium butternut squash (about 900 g)",
+      "2 tbsp cardamom pods",
+      "1 tsp allspice",
+      "100 g Greek yogurt",
+      "30 g tahini",
+      "1 tbsp lime juice",
+      "1 fresh green chili, thinly sliced",
+      "10 g coriander leaves",
+      "Flaky sea salt"
+    ],
+    "ingredients_list": [
+      "lime",
+      "olive_oil",
+      "butternut_squash",
+      "cardamom_pod",
+      "allspice",
+      "greek_yogurt",
+      "tahini",
+      "lime",
+      "green_chili",
+      "coriander",
+      "sea_salt"
+    ],
+    "recipe_steps": {
+      "1": "Preheat the oven to 210°C. Cut the top and bottom off the limes with a small sharp knife. Stand them upright on a cutting board and slice away the peel and white pith following the curve of the fruit. Cut the limes into quarters, then slice each quarter into 1–2 mm thick slices. Place them in a small bowl, sprinkle with a little salt, drizzle with 1 tbsp olive oil, toss gently, and set aside.",
+      "2": "Halve the butternut squash lengthwise, scoop out and discard the seeds, then cut both halves crosswise into slices about 1 cm thick. Arrange the slices on a baking-paper-lined baking tray.",
+      "3": "Crush the cardamom pods in a mortar just enough for the seeds to fall out. Discard the pods and coarsely grind the seeds. Place the ground cardamom seeds in a small bowl, add the allspice and the remaining 3 tbsp olive oil, and mix well. Brush the squash slices with the spice mixture. Sprinkle with a little salt and roast in the oven for about 15 minutes, or until the squash is tender when pierced with the tip of a sharp knife. Remove from the oven and allow to cool. Peel the skin off the squash slices if desired or leave it on.",
+      "4": "Meanwhile, stir together the yogurt, tahini, lime juice, 2 tbsp water, and a pinch of salt. The sauce should be thick but pourable. Add a little more water if needed.",
+      "5": "Arrange the cooled squash slices on a serving platter and drizzle with the yogurt sauce. Scatter the lime slices over the top, drizzle over any juices from the bowl, and sprinkle with the sliced chili. Finish with the coriander leaves and serve immediately."
+    }
+  }
+}

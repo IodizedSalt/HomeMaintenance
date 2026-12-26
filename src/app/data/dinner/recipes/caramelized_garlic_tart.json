@@ -1,0 +1,58 @@
+{
+  "caramelized_garlic_tart": {
+    "image": "/app/images/recipes/caramelized_garlic_tart.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "8",
+    "comments": [],
+    "keywords": [
+      "caramelized garlic tart",
+      "caramelised garlic tart",
+      "caramelized garlic pie",
+      "caramelised garlic pie",
+      "garlic tart",
+      "caramelized garlic",
+      "caramelised garlic"
+    ],
+    "recipe_ingredients": [
+      "375 g ready-made puff pastry (made with butter only)",
+      "3 medium garlic bulbs, cloves separated and peeled",
+      "1 tbsp olive oil",
+      "1 tsp balsamic vinegar",
+      "2½ dl water",
+      "¾ tbsp sugar",
+      "1 tbsp chopped rosemary",
+      "1 tbsp chopped thyme, plus a few whole sprigs for garnish",
+      "120 g soft, creamy goat cheese",
+      "120 g firm, aged goat cheese (such as goat Gouda)",
+      "2 eggs",
+      "1 dl whipping cream",
+      "100 g crème fraiche (38%)",
+      "Salt and black pepper"
+    ],
+    "ingredients_list": [
+      "puff_pastry",
+      "garlic",
+      "olive_oil",
+      "balsamic_vinegar",
+      "water",
+      "sugar",
+      "rosemary",
+      "thyme",
+      "goat_cheese",
+      "goat_cheese",
+      "egg",
+      "whipping_cream",
+      "creme_fraiche",
+      "salt",
+      "black_pepper"
+    ],
+    "recipe_steps": {
+      "1": "Lightly grease a loose-bottomed tart form. Roll out the puff pastry into a circle large enough to line the form, leaving a little extra hanging over the edge. Place the pastry in the form. Chill for about 20 minutes.",
+      "2": "Preheat the oven to 180°C. Bake the pastry for 20 minutes until golden. Set aside, leaving the oven on.",
+      "3": "While the tart shell is baking, place the garlic cloves in a small saucepan and cover generously with water. Bring to boil and blanch the cloves for 3 minutes. Drain thoroughly. Place the garlic cloves back to the saucepan and add the olive oil. Fry over high heat for 2 minutes. Add the balsamic vinegar and water and bring to boil. Reduce to a gentle simmer for 10 minutes. Add the sugar, rosemary, chopped thyme, and ½ tsp salt. Continue simmering over medium heat for another 10 minutes, or until most of the liquid has evaporated and the garlic is coated in a dark, caramel-like syrup. Set aside.",
+      "4": "Crumble both types of goat cheese into pieces and scatter them over the tart shell. Distribute the caramelized garlic cloves and syrup evenly over the cheese. In a bowl, whisk together the eggs, cream, crème fraiche, a little salt, and black pepper. Pour the egg mixture into the tart, filling the gaps while still allowing the garlic and cheese to remain visible above the surface.",
+      "5": "Reduce the oven temperature to 160°C. Bake the tart for 35–45 minutes, until the filling is set and the top is golden brown. Remove the tart from the oven and allow it to cool slightly."
+    }
+  }
+}

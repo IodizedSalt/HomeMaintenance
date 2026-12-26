@@ -1,0 +1,56 @@
+{
+    "Carrot and Mung Bean Salad": {
+        "image": "/app/images/recipes/carrot_and_mung_bean_salad.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "carrot and mung bean salad",
+            "mung bean salad",
+            "carrot salad",
+            "mung beans",
+            "mungbean salad",
+            "carrot mung bean",
+            "ottolenghi carrot salad"
+        ],
+        "recipe_ingredients": [
+            "140 g dried mung beans",
+            "About 1 dl olive oil, plus extra for drizzling",
+            "1 tsp cumin grounded",
+            "1 tsp cumin seeds",
+            "1 tsp fennel seeds",
+            "2 cloves garlic, crushed",
+            "2 tbsp white wine vinegar",
+            "½ tsp chili flakes",
+            "3 large carrots, cut into sticks about 1 × 5 cm (320 g)",
+            "½ tsp sugar",
+            "20 g fresh coriander, chopped",
+            "Zest of 1 lemon",
+            "140 g feta cheese, crumbled into approximately 2 cm pieces",
+            "Salt"
+        ],
+        "ingredients_list": [
+            "mung_beans",
+            "olive_oil",
+            "cumin",
+            "cumin_seed",
+            "fennel_seed",
+            "garlic",
+            "white_wine_vinegar",
+            "chili_flakes",
+            "carrot",
+            "sugar",
+            "coriander",
+            "lemon",
+            "feta",
+            "salt"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 220°C.",
+            "2": "Bring a medium saucepan of water to boil. Add the mung beans and simmer for 20–25 minutes, until tender but still holding their shape. Drain and shake them dry thoroughly, then place them in a large mixing bowl.",
+            "3": "Heat 2 tbsp olive oil in a small frying pan, 3 minutes before the beans are ready. Add the cumin, cumin seeds, and fennel seeds and toast over medium heat, stirring frequently, until fragrant, about 3 minutes. Pour the oil and spices over the warm beans. Add the garlic, vinegar, chili flakes, and ½ tsp salt. Mix well and leave the salad to cool.",
+            "4": "While the beans are cooking, in a bowl combine the carrots with 1½ dl water, the remaining olive oil, sugar, and ½ tsp salt. Place them in an ovenproof dish or roasting tray (about 20 × 30 cm) and let them simmer in the oven until all the liquid has evaporated and the carrots are tender and nicely glazed. Remove from the oven and mix the carrots with the mung beans and chopped coriander. Arrange the salad on a large serving platter. Sprinkle with the lemon zest and feta cheese, finish with a drizzle of olive oil, and serve."
+        }
+    }
+}

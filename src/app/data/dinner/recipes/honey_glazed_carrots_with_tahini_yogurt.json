@@ -1,0 +1,53 @@
+{
+  "honey_glazed_carrots_with_tahini_yogurt": {
+    "image": "/app/images/recipes/honey_glazed_carrots_with_tahini_yogurt.jpg",
+    "category": ["side_dish"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": ["Ottolenghi, Plenty more, p. 175"],
+    "keywords": [
+      "honey glazed carrots with tahini yogurt",
+      "honey-glazed carrots",
+      "honey carrots",
+      "tahini yogurt carrots",
+      "roasted honey carrots",
+      "carrots with tahini sauce",
+      "glazed carrots with yogurt"
+    ],
+    "recipe_ingredients": [
+      "60 g runny honey",
+      "2 tbsp olive oil",
+      "1 tbsp coriander seeds, toasted and crushed",
+      "1½ tsp cumin seeds, toasted and crushed",
+      "3 sprigs thyme",
+      "1300 g carrots, cut into batons approximately 2 × 6 cm",
+      "1½ tbsp roughly chopped coriander leaves",
+      "Salt and black pepper",
+      "40 g tahini",
+      "130 g Greek yogurt",
+      "2 tbsp lemon juice",
+      "1 clove garlic, crushed"
+    ],
+    "ingredients_list": [
+      "honey",
+      "olive_oil",
+      "coriander_seed",
+      "cumin_seed",
+      "thyme",
+      "carrot",
+      "coriander",
+      "salt",
+      "black_pepper",
+      "tahini",
+      "greek_yogurt",
+      "lemon",
+      "garlic"
+    ],
+    "recipe_steps": {
+      "1": "Preheat the oven to 220°C.",
+      "2": "Combine all the ingredients for the tahini sauce in a medium bowl with a pinch of salt. Stir well and set aside.",
+      "3": "In a large mixing bowl, combine the honey, olive oil, coriander seeds, cumin seeds, thyme, 1 tsp salt, and a generous grinding of black pepper. Add the carrots and toss thoroughly until they are evenly coated with the glaze. Spread the carrots on a baking tray and roast in the oven for 40 minutes, stirring well until they are tender and beautifully glazed. Turn them once or twice during cooking.",
+      "4": "Arrange the carrots on a large serving platter or individual plates. Serve warm or at room temperature with a spoonful of tahini sauce and a sprinkle of fresh coriander."
+    }
+  }
+}

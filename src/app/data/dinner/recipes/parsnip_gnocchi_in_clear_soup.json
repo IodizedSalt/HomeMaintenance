@@ -1,0 +1,69 @@
+{
+  "parsnip_gnocchi_in_clear_soup": {
+    "image": "/app/images/recipes/parsnip_gnocchi_in_clear_soup.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": [],
+    "keywords": [
+      "parsnip gnocchi in clear soup",
+      "parsnip gnocchi",
+      "parsnip soup",
+      "clear soup",
+      "parsnip dumplings",
+      "gnocchi soup",
+      "parsnep gnocchi"
+    ],
+    "recipe_ingredients": [
+      "3 tbsp olive oil",
+      "3 carrots, peeled and cut into batons",
+      "5 stalks celery, cut into batons",
+      "1 large onion, quartered",
+      "½ celeriac, peeled and roughly chopped",
+      "7 cloves garlic, peeled",
+      "5 sprigs thyme",
+      "2 small bunches of parsley, plus extra chopped parsley for garnish",
+      "10 black peppercorns",
+      "3 bay leaves",
+      "8 prunes",
+      "200 g baking potatoes, peeled and diced",
+      "200 g parsnips, peeled and diced",
+      "1 clove garlic, peeled",
+      "30 g butter",
+      "60 g flour",
+      "¼ tsp baking powder",
+      "50 g semolina",
+      "1 egg",
+      "Salt and white pepper"
+    ],
+    "ingredients_list": [
+      "olive_oil",
+      "carrot",
+      "celery",
+      "onion",
+      "celeriac",
+      "garlic",
+      "thyme",
+      "parsley",
+      "black_peppercorn",
+      "bay_leaf",
+      "prune",
+      "potato",
+      "parsnip",
+      "garlic",
+      "butter",
+      "flour",
+      "baking_powder",
+      "semolina",
+      "egg",
+      "salt",
+      "white_pepper"
+    ],
+    "recipe_steps": {
+      "1": "Heat the olive oil in a large pot. Add all the vegetables and the garlic cloves, and sauté for a few minutes until they take on a little color. Add the herbs, spices, and prunes. Pour in enough cold water to cover everything. Let the broth simmer for about 1½ hours, skimming off any impurities that rise to the surface. Add more water as needed so that you end up with enough soup for four people.",
+      "2": "Strain the broth through a fine sieve into a clean pot. If desired, add back some of the carrots, celery, or celeriac. Set the soup aside until ready to reheat.",
+      "3": "Boil the potatoes, parsnips, and garlic clove in generously salted water until tender. Drain well and return them to the pot. Add the butter and sauté over medium heat for a few minutes to evaporate any excess moisture. Mash thoroughly with a potato masher or immersion blender while still warm. Add the flour, semolina, egg, a little salt, and white pepper. Stir until well combined. Cover the dough with plastic wrap and let it rest for 30–60 minutes.",
+      "4": "Reheat the soup and season with salt and pepper. Bring another pot of salted water to a gentle boil. Dip a teaspoon into the hot water and use it to scoop spoonfuls of the gnocchi dough into the water. Let the gnocchi cook for about 30 seconds after they rise to the surface. Remove them with a slotted spoon. Ladle the soup into serving bowls. Add the cooked gnocchi, sprinkle with parsley, and serve immediately."
+    }
+  }
+}

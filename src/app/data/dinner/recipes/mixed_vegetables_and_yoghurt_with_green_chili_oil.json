@@ -1,0 +1,63 @@
+{
+    "Mixed Vegetables and Yoghurt with Green Chili Oil": {
+        "image": "/app/images/recipes/mixed_vegetables_and_yoghurt_with_green_chili_oil.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "mixed vegetables and yoghurt with green chili oil",
+            "mixed vegetables",
+            "vegetables with yoghurt",
+            "green chili oil",
+            "vegetable yoghurt salad",
+            "courgette aubergine peppers",
+            "vegetarian vegetables"
+        ],
+        "recipe_ingredients": [
+            "3 large plum tomatoes, cut into 6 wedges each (300 g)",
+            "Sunflower oil, for frying",
+            "2 medium courgettes, cut into 2 cm thick slices (400 g)",
+            "1 large aubergine, cut into 2 cm thick slices (450 g)",
+            "2 large red peppers, cut into 2 cm thick slices (420 g)",
+            "150 g Greek yogurt",
+            "1 large garlic clove, crushed",
+            "1 tbsp finely chopped fresh mint",
+            "1 ½ tsp dried mint",
+            "1½ tsp lemon juice",
+            "Salt and black pepper",
+            "1 green chili, finely chopped",
+            "20 g parsley",
+            "1 tbsp chopped mint",
+            "1 tsp cumin",
+            "Approx. ½ dl olive oil"
+        ],
+        "ingredients_list": [
+            "tomato",
+            "sunflower_oil",
+            "courgette",
+            "aubergine",
+            "red_pepper",
+            "greek_yogurt",
+            "garlic",
+            "mint",
+            "mint",
+            "lemon_juice",
+            "salt",
+            "black_pepper",
+            "green_chili",
+            "parsley",
+            "mint",
+            "cumin",
+            "olive_oil"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 170°C.",
+            "2": "Place the courgettes and aubergine in a colander and sprinkle them with 1 tsp salt. Let them drain for 1 hour so that the salt draws out some of the moisture.",
+            "3": "Spread the tomatoes out on a baking tray, sprinkle them with ¼ tsp salt, and bake them in the oven for 40 minutes, until they dry a bit out. Remove them and let them cool.",
+            "4": "Now prepare the herb oil. Place all the ingredients in a food processor together with a little salt and blend until the sauce is thick and smooth.",
+            "5": "Pour sunflower oil into a medium-sized frying pan to a depth of 5 cm and heat the oil over medium heat. Pat the aubergine and courgette slices dry with kitchen paper and fry them in batches until golden brown and tender. This takes approximately 12–15 minutes per batch. The aubergine might take slightly longer than other vegetables – they are ready when golden brown. Drain the finished vegetables in a colander. Sprinkle them with salt and set them aside.",
+            "6": "Mix the yogurt, garlic, fresh and dried mint, lemon juice and a good pinch of pepper together in a middle size bowl. Carefully fold the vegetables and tomatoes into the yogurt mixture. Drizzle the herb oil over the top and serve."
+        }
+    }
+}

@@ -1,0 +1,69 @@
+{
+  "vegetable_paella": {
+    "image": "/app/images/recipes/vegetable_paella.jpg",
+    "category": ["dinner"],
+    "cooking_time": "",
+    "portion_size": "2 (big portions)",
+    "comments": ["Ottolenghi, Plenty, p. 80"],
+    "keywords": [
+      "vegetable paella",
+      "vegetarian paella",
+      "vegetable rice paella",
+      "veggie paella",
+      "paella with vegetables",
+      "spanish vegetable paella",
+      "vegetable paella recipe"
+    ],
+    "recipe_ingredients": [
+      "3 tbsp olive oil",
+      "½ onion, finely chopped",
+      "1 small red and 1 small yellow bell pepper, cut into strips",
+      "½ fennel bulb, cut into strips",
+      "2 cloves garlic, crushed",
+      "2 bay leaves",
+      "¼ tsp smoked paprika",
+      "½ tsp ground turmeric",
+      "¼ tsp cayenne pepper",
+      "150 g Calasparra rice (or other paella rice; risotto rice can be used in an emergency)",
+      "1 dl good dry sherry wine",
+      "1 tsp saffron threads",
+      "4½ dl vegetable stock",
+      "200 g shelled broad beans (fresh or frozen)",
+      "12 mini plum tomatoes or San Marzano tomatoes, halved",
+      "5 small grilled artichokes in oil from a jar, drained and quartered",
+      "15 pitted Kalamata olives, crushed or halved",
+      "2 tbsp coarsely chopped parsley",
+      "4 lemon wedges",
+      "Salt"
+    ],
+    "ingredients_list": [
+      "olive_oil",
+      "onion",
+      "bell_pepper",
+      "fennel",
+      "garlic",
+      "bay_leaf",
+      "smoked_paprika",
+      "turmeric",
+      "cayenne_pepper",
+      "rice",
+      "sherry",
+      "saffron",
+      "vegetable_stock",
+      "broad_bean",
+      "tomato",
+      "artichoke",
+      "kalamata_olive",
+      "parsley",
+      "lemon",
+      "salt"
+    ],
+    "recipe_steps": {
+      "1": "Heat the oil in a paella pan or a large frying pan and fry the onions over low heat for 5 minutes. Add the bell peppers and fennel, and fry over medium heat for a further 6 minutes, or until they are tender and golden. Add the garlic and fry for a further 1 minute.",
+      "2": "Then add the bay leaves, paprika, turmeric and cayenne pepper. Now add the rice and stir thoroughly for 2 minutes before adding the sherry and saffron. Let the sherry boil for 1 minute, then pour in the stock together with 1 tsp salt. Turn the heat down and let the dish simmer as gently as possible for about 20 minutes, or until most of the liquid has been absorbed by the rice. Avoid putting a lid on the pan or stirring the rice during cooking.",
+      "3": "Meanwhile, pour plenty of boiling water over the broad beans in a bowl and let them stand for 1 minute. Then drain off the water and let the beans cool. Carefully squeeze the beans from their skins and discard the skins.",
+      "4": "Remove the paella pan from the heat. Adjust the seasoning with more salt, if necessary, but avoid stirring the dish too much. Arrange the tomatoes, artichokes and broad beans on top of the paella and cover the pan tightly with aluminum foil. Let the paella rest for 10 minutes.",
+      "5": "Remove the aluminum foil. Sprinkle the olives and parsley over the paella. Serve with the lemon wedges."
+    }
+  }
+}

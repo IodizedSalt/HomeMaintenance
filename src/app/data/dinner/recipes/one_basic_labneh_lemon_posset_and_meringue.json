@@ -1,0 +1,52 @@
+{
+    "One Basic Labneh: Lemon Posset and Meringue": {
+        "image": "/app/images/recipes/one_basic_labneh_lemon_posset_and_meringue.jpg",
+        "category": [],
+        "cooking_time": "2 hour 45 minutes",
+        "portion_size": "8",
+        "comments": [],
+        "keywords": [
+            "one basic labneh",
+            "labneh",
+            "lemon posset",
+            "lemon possets",
+            "posset",
+            "possets",
+            "lemon posset and meringue",
+            "meringue",
+            "labneh dessert"
+        ],
+        "recipe_ingredients": [
+            "450 g Greek-style yoghurt",
+            "¼ tsp salt",
+            "1 tbsp finely grated lemon zest",
+            "200 ml lemon juice (from about 4–5 lemons), plus 1 lemon to serve",
+            "250 g caster sugar",
+            "650 ml double cream",
+            "200 g labneh (from above)",
+            "115 g caster sugar",
+            "65 g egg whites (from 1–2 eggs)",
+            "⅛ tsp cream of tartar"
+        ],
+        "ingredients_list": [
+            "greek_yoghurt",
+            "salt",
+            "lemon_zest",
+            "lemon_juice",
+            "caster_sugar",
+            "double_cream",
+            "labneh",
+            "caster_sugar",
+            "egg_white",
+            "cream_of_tartar"
+        ],
+        "recipe_steps": {
+            "1": "For the labneh, put the yoghurt and salt into a bowl and mix well to combine. Line a medium sieve with a piece of cheesecloth, or a clean tea towel, with plenty of cloth hanging over the sides. Add the yoghurt, using the overhanging cloth to completely encase it, then set the sieve over a bowl and place a weight on top (a couple of tins will do). Refrigerate overnight. When the labneh is ready, discard the liquid collected and store the labneh in a sealed container in the fridge for up to 3 days. You’ll make about 250g of labneh. Measure out 200g for the possets and use the rest for breakfast or to spread on toast.",
+            "2": "For the posset, combine the lemon zest, juice and sugar in a medium saucepan and bring to the boil on a medium-high heat, stirring occasionally to dissolve the sugar. In a separate medium saucepan, warm through the double cream on a medium heat until just starting to gently bubble. Off the heat, pour all the cream into the lemon mixture and whisk until combines, then whisk in the labneh until smooth. Strain the mixture through a fine-mesh sieve set over a jug. Divide the mixture between eight glasses. Refrigerate for at least 4 hours, or overnight if you’re getting ahead.",
+            "3": "For the meringue, set the oven to 160°C fan. Spread the sugar out on a parchment-lined tray and heat for 10 minutes. A couple of minutes before it’s ready, put the egg whites and cream of tartar into the bowl of a stand mixer with the whisk attachment in place and beat on medium speed until frothy. Remove the sugar from the over and turn the temperature down to 100°C fan. Turn the mixer speed down to low and, using the baking parchment to help you, slowly stream in the warm sugar until it’s all incorporated. Turn the speed back up to high and beat until glossy and stiff peaks form, another 5-6 minutes.",
+            "4": "Line a large 40cm x 30cm baking tray with parchment and use a spatula to thinly spread the meringue mixture on to the base, so it’s about 35cm x 25cm. Bake for 80-90 minutes, until completely dried out. Set aside to cool, then roughly break apart into random shards.",
+            "5": "Segment one of the lemons, using a small, sharp knife to trim off the pith and peel. Cut between the membranes to release the segments. Roughly chop each segment into 2-3 pieces.",
+            "6": "To serve, top the possets with the lemon segments and a few meringue shards, serving any extra meringue to dip alongside."
+        }
+    }
+}

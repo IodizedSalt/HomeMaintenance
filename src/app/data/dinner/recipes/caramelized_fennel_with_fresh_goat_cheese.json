@@ -1,0 +1,49 @@
+{
+  "caramelized_fennel_with_fresh_goat_cheese": {
+    "image": "/app/images/recipes/caramelized_fennel_with_fresh_goat_cheese.jpg",
+    "category": ["side_dish"],
+    "cooking_time": "",
+    "portion_size": "4",
+    "comments": ["Ottolenghi, Plenty, p. 172"],
+    "keywords": [
+      "caramelized fennel with fresh goat cheese",
+      "caramelised fennel with fresh goat cheese",
+      "caramelized fennel",
+      "caramelised fennel",
+      "fennel with goat cheese",
+      "fennel with goats cheese",
+      "caramelized fennel salad"
+    ],
+    "recipe_ingredients": [
+      "4 small fennels",
+      "40 g unsalted butter",
+      "3 tbsp olive oil, plus extra for drizzling over",
+      "2 tbsp sugar",
+      "1 tsp fennel seeds",
+      "1 garlic clove, crushed",
+      "50 g dill, coarsely chopped",
+      "140 g fresh goat cheese",
+      "finely grated zest of 1 lemon",
+      "flaky salt and black pepper"
+    ],
+    "ingredients_list": [
+      "fennel",
+      "butter",
+      "olive_oil",
+      "sugar",
+      "fennel_seed",
+      "garlic",
+      "dill",
+      "goat_cheese",
+      "lemon",
+      "salt",
+      "black_pepper"
+    ],
+    "recipe_steps": {
+      "1": "Prepare the fennels. Cut away the green tops and save them for garnish. Trim a little off the bottom and remove the coarse or damaged outer leaves. Cut each fennel bulb lengthwise into 1–1½ cm thick slices.",
+      "2": "Melt half of the butter and half of the olive oil together in a high pan. Place one layer of fennel slices in the pan and let them sizzle. Avoid overcrowding the pan and allow the butter to become golden after about 2 minutes. Turn the slices and fry for a further 1–2 minutes on the other side. Transfer them to a serving platter and repeat with the remaining slices and oil.",
+      "3": "Remove the last fennel slices from the pan and add the sugar, fennel seeds and plenty of salt and pepper to the pan. Roast for 30 seconds. Place all the fennel slices back to the pan and let them caramelize over medium heat for 1 - 2 minutes. Remove the fennels from the pan and allow them to cool on a serving platter.",
+      "4": "Mix the fennels with garlic and dill in a bowl before serving. Arrange the fennel slices on a serving platter. Season with more salt and pepper if needed. Then crumble the fresh goat cheese over the fennel. Drizzle a little olive oil and lemon zest over the fennel. Serve the dish at room temperature."
+    }
+  }
+}
