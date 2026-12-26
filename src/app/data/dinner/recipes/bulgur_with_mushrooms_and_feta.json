@@ -1,4 +1,4 @@
-"bulgur_with_mushrooms_and_feta": {
+{"bulgur_with_mushrooms_and_feta": {
     "image": "/app/images/recipes/bulgur_with_mushrooms_and_feta.jpg",
     "category": ["dinner"],
     "cooking_time": "",
@@ -47,4 +47,5 @@
       "3": "Add 2 tbsp olive oil to the same pan and increase the heat. Add the mushrooms along with ½ tsp salt and cook for 6-7 minutes, stirring often, until the liquid has evaporated and the mushrooms begin to brown. Add the remaining ½ tsp cumin and the thyme, and cook for 1 minute, stirring constantly. Pour in the balsamic vinegar and let it cook for about 30 seconds, until it is almost evaporated. Place the bulgur, onion, dill, feta, and chili flakes in the pan. Take the pan from heat and toss everything together.",
       "4": "Transfer the bulgur and mushroom mixture to a large platter or two individual plates. Sprinkle with extra dill and drizzle with the remaining olive oil before serving."
     }
+  }
   }
