@@ -14,7 +14,7 @@ RUN npm install
 
 # Bundle app source
 COPY /src/app/ ./
-COPY /src/index.html ./
+# COPY /src/app/html/index.html ./
 
 #COPY /src/favicon/ ./favicon/
 #COPY /src/js/ ./
