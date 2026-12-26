@@ -1,12 +1,12 @@
 {
-    "generated_at": "2026-12-26T10:37:50.542Z",
-    "recipe_count": 44,
-    "ingredient_count": 215,
+    "generated_at": "2026-12-26T10:40:15.705Z",
+    "recipe_count": 47,
+    "ingredient_count": 223,
     "ingredients": [
         {
             "id": "salt",
             "label": "Salt",
-            "count": 39,
+            "count": 42,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
@@ -29,12 +29,15 @@
                 "Sweet spiced mushroom and rice pilaf",
                 "White chocolate and macadamia cookies",
                 "Zaatar salmon and tahini",
+                "blueberry_almond_and_lemon_cake",
                 "broccoli_and_gorgonzola_tart",
+                "bulgur_with_mushrooms_and_feta",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "caramelized_garlic_tart",
                 "fettuccine_with_spiced_cherry_tomato_sauce",
                 "halloween_souffles",
                 "honey_glazed_carrots_with_tahini_yogurt",
+                "leek_cheese_and_zaatar_rugelach_rogale",
                 "lentil_soup_with_curry_tomatoes_and_coconut_milk",
                 "meatballs_with_nuoc_cham_cucumber_and_mint",
                 "pan_fried_potatoes_with_rosemary_and_sumac",
@@ -52,7 +55,7 @@
         {
             "id": "olive_oil",
             "label": "Olive Oil",
-            "count": 30,
+            "count": 32,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
@@ -71,11 +74,13 @@
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
                 "Zaatar salmon and tahini",
+                "bulgur_with_mushrooms_and_feta",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "caramelized_garlic_tart",
                 "fettuccine_with_spiced_cherry_tomato_sauce",
                 "halloween_souffles",
                 "honey_glazed_carrots_with_tahini_yogurt",
+                "leek_cheese_and_zaatar_rugelach_rogale",
                 "pan_fried_potatoes_with_rosemary_and_sumac",
                 "parsnip_gnocchi_in_clear_soup",
                 "roast_chicken_thighs",
@@ -174,7 +179,7 @@
         {
             "id": "onion",
             "label": "Onion",
-            "count": 15,
+            "count": 16,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Butternut, tamarind and coconut stew",
@@ -185,6 +190,7 @@
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
+                "bulgur_with_mushrooms_and_feta",
                 "fried_noodles",
                 "lentil_soup_with_curry_tomatoes_and_coconut_milk",
                 "parsnip_gnocchi_in_clear_soup",
@@ -196,15 +202,17 @@
         {
             "id": "butter",
             "label": "Butter",
-            "count": 11,
+            "count": 13,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Parmesan and poppy biscuits",
                 "Roasted hispi cabbage with miso butter",
                 "White chocolate and macadamia cookies",
+                "blueberry_almond_and_lemon_cake",
                 "broccoli_and_gorgonzola_tart",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "halloween_souffles",
+                "leek_cheese_and_zaatar_rugelach_rogale",
                 "parsnip_gnocchi_in_clear_soup",
                 "pistachio_shortbreads",
                 "sweet_potato_racuchy",
@@ -214,7 +222,7 @@
         {
             "id": "flour",
             "label": "Flour",
-            "count": 11,
+            "count": 13,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Barley and Lentils with Mushrooms and sweet spices",
@@ -223,22 +231,44 @@
                 "Parmigiana Pie with Tomato Sauce",
                 "Pea and Mint fritters",
                 "White chocolate and macadamia cookies",
+                "blueberry_almond_and_lemon_cake",
                 "halloween_souffles",
+                "leek_cheese_and_zaatar_rugelach_rogale",
                 "parsnip_gnocchi_in_clear_soup",
                 "pistachio_shortbreads",
                 "sweet_potato_racuchy"
             ]
         },
         {
+            "id": "egg",
+            "label": "Egg",
+            "count": 12,
+            "recipes": [
+                "Crespėou – Omelettes in layers",
+                "Parmesan and poppy biscuits",
+                "Parmigiana Pie with Tomato Sauce",
+                "Pea and Mint fritters",
+                "White chocolate and macadamia cookies",
+                "blueberry_almond_and_lemon_cake",
+                "broccoli_and_gorgonzola_tart",
+                "caramelized_garlic_tart",
+                "leek_cheese_and_zaatar_rugelach_rogale",
+                "parsnip_gnocchi_in_clear_soup",
+                "pistachio_shortbreads",
+                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+            ]
+        },
+        {
             "id": "lemon",
             "label": "Lemon",
-            "count": 11,
+            "count": 12,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Tabbouleh",
+                "blueberry_almond_and_lemon_cake",
                 "caramelized_fennel_with_fresh_goat_cheese",
                 "fried_noodles",
                 "honey_glazed_carrots_with_tahini_yogurt",
@@ -248,20 +278,21 @@
             ]
         },
         {
-            "id": "egg",
-            "label": "Egg",
-            "count": 10,
+            "id": "sugar",
+            "label": "Sugar",
+            "count": 11,
             "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Barley and Lentils with Mushrooms and sweet spices",
+                "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
-                "Parmesan and poppy biscuits",
+                "Mejadra",
                 "Parmigiana Pie with Tomato Sauce",
-                "Pea and Mint fritters",
-                "White chocolate and macadamia cookies",
-                "broccoli_and_gorgonzola_tart",
+                "blueberry_almond_and_lemon_cake",
+                "caramelized_fennel_with_fresh_goat_cheese",
                 "caramelized_garlic_tart",
-                "parsnip_gnocchi_in_clear_soup",
-                "pistachio_shortbreads",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "fettuccine_with_spiced_cherry_tomato_sauce",
+                "sweet_potato_racuchy"
             ]
         },
         {
@@ -279,23 +310,6 @@
                 "Tabbouleh",
                 "parsnip_gnocchi_in_clear_soup",
                 "vegetable_paella"
-            ]
-        },
-        {
-            "id": "sugar",
-            "label": "Sugar",
-            "count": 10,
-            "recipes": [
-                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "Barley and Lentils with Mushrooms and sweet spices",
-                "Carrot and Mung Bean Salad",
-                "Crespėou – Omelettes in layers",
-                "Mejadra",
-                "Parmigiana Pie with Tomato Sauce",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "sweet_potato_racuchy"
             ]
         },
         {
@@ -329,6 +343,20 @@
             ]
         },
         {
+            "id": "cumin",
+            "label": "Cumin",
+            "count": 7,
+            "recipes": [
+                "Barley and Lentils with Mushrooms and sweet spices",
+                "Carrot and Mung Bean Salad",
+                "Crespėou – Omelettes in layers",
+                "Mixed Vegetables and Yoghurt with Green Chili Oil",
+                "Parmigiana Pie with Tomato Sauce",
+                "bulgur_with_mushrooms_and_feta",
+                "fried_noodles"
+            ]
+        },
+        {
             "id": "sunflower_oil",
             "label": "Sunflower Oil",
             "count": 7,
@@ -340,6 +368,20 @@
                 "Pea and Mint fritters",
                 "oven_fries_with_paprika",
                 "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+            ]
+        },
+        {
+            "id": "thyme",
+            "label": "Thyme",
+            "count": 7,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "bulgur_with_mushrooms_and_feta",
+                "caramelized_garlic_tart",
+                "honey_glazed_carrots_with_tahini_yogurt",
+                "pan_fried_potatoes_with_rosemary_and_sumac",
+                "parsnip_gnocchi_in_clear_soup",
+                "tart_with_all_the_good_things_from_the_mediterranean_garden"
             ]
         },
         {
@@ -357,16 +399,30 @@
             ]
         },
         {
-            "id": "cumin",
-            "label": "Cumin",
+            "id": "water",
+            "label": "Water",
+            "count": 7,
+            "recipes": [
+                "Mejadra",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "broccoli_and_gorgonzola_tart",
+                "bulgur_with_mushrooms_and_feta",
+                "caramelized_garlic_tart",
+                "fried_noodles",
+                "the_ultimate_winter_couscous"
+            ]
+        },
+        {
+            "id": "feta",
+            "label": "Feta",
             "count": 6,
             "recipes": [
-                "Barley and Lentils with Mushrooms and sweet spices",
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
-                "Mixed Vegetables and Yoghurt with Green Chili Oil",
-                "Parmigiana Pie with Tomato Sauce",
-                "fried_noodles"
+                "bulgur_with_mushrooms_and_feta",
+                "leek_cheese_and_zaatar_rugelach_rogale",
+                "tart_with_all_the_good_things_from_the_mediterranean_garden"
             ]
         },
         {
@@ -422,19 +478,6 @@
             ]
         },
         {
-            "id": "thyme",
-            "label": "Thyme",
-            "count": 6,
-            "recipes": [
-                "Confit Leeks with Puy Lentils and Leek Cream",
-                "caramelized_garlic_tart",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
-            ]
-        },
-        {
             "id": "tomato",
             "label": "Tomato",
             "count": 6,
@@ -448,19 +491,6 @@
             ]
         },
         {
-            "id": "water",
-            "label": "Water",
-            "count": 6,
-            "recipes": [
-                "Mejadra",
-                "One pot chickpeas with carrots, dates and marinated feta",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_garlic_tart",
-                "fried_noodles",
-                "the_ultimate_winter_couscous"
-            ]
-        },
-        {
             "id": "bay_leaf",
             "label": "Bay Leaf",
             "count": 5,
@@ -470,6 +500,18 @@
                 "tart_with_all_the_good_things_from_the_mediterranean_garden",
                 "the_ultimate_winter_couscous",
                 "vegetable_paella"
+            ]
+        },
+        {
+            "id": "dill",
+            "label": "Dill",
+            "count": 5,
+            "recipes": [
+                "Barley and Lentils with Mushrooms and sweet spices",
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "bulgur_with_mushrooms_and_feta",
+                "caramelized_fennel_with_fresh_goat_cheese"
             ]
         },
         {
@@ -521,6 +563,17 @@
             ]
         },
         {
+            "id": "baking_powder",
+            "label": "Baking Powder",
+            "count": 4,
+            "recipes": [
+                "Parmesan and poppy biscuits",
+                "blueberry_almond_and_lemon_cake",
+                "leek_cheese_and_zaatar_rugelach_rogale",
+                "parsnip_gnocchi_in_clear_soup"
+            ]
+        },
+        {
             "id": "carrot",
             "label": "Carrot",
             "count": 4,
@@ -565,25 +618,14 @@
             ]
         },
         {
-            "id": "dill",
-            "label": "Dill",
+            "id": "parmesan",
+            "label": "Parmesan",
             "count": 4,
             "recipes": [
-                "Barley and Lentils with Mushrooms and sweet spices",
-                "Confit Leeks with Puy Lentils and Leek Cream",
-                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "caramelized_fennel_with_fresh_goat_cheese"
-            ]
-        },
-        {
-            "id": "feta",
-            "label": "Feta",
-            "count": 4,
-            "recipes": [
-                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "Carrot and Mung Bean Salad",
-                "Crespėou – Omelettes in layers",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mustard Parmesan dressing",
+                "Parmesan and poppy biscuits",
+                "fettuccine_with_spiced_cherry_tomato_sauce",
+                "leek_cheese_and_zaatar_rugelach_rogale"
             ]
         },
         {
@@ -631,6 +673,17 @@
             ]
         },
         {
+            "id": "zaatar",
+            "label": "Zaatar",
+            "count": 4,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Crispy roast potatoes with rosemary and zaatar",
+                "Zaatar salmon and tahini",
+                "leek_cheese_and_zaatar_rugelach_rogale"
+            ]
+        },
+        {
             "id": "allspice",
             "label": "Allspice",
             "count": 3,
@@ -638,6 +691,16 @@
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Mejadra",
                 "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+            ]
+        },
+        {
+            "id": "balsamic_vinegar",
+            "label": "Balsamic Vinegar",
+            "count": 3,
+            "recipes": [
+                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "bulgur_with_mushrooms_and_feta",
+                "caramelized_garlic_tart"
             ]
         },
         {
@@ -721,6 +784,26 @@
             ]
         },
         {
+            "id": "leek",
+            "label": "Leek",
+            "count": 3,
+            "recipes": [
+                "Confit Leeks with Puy Lentils and Leek Cream",
+                "broccoli_and_gorgonzola_tart",
+                "leek_cheese_and_zaatar_rugelach_rogale"
+            ]
+        },
+        {
+            "id": "lemon_zest",
+            "label": "Lemon Zest",
+            "count": 3,
+            "recipes": [
+                "One Basic Labneh: Lemon Posset and Meringue",
+                "One pot chickpeas with carrots, dates and marinated feta",
+                "leek_cheese_and_zaatar_rugelach_rogale"
+            ]
+        },
+        {
             "id": "milk",
             "label": "Milk",
             "count": 3,
@@ -728,16 +811,6 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Parmigiana Pie with Tomato Sauce",
                 "halloween_souffles"
-            ]
-        },
-        {
-            "id": "parmesan",
-            "label": "Parmesan",
-            "count": 3,
-            "recipes": [
-                "Mustard Parmesan dressing",
-                "Parmesan and poppy biscuits",
-                "fettuccine_with_spiced_cherry_tomato_sauce"
             ]
         },
         {
@@ -801,40 +874,12 @@
             ]
         },
         {
-            "id": "zaatar",
-            "label": "Zaatar",
-            "count": 3,
-            "recipes": [
-                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "Crispy roast potatoes with rosemary and zaatar",
-                "Zaatar salmon and tahini"
-            ]
-        },
-        {
             "id": "aubergine",
             "label": "Aubergine",
             "count": 2,
             "recipes": [
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Parmigiana Pie with Tomato Sauce"
-            ]
-        },
-        {
-            "id": "baking_powder",
-            "label": "Baking Powder",
-            "count": 2,
-            "recipes": [
-                "Parmesan and poppy biscuits",
-                "parsnip_gnocchi_in_clear_soup"
-            ]
-        },
-        {
-            "id": "balsamic_vinegar",
-            "label": "Balsamic Vinegar",
-            "count": 2,
-            "recipes": [
-                "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "caramelized_garlic_tart"
             ]
         },
         {
@@ -991,21 +1036,12 @@
             ]
         },
         {
-            "id": "leek",
-            "label": "Leek",
+            "id": "icing_sugar",
+            "label": "Icing Sugar",
             "count": 2,
             "recipes": [
-                "Confit Leeks with Puy Lentils and Leek Cream",
-                "broccoli_and_gorgonzola_tart"
-            ]
-        },
-        {
-            "id": "lemon_zest",
-            "label": "Lemon Zest",
-            "count": 2,
-            "recipes": [
-                "One Basic Labneh: Lemon Posset and Meringue",
-                "One pot chickpeas with carrots, dates and marinated feta"
+                "blueberry_almond_and_lemon_cake",
+                "pistachio_shortbreads"
             ]
         },
         {
@@ -1241,6 +1277,14 @@
             ]
         },
         {
+            "id": "almond",
+            "label": "Almond",
+            "count": 1,
+            "recipes": [
+                "blueberry_almond_and_lemon_cake"
+            ]
+        },
+        {
             "id": "ancho_chili",
             "label": "Ancho Chili",
             "count": 1,
@@ -1337,6 +1381,14 @@
             ]
         },
         {
+            "id": "blueberry",
+            "label": "Blueberry",
+            "count": 1,
+            "recipes": [
+                "blueberry_almond_and_lemon_cake"
+            ]
+        },
+        {
             "id": "breadcrumbs",
             "label": "Breadcrumbs",
             "count": 1,
@@ -1358,6 +1410,14 @@
             "count": 1,
             "recipes": [
                 "broccoli_and_gorgonzola_tart"
+            ]
+        },
+        {
+            "id": "bulgur",
+            "label": "Bulgur",
+            "count": 1,
+            "recipes": [
+                "bulgur_with_mushrooms_and_feta"
             ]
         },
         {
@@ -1406,6 +1466,14 @@
             "count": 1,
             "recipes": [
                 "Tabbouleh"
+            ]
+        },
+        {
+            "id": "cheddar",
+            "label": "Cheddar",
+            "count": 1,
+            "recipes": [
+                "leek_cheese_and_zaatar_rugelach_rogale"
             ]
         },
         {
@@ -1510,6 +1578,14 @@
             "count": 1,
             "recipes": [
                 "Mixed Vegetables and Yoghurt with Green Chili Oil"
+            ]
+        },
+        {
+            "id": "cream_cheese",
+            "label": "Cream Cheese",
+            "count": 1,
+            "recipes": [
+                "leek_cheese_and_zaatar_rugelach_rogale"
             ]
         },
         {
@@ -1673,14 +1749,6 @@
             ]
         },
         {
-            "id": "icing_sugar",
-            "label": "Icing Sugar",
-            "count": 1,
-            "recipes": [
-                "pistachio_shortbreads"
-            ]
-        },
-        {
             "id": "jaggery",
             "label": "Jaggery",
             "count": 1,
@@ -1822,6 +1890,14 @@
             "count": 1,
             "recipes": [
                 "Carrot and Mung Bean Salad"
+            ]
+        },
+        {
+            "id": "mushroom",
+            "label": "Mushroom",
+            "count": 1,
+            "recipes": [
+                "bulgur_with_mushrooms_and_feta"
             ]
         },
         {
@@ -2081,11 +2157,27 @@
             ]
         },
         {
+            "id": "urfa_chili_flake",
+            "label": "Urfa Chili Flake",
+            "count": 1,
+            "recipes": [
+                "bulgur_with_mushrooms_and_feta"
+            ]
+        },
+        {
             "id": "vanilla",
             "label": "Vanilla",
             "count": 1,
             "recipes": [
                 "White chocolate and macadamia cookies"
+            ]
+        },
+        {
+            "id": "vanilla_extract",
+            "label": "Vanilla Extract",
+            "count": 1,
+            "recipes": [
+                "blueberry_almond_and_lemon_cake"
             ]
         },
         {
@@ -2358,6 +2450,70 @@
             "filename": "barley_and_lentils_with_mushrooms_and_sweet_spices.json"
         },
         {
+            "title": "blueberry_almond_and_lemon_cake",
+            "keywords": [
+                "blueberry almond and lemon cake",
+                "blueberry lemon cake",
+                "blueberry almond cake",
+                "lemon almond cake",
+                "blueberry cake",
+                "blueberries",
+                "blueberry"
+            ],
+            "category": [
+                "dessert"
+            ],
+            "cooking_time": "",
+            "portion_size": "8",
+            "ingredients": [
+                "butter",
+                "sugar",
+                "lemon",
+                "vanilla_extract",
+                "egg",
+                "flour",
+                "baking_powder",
+                "salt",
+                "almond",
+                "blueberry",
+                "icing_sugar"
+            ],
+            "recipe_ingredients": [
+                "150 g unsalted butter, softened, plus extra for greasing the tin",
+                "190 g sugar",
+                "2 lemons: finely grated zest of 2 lemons, then 2 tbsp lemon juice",
+                "1 tsp vanilla extract",
+                "3 large eggs, lightly beaten",
+                "90 g flour, sifted",
+                "¼ tsp baking powder",
+                "1 pinch of salt",
+                "110 g ground almonds",
+                "200 g blueberries",
+                "70 g icing sugar (powder sugar)"
+            ],
+            "ingredients_list": [
+                "butter",
+                "sugar",
+                "lemon",
+                "vanilla_extract",
+                "egg",
+                "flour",
+                "baking_powder",
+                "salt",
+                "almond",
+                "blueberry",
+                "icing_sugar"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 180°C (fan oven). Grease a 1 liter loaf tin (approximately 11 × 21 cm), line it with baking paper and set aside.",
+                "2": "Place the butter, sugar, lemon zest, 1 tbsp lemon juice and vanilla extract in the bowl of a stand mixer fitted with a paddle attachment. Beat at a high speed for 3 to 4 minutes until the mixture is light and fluffy. Reduce the speed to medium and gradually add the eggs, scraping down the sides several times. Add the flour, baking powder, salt and ground almonds. Fold them in by hand, then gently fold in 150 g of the blueberries. Transfer the batter to the prepared loaf tin.",
+                "3": "Bake for 15 minutes, then scatter the remaining 50 g blueberries over the top. Continue baking for another 15 minutes, until the cake is golden but not yet fully baked. Cover loosely with aluminum foil and bake for a further 25 to 30 minutes, or until a skewer inserted into the center comes out clean. Remove the cake from the oven and let it cool in the tin for 10 minutes. Then turn it out onto a wire rack and allow it to cool completely.",
+                "4": "Meanwhile, make the glaze. Put the remaining 1 tbsp lemon juice in a bowl with the icing sugar and stir until smooth. Pour the glaze evenly over the cake. Some of it will run down the sides, which is fine. The blueberries on top will color the glaze slightly, making the cake look even prettier."
+            },
+            "image": "/app/images/recipes/blueberry_almond_and_lemon_cake.jpg",
+            "filename": "blueberry_almond_and_lemon_cake.json"
+        },
+        {
             "title": "broccoli_and_gorgonzola_tart",
             "keywords": [
                 "broccoli and gorgonzola tart",
@@ -2428,6 +2584,73 @@
             },
             "image": "/app/images/recipes/broccoli_and_gorgonzola_tart.jpg",
             "filename": "broccoli_and_gorgonzola_tart.json"
+        },
+        {
+            "title": "bulgur_with_mushrooms_and_feta",
+            "keywords": [
+                "bulgur with mushrooms and feta",
+                "mushroom bulgur",
+                "bulgur salad",
+                "bulgur with feta",
+                "mushroom and feta bulgur",
+                "bulgur wheat with mushrooms",
+                "bulgur"
+            ],
+            "category": [
+                "dinner"
+            ],
+            "cooking_time": "",
+            "portion_size": "2 as a main course or 4 as a side dish",
+            "ingredients": [
+                "bulgur",
+                "water",
+                "olive_oil",
+                "onion",
+                "cumin",
+                "mushroom",
+                "thyme",
+                "balsamic_vinegar",
+                "dill",
+                "feta",
+                "urfa_chili_flake",
+                "salt"
+            ],
+            "recipe_ingredients": [
+                "150 g bulgur",
+                "2½ dl boiling water",
+                "About 4 tbsp olive oil",
+                "1 large onion, cut into wedges (170 g)",
+                "1 tsp ground cumin",
+                "500 g mixed mushrooms, sliced 4-5 mm thick if large",
+                "2 tbsp thyme leaves",
+                "2 tbsp balsamic vinegar",
+                "10 g dill, roughly chopped, plus extra for garnish",
+                "60 g feta cheese, broken into 1-2 cm pieces",
+                "1 tsp urfa chili flakes (or ½ tsp regular chili flakes)",
+                "Salt and black pepper"
+            ],
+            "ingredients_list": [
+                "bulgur",
+                "water",
+                "olive_oil",
+                "onion",
+                "cumin",
+                "mushroom",
+                "thyme",
+                "balsamic_vinegar",
+                "dill",
+                "feta",
+                "urfa_chili_flake",
+                "salt"
+            ],
+            "recipe_steps": {
+                "1": "Rinse the bulgur and place it in a bowl. Add ¼ tsp salt and grind in plenty of black pepper. Pour over the boiling water. Cover with a lid and let the bulgur soak for about 20 minutes, until tender and the water has been absorbed.",
+                "2": "Meanwhile, heat 2 tbsp olive oil in a large sauté pan over medium-high heat. Add the onion and cook for 7-8 minutes, until soft and caramelized. Add ½ tsp cumin and continue cooking for another 1-2 minutes, until the onions are dark golden. Remove from the pan and set aside.",
+                "3": "Add 2 tbsp olive oil to the same pan and increase the heat. Add the mushrooms along with ½ tsp salt and cook for 6-7 minutes, stirring often, until the liquid has evaporated and the mushrooms begin to brown. Add the remaining ½ tsp cumin and the thyme, and cook for 1 minute, stirring constantly. Pour in the balsamic vinegar and let it cook for about 30 seconds, until it is almost evaporated. Place the bulgur, onion, dill, feta, and chili flakes in the pan. Take the pan from heat and toss everything together.",
+                "4": "Transfer the bulgur and mushroom mixture to a large platter or two individual plates. Sprinkle with extra dill and drizzle with the remaining olive oil before serving."
+            },
+            "image": "/app/images/recipes/bulgur_with_mushrooms_and_feta.jpg",
+            "filename": "bulgur_with_mushrooms_and_feta.json"
         },
         {
             "title": "Butternut, tamarind and coconut stew",
@@ -3300,6 +3523,80 @@
             },
             "image": "/app/images/recipes/honey_glazed_carrots_with_tahini_yogurt.jpg",
             "filename": "honey_glazed_carrots_with_tahini_yogurt.json"
+        },
+        {
+            "title": "leek_cheese_and_zaatar_rugelach_rogale",
+            "keywords": [
+                "leek cheese and zaatar rugelach",
+                "leek rugelach",
+                "cheese rugelach",
+                "zaatar rugelach",
+                "rugelach",
+                "rogale",
+                "savory rugelach"
+            ],
+            "category": [
+                "baking"
+            ],
+            "cooking_time": "",
+            "portion_size": "",
+            "ingredients": [
+                "flour",
+                "baking_powder",
+                "parmesan",
+                "butter",
+                "cream_cheese",
+                "egg",
+                "salt",
+                "olive_oil",
+                "leek",
+                "lemon_zest",
+                "feta",
+                "cream_cheese",
+                "zaatar",
+                "cheddar"
+            ],
+            "recipe_ingredients": [
+                "160 g plain flour, plus extra for dusting",
+                "¼ tsp baking powder",
+                "40 g Parmesan, finely grated",
+                "125 g unsalted butter, fridge-cold, cut into roughly 3 cm cubes",
+                "125 g cream cheese, fridge cold",
+                "1 small egg, lightly beaten with a pinch of salt, for brushing",
+                "Salt and black pepper",
+                "1 tbsp olive oil",
+                "2 small leeks, thinly sliced (300 g)",
+                "1 tsp finely grated lemon zest",
+                "70 g feta, crumbled",
+                "1 tbsp cream cheese",
+                "2 tsp zaatar, plus 1 tbsp extra for sprinkling",
+                "100 g Cheddar, finely grated, plus about 30 g extra for sprinkling on top"
+            ],
+            "ingredients_list": [
+                "flour",
+                "baking_powder",
+                "parmesan",
+                "butter",
+                "cream_cheese",
+                "egg",
+                "salt",
+                "olive_oil",
+                "leek",
+                "lemon_zest",
+                "feta",
+                "cream_cheese",
+                "zaatar",
+                "cheddar"
+            ],
+            "recipe_steps": {
+                "1": "First make the pastry. Place the flour, baking powder, 20 g of the Parmesan, ¼ teaspoon of salt and some pepper in a food processor. Blitz for 15 seconds, to combine, then add the butter. Process for a few more seconds, until the mixture has the texture of breadcrumbs, and then add the cream cheese. Process just until the dough begins to come together: take care not to over-process here. Tip the dough on to a lightly floured work surface and knead for a few seconds, just to bring it together. Divide into two equal pieces, wrap each loosely in reusable cling film, then press to flatten. Chill in the fridge for at least 1 hour.",
+                "2": "Next, make the filling. Put the oil into a frying pan and place on a medium heat. Add the leeks and ½ teaspoon of salt and cook for 15-18 minutes, until softened but having not taken on any color. Stir in the lemon zest and some pepper, then remove from the heat and set aside to cool. Smoosh together the feta and cream cheese and add this to the leeks, along with the zaatar and cheddar. Mix and set aside.",
+                "3": "When ready to assemble, preheat the oven to 180°C fan.",
+                "4": "On a lightly floured work surface, roll out one of the dough halves into a circle, roughly 28 cm wide and about 2 mm thick. Spoon half the leek mixture on top and spread it out evenly over the surface. Then, using a sharp knife, cut the circle as though you are slicing a round cake or pizza into eight equal slices.",
+                "5": "One at a time – starting from the base of the triangle – roll each wedge quite tightly from the outer edge towards the tip so that the filling is enclosed. Place them on two parchment-lined baking trays, seam side down. Repeat with the remaining dough and filling. Lightly brush the tops of each crescent with the egg wash and sprinkle with the remaining Parmesan, Cheddar and zaatar. Bake for 23-25 minutes, rotating the trays halfway through, until the rugelach are golden brown all over. Leave to cool for 5 – 10 minutes before serving"
+            },
+            "image": "/app/images/recipes/leek_cheese_and_zaatar_rugelach_rogale.jpg",
+            "filename": "leek_cheese_and_zaatar_rugelach_rogale.json"
         },
         {
             "title": "lentil_soup_with_curry_tomatoes_and_coconut_milk",

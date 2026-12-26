@@ -1,0 +1,50 @@
+{
+    "blueberry_almond_and_lemon_cake": {
+      "image": "/app/images/recipes/blueberry_almond_and_lemon_cake.jpg",
+      "category": ["dessert"],
+      "cooking_time": "",
+      "portion_size": "8",
+      "comments": [],
+      "keywords": [
+        "blueberry almond and lemon cake",
+        "blueberry lemon cake",
+        "blueberry almond cake",
+        "lemon almond cake",
+        "blueberry cake",
+        "blueberries",
+        "blueberry"
+      ],
+      "recipe_ingredients": [
+        "150 g unsalted butter, softened, plus extra for greasing the tin",
+        "190 g sugar",
+        "2 lemons: finely grated zest of 2 lemons, then 2 tbsp lemon juice",
+        "1 tsp vanilla extract",
+        "3 large eggs, lightly beaten",
+        "90 g flour, sifted",
+        "¼ tsp baking powder",
+        "1 pinch of salt",
+        "110 g ground almonds",
+        "200 g blueberries",
+        "70 g icing sugar (powder sugar)"
+      ],
+      "ingredients_list": [
+        "butter",
+        "sugar",
+        "lemon",
+        "vanilla_extract",
+        "egg",
+        "flour",
+        "baking_powder",
+        "salt",
+        "almond",
+        "blueberry",
+        "icing_sugar"
+      ],
+      "recipe_steps": {
+        "1": "Preheat the oven to 180°C (fan oven). Grease a 1 liter loaf tin (approximately 11 × 21 cm), line it with baking paper and set aside.",
+        "2": "Place the butter, sugar, lemon zest, 1 tbsp lemon juice and vanilla extract in the bowl of a stand mixer fitted with a paddle attachment. Beat at a high speed for 3 to 4 minutes until the mixture is light and fluffy. Reduce the speed to medium and gradually add the eggs, scraping down the sides several times. Add the flour, baking powder, salt and ground almonds. Fold them in by hand, then gently fold in 150 g of the blueberries. Transfer the batter to the prepared loaf tin.",
+        "3": "Bake for 15 minutes, then scatter the remaining 50 g blueberries over the top. Continue baking for another 15 minutes, until the cake is golden but not yet fully baked. Cover loosely with aluminum foil and bake for a further 25 to 30 minutes, or until a skewer inserted into the center comes out clean. Remove the cake from the oven and let it cool in the tin for 10 minutes. Then turn it out onto a wire rack and allow it to cool completely.",
+        "4": "Meanwhile, make the glaze. Put the remaining 1 tbsp lemon juice in a bowl with the icing sugar and stir until smooth. Pour the glaze evenly over the cake. Some of it will run down the sides, which is fine. The blueberries on top will color the glaze slightly, making the cake look even prettier."
+      }
+    }
+  }
