@@ -1,54 +1,56 @@
 {
-    "Tabbouleh":{
+    "Tabbouleh": {
         "image": "/app/images/recipes/tabbouleh.jpg",
-        "category": ["side_dish", "dinner"],
+        "category": [
+            "side_dish",
+            "dinner"
+        ],
         "cooking_time": "??",
         "portion_size": "??",
-        "comments": ["Bardzo dobzre przypis -- Pawel, Poznan"],
-            "keywords":
-            [
-                "tabullah",
-                "taboullah",
-                "tabulah",
-                "tabula",
-                "taboulah",
-                "taboula",
-                "tabola",
-                "tabboulah"
-            ],
-            "recipe_ingredients":[
-                "Couscous",
-                "Onion",
-                "Paprik",
-                "Parsley",
-                "Mint",
-                "Lemon",
-                "Champignons",
-                "Halloumi",
-                "Tomato",
-                "Olive oil",
-                ""
-            ],
-            "ingredients_list":
-            [
-               "couscous",
-                "onion",
-                "paprik",
-                "parsley",
-                "mint",
-                "lemon",
-                "champignons",
-                "halloumi",
-                "tomato",
-               "olive_oil"
-            ],
-            "recipe_steps":
-            {
-                "1": "Fry all vegetables separately",
-                "2": "Prepare couscous meanwhile",
-                "3": "Mix together all fried vegetables and couscous",
-                "4": "Drizzle lemon juice and mix in fresh, chopped herbs",
-                "5": "Smacznego"
-            }
+        "comments": [
+            "Bardzo dobzre przypis -- Pawel, Poznan"
+        ],
+        "keywords": [
+            "tabullah",
+            "taboullah",
+            "tabulah",
+            "tabula",
+            "taboulah",
+            "taboula",
+            "tabola",
+            "tabboulah"
+        ],
+        "recipe_ingredients": [
+            "Couscous",
+            "Onion",
+            "Paprik",
+            "Parsley",
+            "Mint",
+            "Lemon",
+            "Champignons",
+            "Halloumi",
+            "Tomato",
+            "Olive oil",
+            ""
+        ],
+        "ingredients_list": [
+            "couscous",
+            "onion",
+            "paprik",
+            "parsley",
+            "mint",
+            "lemon",
+            "champignons",
+            "halloumi",
+            "tomato",
+            "olive_oil"
+        ],
+        "recipe_steps": {
+            "1": "Fry all vegetables separately",
+            "2": "Prepare couscous meanwhile",
+            "3": "Mix together all fried vegetables and couscous",
+            "4": "Drizzle lemon juice and mix in fresh, chopped herbs",
+            "5": "Smacznego"
         }
+    }
 }

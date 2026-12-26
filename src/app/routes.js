@@ -4,7 +4,7 @@ const app = express()
 const path = require("path") 
 const fs = require("fs")
 
-
+const recipeFunctions = require("./js/recipe_functions");
 // app.use(express.static(path.join(__dirname, '/.', '')));
 // app.use(express.static(path.join(__dirname, 'js')));
 // app.use(express.static(path.join(__dirname, 'css')));
@@ -46,7 +46,86 @@ router.get("/dinner", function (req, res) {
         }
     );
 });
-// Specific recipe new page
+router.post("/dinner/recipe/comment/:filename", function (req, res) {
+
+    const recipeDirectory = path.join(
+        __dirname,
+        "data/dinner/recipes"
+    );
+
+    const filename = path.basename(req.params.filename);
+
+    if (!filename.endsWith(".json")) {
+        return res.status(400).send("Invalid recipe filename");
+    }
+
+    const recipePath = path.join(recipeDirectory, filename);
+
+    if (!fs.existsSync(recipePath)) {
+        return res.status(404).send("Recipe not found");
+    }
+
+    try {
+
+        recipeFunctions.addRecipeComment(
+            recipePath,
+            req.body.comment
+        );
+
+        return res.sendStatus(200);
+
+    } catch (err) {
+
+        console.error("Could not add recipe comment:", err);
+
+        return res.status(500).send("Could not save comment");
+    }
+});
+
+router.delete("/dinner/recipe/comment/:filename/:index", function (req, res) {
+
+    const recipeDirectory = path.join(
+        __dirname,
+        "data/dinner/recipes"
+    );
+
+    const filename = path.basename(req.params.filename);
+    const commentIndex = Number(req.params.index);
+
+    if (!filename.endsWith(".json")) {
+        return res.status(400).send("Invalid recipe filename");
+    }
+
+    if (!/^\d+$/.test(req.params.index)) {
+        return res.status(400).send("Invalid comment index");
+    }
+
+    const recipePath = path.join(recipeDirectory, filename);
+
+    if (!fs.existsSync(recipePath)) {
+        return res.status(404).send("Recipe not found");
+    }
+
+    try {
+
+        recipeFunctions.removeRecipeComment(
+            recipePath,
+            commentIndex
+        );
+
+        return res.sendStatus(200);
+
+    } catch (err) {
+
+        console.error("Could not remove recipe comment:", err);
+
+        return res.status(500).send("Could not remove comment");
+    }
+});
+
+
+
+
 // Specific recipe new page
 router.get("/dinner/recipe/:title", function (req, res) {
 
@@ -128,7 +207,8 @@ router.get("/dinner/recipe/:title", function (req, res) {
         {
             env_type: env_type,
             recipe: recipe,
-            recipeTitle: recipeTitle
+            recipeTitle: recipeTitle,
+            recipeFile: path.basename(recipePath)
         }
     );
 });

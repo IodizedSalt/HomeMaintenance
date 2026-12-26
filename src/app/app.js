@@ -8,6 +8,9 @@ const cors = require('cors');
 
 app.use(express.json());
 
+// saving commments to recipes
+app.use(express.urlencoded({ extended: false }));
+
 app.use(cors({
   origin: '*',
   methods: ['GET','POST','DELETE','UPDATE','PUT','PATCH']

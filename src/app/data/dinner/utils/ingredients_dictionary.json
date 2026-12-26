@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-26T10:44:59.856Z",
+    "generated_at": "2026-12-26T10:56:49.837Z",
     "recipe_count": 47,
     "ingredient_count": 223,
     "ingredients": [
@@ -11,45 +11,45 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Blueberry Almond Lemon cake",
+                "Brocolli and Gorgonzola Tart",
                 "Bulgur with mushrooms and feta",
                 "Butternut, tamarind and coconut stew",
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Confit Tandoori Chickpeas",
                 "Crespėou – Omelettes in layers",
                 "Crispy roast potatoes with rosemary and zaatar",
+                "Fettuccine with spiced cherry tomato sauce",
+                "Halloween souffles",
+                "Honey glazed carrots with tahini yogurt",
+                "Leek Cheeese and Zaatar rugelach rogale",
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Mediterranean Tart",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Mustard Parmesan dressing",
                 "One Basic Labneh: Lemon Posset and Meringue",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Pan fried potatoes with rosemary and sumac",
                 "Parmesan and poppy biscuits",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Pea and Mint fritters",
+                "Pistachio shortbreads",
+                "Roast chicken",
+                "Roast chicken thighs",
                 "Roasted hispi cabbage with miso butter",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Sweet potato racuchy",
                 "Sweet spiced mushroom and rice pilaf",
+                "Thai soup with red lentils and aromatic chili oil",
+                "Vegetable paella",
                 "White chocolate and macadamia cookies",
-                "Zaatar salmon and tahini",
-                "blueberry_almond_and_lemon_cake",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "halloween_souffles",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup",
-                "pistachio_shortbreads",
-                "roast_chicken",
-                "roast_chicken_thighs",
-                "sweet_potato_racuchy",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Winter Couscous",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -61,34 +61,34 @@
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Bulgur with mushrooms and feta",
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Confit Tandoori Chickpeas",
                 "Crespėou – Omelettes in layers",
+                "Fettuccine with spiced cherry tomato sauce",
+                "Halloween souffles",
+                "Honey glazed carrots with tahini yogurt",
+                "Leek Cheeese and Zaatar rugelach rogale",
+                "Mediterranean Tart",
                 "Mejadra",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Mustard Parmesan dressing",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Pan fried potatoes with rosemary and sumac",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Pea and Mint fritters",
+                "Roast chicken thighs",
+                "Roasted butternut squash with sweet spices, lime, and green chili",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Sweet potato racuchy",
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
-                "Zaatar salmon and tahini",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "halloween_souffles",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup",
-                "roast_chicken_thighs",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
-                "sweet_potato_racuchy",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden",
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Vegetable paella",
+                "Winter Couscous",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -99,30 +99,30 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Butternut, tamarind and coconut stew",
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Confit Tandoori Chickpeas",
+                "Fettuccine with spiced cherry tomato sauce",
+                "Honey glazed carrots with tahini yogurt",
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Meatballs with nuoc cham, cucumber, and mint",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Mustard Parmesan dressing",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Oven fries with paprika",
+                "Pan fried potatoes with rosemary and sumac",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Pea and Mint fritters",
+                "Roast chicken",
                 "Roasted hispi cabbage with miso butter",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
-                "Zaatar salmon and tahini",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "oven_fries_with_paprika",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup",
-                "roast_chicken",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "vegetable_paella"
+                "Thai soup with red lentils and aromatic chili oil",
+                "Vegetable paella",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -133,8 +133,13 @@
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Brocolli and Gorgonzola Tart",
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Crespėou – Omelettes in layers",
+                "Honey glazed carrots with tahini yogurt",
+                "Mediterranean Tart",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Mustard Parmesan dressing",
                 "One pot chickpeas with carrots, dates and marinated feta",
@@ -142,14 +147,9 @@
                 "Parmigiana Pie with Tomato Sauce",
                 "Pea and Mint fritters",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Sweet potato racuchy",
                 "Sweet spiced mushroom and rice pilaf",
-                "Zaatar salmon and tahini",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "sweet_potato_racuchy",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -162,18 +162,18 @@
                 "Carrot and Mung Bean Salad",
                 "Confit Tandoori Chickpeas",
                 "Crespėou – Omelettes in layers",
+                "Fried noodles",
+                "Honey glazed carrots with tahini yogurt",
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Meatballs with nuoc cham, cucumber, and mint",
                 "Parmigiana Pie with Tomato Sauce",
+                "Roast chicken",
+                "Roasted butternut squash with sweet spices, lime, and green chili",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "Zaatar salmon and tahini",
-                "fried_noodles",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "roast_chicken",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
-                "sweet_potato_racuchy",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "the_ultimate_winter_couscous"
+                "Sweet potato racuchy",
+                "Thai soup with red lentils and aromatic chili oil",
+                "Winter Couscous",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -185,18 +185,18 @@
                 "Bulgur with mushrooms and feta",
                 "Butternut, tamarind and coconut stew",
                 "Crespėou – Omelettes in layers",
+                "Fried noodles",
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Mediterranean Tart",
                 "Mejadra",
                 "One pot chickpeas with carrots, dates and marinated feta",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
-                "fried_noodles",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "parsnip_gnocchi_in_clear_soup",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "vegetable_paella"
+                "Thai soup with red lentils and aromatic chili oil",
+                "Vegetable paella"
             ]
         },
         {
@@ -205,18 +205,18 @@
             "count": 13,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Blueberry Almond Lemon cake",
+                "Brocolli and Gorgonzola Tart",
+                "Carmelized fennel with goat cheese",
+                "Halloween souffles",
+                "Leek Cheeese and Zaatar rugelach rogale",
                 "Parmesan and poppy biscuits",
+                "Parsnip gnocchi in clear soup",
+                "Pistachio shortbreads",
                 "Roasted hispi cabbage with miso butter",
+                "Sweet potato racuchy",
                 "White chocolate and macadamia cookies",
-                "blueberry_almond_and_lemon_cake",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "halloween_souffles",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "parsnip_gnocchi_in_clear_soup",
-                "pistachio_shortbreads",
-                "sweet_potato_racuchy",
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -226,17 +226,17 @@
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Blueberry Almond Lemon cake",
+                "Halloween souffles",
+                "Leek Cheeese and Zaatar rugelach rogale",
                 "Mejadra",
                 "Parmesan and poppy biscuits",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Pea and Mint fritters",
-                "White chocolate and macadamia cookies",
-                "blueberry_almond_and_lemon_cake",
-                "halloween_souffles",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "parsnip_gnocchi_in_clear_soup",
-                "pistachio_shortbreads",
-                "sweet_potato_racuchy"
+                "Pistachio shortbreads",
+                "Sweet potato racuchy",
+                "White chocolate and macadamia cookies"
             ]
         },
         {
@@ -244,18 +244,18 @@
             "label": "Egg",
             "count": 12,
             "recipes": [
+                "Blueberry Almond Lemon cake",
+                "Brocolli and Gorgonzola Tart",
+                "Carmelized garlic tart",
                 "Crespėou – Omelettes in layers",
+                "Leek Cheeese and Zaatar rugelach rogale",
+                "Mediterranean Tart",
                 "Parmesan and poppy biscuits",
                 "Parmigiana Pie with Tomato Sauce",
+                "Parsnip gnocchi in clear soup",
                 "Pea and Mint fritters",
-                "White chocolate and macadamia cookies",
-                "blueberry_almond_and_lemon_cake",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_garlic_tart",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "parsnip_gnocchi_in_clear_soup",
-                "pistachio_shortbreads",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Pistachio shortbreads",
+                "White chocolate and macadamia cookies"
             ]
         },
         {
@@ -264,17 +264,17 @@
             "count": 12,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Blueberry Almond Lemon cake",
+                "Carmelized fennel with goat cheese",
                 "Carrot and Mung Bean Salad",
                 "Confit Leeks with Puy Lentils and Leek Cream",
+                "Fried noodles",
+                "Honey glazed carrots with tahini yogurt",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
+                "Sweet potato racuchy",
                 "Tabbouleh",
-                "blueberry_almond_and_lemon_cake",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "fried_noodles",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "sweet_potato_racuchy",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "vegetable_paella"
+                "Thai soup with red lentils and aromatic chili oil",
+                "Vegetable paella"
             ]
         },
         {
@@ -284,15 +284,15 @@
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Barley and Lentils with Mushrooms and sweet spices",
+                "Blueberry Almond Lemon cake",
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
+                "Fettuccine with spiced cherry tomato sauce",
                 "Mejadra",
                 "Parmigiana Pie with Tomato Sauce",
-                "blueberry_almond_and_lemon_cake",
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "sweet_potato_racuchy"
+                "Sweet potato racuchy"
             ]
         },
         {
@@ -305,11 +305,11 @@
                 "Confit Leeks with Puy Lentils and Leek Cream",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Parsnip gnocchi in clear soup",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
                 "Tabbouleh",
-                "parsnip_gnocchi_in_clear_soup",
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -321,10 +321,10 @@
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Mejadra",
                 "Parmigiana Pie with Tomato Sauce",
+                "Roast chicken thighs",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
                 "Sweet spiced mushroom and rice pilaf",
-                "roast_chicken_thighs",
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -333,13 +333,13 @@
             "count": 8,
             "recipes": [
                 "Confit Tandoori Chickpeas",
+                "Lentil soup with curry, tomatoes, and coconut milk",
                 "One pot chickpeas with carrots, dates and marinated feta",
+                "Roast chicken",
                 "Roasted hispi cabbage with miso butter",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "roast_chicken",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "the_ultimate_winter_couscous"
+                "Thai soup with red lentils and aromatic chili oil",
+                "Winter Couscous"
             ]
         },
         {
@@ -351,9 +351,9 @@
                 "Bulgur with mushrooms and feta",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
+                "Fried noodles",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
-                "Parmigiana Pie with Tomato Sauce",
-                "fried_noodles"
+                "Parmigiana Pie with Tomato Sauce"
             ]
         },
         {
@@ -365,9 +365,9 @@
                 "Crispy roast potatoes with rosemary and zaatar",
                 "Mejadra",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
+                "Oven fries with paprika",
                 "Pea and Mint fritters",
-                "oven_fries_with_paprika",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -376,12 +376,12 @@
             "count": 7,
             "recipes": [
                 "Bulgur with mushrooms and feta",
+                "Carmelized garlic tart",
                 "Confit Leeks with Puy Lentils and Leek Cream",
-                "caramelized_garlic_tart",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Honey glazed carrots with tahini yogurt",
+                "Mediterranean Tart",
+                "Pan fried potatoes with rosemary and sumac",
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -394,8 +394,8 @@
                 "Crespėou – Omelettes in layers",
                 "Mejadra",
                 "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Vegetable paella",
+                "Winter Couscous"
             ]
         },
         {
@@ -403,13 +403,13 @@
             "label": "Water",
             "count": 7,
             "recipes": [
+                "Brocolli and Gorgonzola Tart",
                 "Bulgur with mushrooms and feta",
+                "Carmelized garlic tart",
+                "Fried noodles",
                 "Mejadra",
                 "One pot chickpeas with carrots, dates and marinated feta",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_garlic_tart",
-                "fried_noodles",
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -421,8 +421,8 @@
                 "Bulgur with mushrooms and feta",
                 "Carrot and Mung Bean Salad",
                 "Crespėou – Omelettes in layers",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Leek Cheeese and Zaatar rugelach rogale",
+                "Mediterranean Tart"
             ]
         },
         {
@@ -445,10 +445,10 @@
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Confit Tandoori Chickpeas",
+                "Meatballs with nuoc cham, cucumber, and mint",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Pea and Mint fritters",
-                "Tabbouleh",
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Tabbouleh"
             ]
         },
         {
@@ -457,11 +457,11 @@
             "count": 6,
             "recipes": [
                 "Butternut, tamarind and coconut stew",
+                "Mediterranean Tart",
+                "Oven fries with paprika",
                 "Parmesan and poppy biscuits",
-                "oven_fries_with_paprika",
-                "roast_chicken_thighs",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden",
-                "the_ultimate_winter_couscous"
+                "Roast chicken thighs",
+                "Winter Couscous"
             ]
         },
         {
@@ -471,10 +471,10 @@
             "recipes": [
                 "Crespėou – Omelettes in layers",
                 "Pea and Mint fritters",
+                "Roast chicken thighs",
                 "Roasted hispi cabbage with miso butter",
-                "Sweet spiced mushroom and rice pilaf",
-                "roast_chicken_thighs",
-                "sweet_potato_racuchy"
+                "Sweet potato racuchy",
+                "Sweet spiced mushroom and rice pilaf"
             ]
         },
         {
@@ -483,11 +483,11 @@
             "count": 6,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
+                "Lentil soup with curry, tomatoes, and coconut milk",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
                 "Parmigiana Pie with Tomato Sauce",
                 "Tabbouleh",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -495,11 +495,11 @@
             "label": "Bay Leaf",
             "count": 5,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup",
-                "roast_chicken_thighs",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden",
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Mediterranean Tart",
+                "Parsnip gnocchi in clear soup",
+                "Roast chicken thighs",
+                "Vegetable paella",
+                "Winter Couscous"
             ]
         },
         {
@@ -509,9 +509,9 @@
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Bulgur with mushrooms and feta",
+                "Carmelized fennel with goat cheese",
                 "Confit Leeks with Puy Lentils and Leek Cream",
-                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "caramelized_fennel_with_fresh_goat_cheese"
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
@@ -520,10 +520,10 @@
             "count": 5,
             "recipes": [
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
+                "Honey glazed carrots with tahini yogurt",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
-                "sweet_potato_racuchy"
+                "Roasted butternut squash with sweet spices, lime, and green chili",
+                "Sweet potato racuchy"
             ]
         },
         {
@@ -532,10 +532,10 @@
             "count": 5,
             "recipes": [
                 "Confit Tandoori Chickpeas",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "roast_chicken",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Roast chicken",
+                "Roasted butternut squash with sweet spices, lime, and green chili",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -544,10 +544,10 @@
             "count": 5,
             "recipes": [
                 "Crispy roast potatoes with rosemary and zaatar",
-                "White chocolate and macadamia cookies",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "oven_fries_with_paprika",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Oven fries with paprika",
+                "Roasted butternut squash with sweet spices, lime, and green chili",
+                "White chocolate and macadamia cookies"
             ]
         },
         {
@@ -555,11 +555,11 @@
             "label": "Soy Sauce",
             "count": 5,
             "recipes": [
+                "Fried noodles",
+                "Roast chicken",
                 "Roasted hispi cabbage with miso butter",
-                "fried_noodles",
-                "roast_chicken",
-                "sweet_potato_racuchy",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Sweet potato racuchy",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -567,10 +567,10 @@
             "label": "Baking Powder",
             "count": 4,
             "recipes": [
+                "Blueberry Almond Lemon cake",
+                "Leek Cheeese and Zaatar rugelach rogale",
                 "Parmesan and poppy biscuits",
-                "blueberry_almond_and_lemon_cake",
-                "leek_cheese_and_zaatar_rugelach_rogale",
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -579,9 +579,9 @@
             "count": 4,
             "recipes": [
                 "Carrot and Mung Bean Salad",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "parsnip_gnocchi_in_clear_soup",
-                "the_ultimate_winter_couscous"
+                "Honey glazed carrots with tahini yogurt",
+                "Parsnip gnocchi in clear soup",
+                "Winter Couscous"
             ]
         },
         {
@@ -590,9 +590,9 @@
             "count": 4,
             "recipes": [
                 "Confit Tandoori Chickpeas",
+                "Meatballs with nuoc cham, cucumber, and mint",
                 "One Basic Labneh: Lemon Posset and Meringue",
-                "White chocolate and macadamia cookies",
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "White chocolate and macadamia cookies"
             ]
         },
         {
@@ -601,9 +601,9 @@
             "count": 4,
             "recipes": [
                 "Butternut, tamarind and coconut stew",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "roast_chicken",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Roast chicken",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -612,9 +612,9 @@
             "count": 4,
             "recipes": [
                 "Confit Tandoori Chickpeas",
+                "Honey glazed carrots with tahini yogurt",
                 "Mejadra",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "roast_chicken"
+                "Roast chicken"
             ]
         },
         {
@@ -622,10 +622,10 @@
             "label": "Parmesan",
             "count": 4,
             "recipes": [
+                "Fettuccine with spiced cherry tomato sauce",
+                "Leek Cheeese and Zaatar rugelach rogale",
                 "Mustard Parmesan dressing",
-                "Parmesan and poppy biscuits",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "Parmesan and poppy biscuits"
             ]
         },
         {
@@ -634,9 +634,9 @@
             "count": 4,
             "recipes": [
                 "Crispy roast potatoes with rosemary and zaatar",
-                "oven_fries_with_paprika",
-                "pan_fried_potatoes_with_rosemary_and_sumac",
-                "parsnip_gnocchi_in_clear_soup"
+                "Oven fries with paprika",
+                "Pan fried potatoes with rosemary and sumac",
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -644,10 +644,10 @@
             "label": "Rice",
             "count": 4,
             "recipes": [
+                "Meatballs with nuoc cham, cucumber, and mint",
                 "Mejadra",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "pistachio_shortbreads",
-                "vegetable_paella"
+                "Pistachio shortbreads",
+                "Vegetable paella"
             ]
         },
         {
@@ -655,10 +655,10 @@
             "label": "Shallot",
             "count": 4,
             "recipes": [
-                "fried_noodles",
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "the_ultimate_winter_couscous"
+                "Fried noodles",
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Thai soup with red lentils and aromatic chili oil",
+                "Winter Couscous"
             ]
         },
         {
@@ -666,10 +666,10 @@
             "label": "Whipping Cream",
             "count": 4,
             "recipes": [
+                "Brocolli and Gorgonzola Tart",
+                "Carmelized garlic tart",
                 "Crespėou – Omelettes in layers",
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_garlic_tart",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart"
             ]
         },
         {
@@ -679,8 +679,8 @@
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Crispy roast potatoes with rosemary and zaatar",
-                "Zaatar salmon and tahini",
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "Leek Cheeese and Zaatar rugelach rogale",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -690,7 +690,7 @@
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
                 "Mejadra",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+                "Roasted butternut squash with sweet spices, lime, and green chili"
             ]
         },
         {
@@ -700,7 +700,7 @@
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
                 "Bulgur with mushrooms and feta",
-                "caramelized_garlic_tart"
+                "Carmelized garlic tart"
             ]
         },
         {
@@ -708,9 +708,9 @@
             "label": "Brown Sugar",
             "count": 3,
             "recipes": [
-                "White chocolate and macadamia cookies",
-                "halloween_souffles",
-                "roast_chicken_thighs"
+                "Halloween souffles",
+                "Roast chicken thighs",
+                "White chocolate and macadamia cookies"
             ]
         },
         {
@@ -719,8 +719,8 @@
             "count": 3,
             "recipes": [
                 "Butternut, tamarind and coconut stew",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
-                "the_ultimate_winter_couscous"
+                "Roasted butternut squash with sweet spices, lime, and green chili",
+                "Winter Couscous"
             ]
         },
         {
@@ -729,8 +729,8 @@
             "count": 3,
             "recipes": [
                 "Confit Tandoori Chickpeas",
-                "fettuccine_with_spiced_cherry_tomato_sauce",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Fettuccine with spiced cherry tomato sauce",
+                "Mediterranean Tart"
             ]
         },
         {
@@ -738,9 +738,9 @@
             "label": "Chili Flake",
             "count": 3,
             "recipes": [
-                "halloween_souffles",
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "the_ultimate_winter_couscous"
+                "Halloween souffles",
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Winter Couscous"
             ]
         },
         {
@@ -749,8 +749,8 @@
             "count": 3,
             "recipes": [
                 "Barley and Lentils with Mushrooms and sweet spices",
-                "Pea and Mint fritters",
-                "caramelized_garlic_tart"
+                "Carmelized garlic tart",
+                "Pea and Mint fritters"
             ]
         },
         {
@@ -759,8 +759,8 @@
             "count": 3,
             "recipes": [
                 "Carrot and Mung Bean Salad",
-                "Mejadra",
-                "honey_glazed_carrots_with_tahini_yogurt"
+                "Honey glazed carrots with tahini yogurt",
+                "Mejadra"
             ]
         },
         {
@@ -768,9 +768,9 @@
             "label": "Goat Cheese",
             "count": 3,
             "recipes": [
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "caramelized_garlic_tart",
-                "halloween_souffles"
+                "Carmelized fennel with goat cheese",
+                "Carmelized garlic tart",
+                "Halloween souffles"
             ]
         },
         {
@@ -780,7 +780,7 @@
             "recipes": [
                 "Crespėou – Omelettes in layers",
                 "Mixed Vegetables and Yoghurt with Green Chili Oil",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+                "Roasted butternut squash with sweet spices, lime, and green chili"
             ]
         },
         {
@@ -788,9 +788,9 @@
             "label": "Leek",
             "count": 3,
             "recipes": [
+                "Brocolli and Gorgonzola Tart",
                 "Confit Leeks with Puy Lentils and Leek Cream",
-                "broccoli_and_gorgonzola_tart",
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "Leek Cheeese and Zaatar rugelach rogale"
             ]
         },
         {
@@ -798,9 +798,9 @@
             "label": "Lemon Zest",
             "count": 3,
             "recipes": [
+                "Leek Cheeese and Zaatar rugelach rogale",
                 "One Basic Labneh: Lemon Posset and Meringue",
-                "One pot chickpeas with carrots, dates and marinated feta",
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "One pot chickpeas with carrots, dates and marinated feta"
             ]
         },
         {
@@ -809,8 +809,8 @@
             "count": 3,
             "recipes": [
                 "Baked Polenta with Feta, Béchamel and Za'atar Tomatoes",
-                "Parmigiana Pie with Tomato Sauce",
-                "halloween_souffles"
+                "Halloween souffles",
+                "Parmigiana Pie with Tomato Sauce"
             ]
         },
         {
@@ -818,9 +818,9 @@
             "label": "Rosemary",
             "count": 3,
             "recipes": [
+                "Carmelized garlic tart",
                 "Crispy roast potatoes with rosemary and zaatar",
-                "caramelized_garlic_tart",
-                "pan_fried_potatoes_with_rosemary_and_sumac"
+                "Pan fried potatoes with rosemary and sumac"
             ]
         },
         {
@@ -829,8 +829,8 @@
             "count": 3,
             "recipes": [
                 "Sweet spiced mushroom and rice pilaf",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil",
-                "the_ultimate_winter_couscous"
+                "Thai soup with red lentils and aromatic chili oil",
+                "Winter Couscous"
             ]
         },
         {
@@ -838,9 +838,9 @@
             "label": "Tahini",
             "count": 3,
             "recipes": [
-                "Zaatar salmon and tahini",
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+                "Honey glazed carrots with tahini yogurt",
+                "Roasted butternut squash with sweet spices, lime, and green chili",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -848,9 +848,9 @@
             "label": "Tarragon",
             "count": 3,
             "recipes": [
+                "Brocolli and Gorgonzola Tart",
                 "Confit Leeks with Puy Lentils and Leek Cream",
-                "Crespėou – Omelettes in layers",
-                "broccoli_and_gorgonzola_tart"
+                "Crespėou – Omelettes in layers"
             ]
         },
         {
@@ -859,8 +859,8 @@
             "count": 3,
             "recipes": [
                 "Sweet spiced mushroom and rice pilaf",
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Vegetable paella",
+                "Winter Couscous"
             ]
         },
         {
@@ -870,7 +870,7 @@
             "recipes": [
                 "Carrot and Mung Bean Salad",
                 "Pea and Mint fritters",
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -888,7 +888,7 @@
             "count": 2,
             "recipes": [
                 "Crespėou – Omelettes in layers",
-                "fettuccine_with_spiced_cherry_tomato_sauce"
+                "Fettuccine with spiced cherry tomato sauce"
             ]
         },
         {
@@ -905,8 +905,8 @@
             "label": "Cardamom Pod",
             "count": 2,
             "recipes": [
-                "pistachio_shortbreads",
-                "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili"
+                "Pistachio shortbreads",
+                "Roasted butternut squash with sweet spices, lime, and green chili"
             ]
         },
         {
@@ -915,7 +915,7 @@
             "count": 2,
             "recipes": [
                 "Parmesan and poppy biscuits",
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -924,7 +924,7 @@
             "count": 2,
             "recipes": [
                 "Confit Tandoori Chickpeas",
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -932,8 +932,8 @@
             "label": "Chive",
             "count": 2,
             "recipes": [
-                "broccoli_and_gorgonzola_tart",
-                "halloween_souffles"
+                "Brocolli and Gorgonzola Tart",
+                "Halloween souffles"
             ]
         },
         {
@@ -942,7 +942,7 @@
             "count": 2,
             "recipes": [
                 "Tabbouleh",
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -950,8 +950,8 @@
             "label": "Curry Powder",
             "count": 2,
             "recipes": [
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -977,8 +977,8 @@
             "label": "Egg White",
             "count": 2,
             "recipes": [
-                "One Basic Labneh: Lemon Posset and Meringue",
-                "halloween_souffles"
+                "Halloween souffles",
+                "One Basic Labneh: Lemon Posset and Meringue"
             ]
         },
         {
@@ -986,8 +986,8 @@
             "label": "Fennel",
             "count": 2,
             "recipes": [
-                "caramelized_fennel_with_fresh_goat_cheese",
-                "vegetable_paella"
+                "Carmelized fennel with goat cheese",
+                "Vegetable paella"
             ]
         },
         {
@@ -995,8 +995,8 @@
             "label": "Fennel Seed",
             "count": 2,
             "recipes": [
-                "Carrot and Mung Bean Salad",
-                "caramelized_fennel_with_fresh_goat_cheese"
+                "Carmelized fennel with goat cheese",
+                "Carrot and Mung Bean Salad"
             ]
         },
         {
@@ -1004,8 +1004,8 @@
             "label": "Fish Sauce",
             "count": 2,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "roast_chicken"
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Roast chicken"
             ]
         },
         {
@@ -1022,8 +1022,8 @@
             "label": "Honey",
             "count": 2,
             "recipes": [
-                "honey_glazed_carrots_with_tahini_yogurt",
-                "roast_chicken_thighs"
+                "Honey glazed carrots with tahini yogurt",
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1031,8 +1031,8 @@
             "label": "Iceberg Lettuce",
             "count": 2,
             "recipes": [
-                "fried_noodles",
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Fried noodles",
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1040,8 +1040,8 @@
             "label": "Icing Sugar",
             "count": 2,
             "recipes": [
-                "blueberry_almond_and_lemon_cake",
-                "pistachio_shortbreads"
+                "Blueberry Almond Lemon cake",
+                "Pistachio shortbreads"
             ]
         },
         {
@@ -1058,8 +1058,8 @@
             "label": "Palm Sugar",
             "count": 2,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint",
-                "roast_chicken"
+                "Meatballs with nuoc cham, cucumber, and mint",
+                "Roast chicken"
             ]
         },
         {
@@ -1067,8 +1067,8 @@
             "label": "Parsnip",
             "count": 2,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup",
-                "the_ultimate_winter_couscous"
+                "Parsnip gnocchi in clear soup",
+                "Winter Couscous"
             ]
         },
         {
@@ -1076,8 +1076,8 @@
             "label": "Peanut Oil",
             "count": 2,
             "recipes": [
-                "fried_noodles",
-                "roast_chicken"
+                "Fried noodles",
+                "Roast chicken"
             ]
         },
         {
@@ -1094,8 +1094,8 @@
             "label": "Pistachio",
             "count": 2,
             "recipes": [
-                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
-                "pistachio_shortbreads"
+                "Pistachio shortbreads",
+                "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa"
             ]
         },
         {
@@ -1121,8 +1121,8 @@
             "label": "Puff Pastry",
             "count": 2,
             "recipes": [
-                "broccoli_and_gorgonzola_tart",
-                "caramelized_garlic_tart"
+                "Brocolli and Gorgonzola Tart",
+                "Carmelized garlic tart"
             ]
         },
         {
@@ -1131,7 +1131,7 @@
             "count": 2,
             "recipes": [
                 "Baked pumpkin with Chili-yoghurt and Coriander sauce",
-                "halloween_souffles"
+                "Halloween souffles"
             ]
         },
         {
@@ -1139,8 +1139,8 @@
             "label": "Red Chili",
             "count": 2,
             "recipes": [
-                "sweet_potato_racuchy",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Sweet potato racuchy",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -1149,7 +1149,7 @@
             "count": 2,
             "recipes": [
                 "Confit Tandoori Chickpeas",
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1157,8 +1157,8 @@
             "label": "Red Lentil",
             "count": 2,
             "recipes": [
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Lentil soup with curry, tomatoes, and coconut milk",
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -1167,7 +1167,7 @@
             "count": 2,
             "recipes": [
                 "Crespėou – Omelettes in layers",
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1184,8 +1184,8 @@
             "label": "Saffron",
             "count": 2,
             "recipes": [
-                "the_ultimate_winter_couscous",
-                "vegetable_paella"
+                "Vegetable paella",
+                "Winter Couscous"
             ]
         },
         {
@@ -1193,8 +1193,8 @@
             "label": "Semolina",
             "count": 2,
             "recipes": [
-                "oven_fries_with_paprika",
-                "parsnip_gnocchi_in_clear_soup"
+                "Oven fries with paprika",
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -1202,8 +1202,8 @@
             "label": "Smoked Paprika",
             "count": 2,
             "recipes": [
-                "oven_fries_with_paprika",
-                "vegetable_paella"
+                "Oven fries with paprika",
+                "Vegetable paella"
             ]
         },
         {
@@ -1211,8 +1211,8 @@
             "label": "Sour Cream",
             "count": 2,
             "recipes": [
-                "halloween_souffles",
-                "sweet_potato_racuchy"
+                "Halloween souffles",
+                "Sweet potato racuchy"
             ]
         },
         {
@@ -1220,8 +1220,8 @@
             "label": "Sumac",
             "count": 2,
             "recipes": [
-                "Zaatar salmon and tahini",
-                "pan_fried_potatoes_with_rosemary_and_sumac"
+                "Pan fried potatoes with rosemary and sumac",
+                "Zaatar salmon and tahini"
             ]
         },
         {
@@ -1229,8 +1229,8 @@
             "label": "Sweet Potato",
             "count": 2,
             "recipes": [
-                "sweet_potato_racuchy",
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart",
+                "Sweet potato racuchy"
             ]
         },
         {
@@ -1248,7 +1248,7 @@
             "count": 2,
             "recipes": [
                 "Crespėou – Omelettes in layers",
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -1257,7 +1257,7 @@
             "count": 2,
             "recipes": [
                 "Butternut, tamarind and coconut stew",
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1273,7 +1273,7 @@
             "label": "Allspice Berry",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1281,7 +1281,7 @@
             "label": "Almond",
             "count": 1,
             "recipes": [
-                "blueberry_almond_and_lemon_cake"
+                "Blueberry Almond Lemon cake"
             ]
         },
         {
@@ -1289,7 +1289,7 @@
             "label": "Ancho Chili",
             "count": 1,
             "recipes": [
-                "fettuccine_with_spiced_cherry_tomato_sauce"
+                "Fettuccine with spiced cherry tomato sauce"
             ]
         },
         {
@@ -1313,7 +1313,7 @@
             "label": "Apricot",
             "count": 1,
             "recipes": [
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -1321,7 +1321,7 @@
             "label": "Artichoke",
             "count": 1,
             "recipes": [
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -1353,7 +1353,7 @@
             "label": "Bean Sprout",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -1361,7 +1361,7 @@
             "label": "Bell Pepper",
             "count": 1,
             "recipes": [
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -1369,7 +1369,7 @@
             "label": "Bird Eye Chilli",
             "count": 1,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1377,7 +1377,7 @@
             "label": "Black Peppercorn",
             "count": 1,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -1385,7 +1385,7 @@
             "label": "Blueberry",
             "count": 1,
             "recipes": [
-                "blueberry_almond_and_lemon_cake"
+                "Blueberry Almond Lemon cake"
             ]
         },
         {
@@ -1401,7 +1401,7 @@
             "label": "Broad Bean",
             "count": 1,
             "recipes": [
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -1409,7 +1409,7 @@
             "label": "Broccoli",
             "count": 1,
             "recipes": [
-                "broccoli_and_gorgonzola_tart"
+                "Brocolli and Gorgonzola Tart"
             ]
         },
         {
@@ -1449,7 +1449,7 @@
             "label": "Celeriac",
             "count": 1,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -1457,7 +1457,7 @@
             "label": "Celery",
             "count": 1,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -1473,7 +1473,7 @@
             "label": "Cheddar",
             "count": 1,
             "recipes": [
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "Leek Cheeese and Zaatar rugelach rogale"
             ]
         },
         {
@@ -1481,7 +1481,7 @@
             "label": "Chicken",
             "count": 1,
             "recipes": [
-                "roast_chicken"
+                "Roast chicken"
             ]
         },
         {
@@ -1497,7 +1497,7 @@
             "label": "Chicken Thigh",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1521,7 +1521,7 @@
             "label": "Chili Powder",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1553,7 +1553,7 @@
             "label": "Choi Sum",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -1561,7 +1561,7 @@
             "label": "Coconut Oil",
             "count": 1,
             "recipes": [
-                "lentil_soup_with_curry_tomatoes_and_coconut_milk"
+                "Lentil soup with curry, tomatoes, and coconut milk"
             ]
         },
         {
@@ -1585,7 +1585,7 @@
             "label": "Cream Cheese",
             "count": 1,
             "recipes": [
-                "leek_cheese_and_zaatar_rugelach_rogale"
+                "Leek Cheeese and Zaatar rugelach rogale"
             ]
         },
         {
@@ -1601,7 +1601,7 @@
             "label": "Cucumber",
             "count": 1,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1625,7 +1625,7 @@
             "label": "Egg Noodle",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -1633,7 +1633,7 @@
             "label": "Egg Yolk",
             "count": 1,
             "recipes": [
-                "halloween_souffles"
+                "Halloween souffles"
             ]
         },
         {
@@ -1641,7 +1641,7 @@
             "label": "Eggplant",
             "count": 1,
             "recipes": [
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart"
             ]
         },
         {
@@ -1649,7 +1649,7 @@
             "label": "Fettuccine",
             "count": 1,
             "recipes": [
-                "fettuccine_with_spiced_cherry_tomato_sauce"
+                "Fettuccine with spiced cherry tomato sauce"
             ]
         },
         {
@@ -1673,7 +1673,7 @@
             "label": "Gorgonzola",
             "count": 1,
             "recipes": [
-                "broccoli_and_gorgonzola_tart"
+                "Brocolli and Gorgonzola Tart"
             ]
         },
         {
@@ -1689,7 +1689,7 @@
             "label": "Green Bean",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -1729,7 +1729,7 @@
             "label": "Harissa",
             "count": 1,
             "recipes": [
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -1737,7 +1737,7 @@
             "label": "Hazelnut",
             "count": 1,
             "recipes": [
-                "halloween_souffles"
+                "Halloween souffles"
             ]
         },
         {
@@ -1761,7 +1761,7 @@
             "label": "Jalapeno Chili",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -1777,7 +1777,7 @@
             "label": "Kaffir Lime Leaf",
             "count": 1,
             "recipes": [
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -1785,7 +1785,7 @@
             "label": "Kalamata Olive",
             "count": 1,
             "recipes": [
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -1825,7 +1825,7 @@
             "label": "Lemongrass",
             "count": 1,
             "recipes": [
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -1841,7 +1841,7 @@
             "label": "Light Soy Sauce",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -1857,7 +1857,7 @@
             "label": "Marjoram",
             "count": 1,
             "recipes": [
-                "halloween_souffles"
+                "Halloween souffles"
             ]
         },
         {
@@ -1905,7 +1905,7 @@
             "label": "Mustard",
             "count": 1,
             "recipes": [
-                "broccoli_and_gorgonzola_tart"
+                "Brocolli and Gorgonzola Tart"
             ]
         },
         {
@@ -1985,7 +1985,7 @@
             "label": "Pork",
             "count": 1,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -1993,7 +1993,7 @@
             "label": "Preserved Lemon",
             "count": 1,
             "recipes": [
-                "the_ultimate_winter_couscous"
+                "Winter Couscous"
             ]
         },
         {
@@ -2001,7 +2001,7 @@
             "label": "Prune",
             "count": 1,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -2017,7 +2017,7 @@
             "label": "Red Curry Paste",
             "count": 1,
             "recipes": [
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -2041,7 +2041,7 @@
             "label": "Rice Wine Vinegar",
             "count": 1,
             "recipes": [
-                "meatballs_with_nuoc_cham_cucumber_and_mint"
+                "Meatballs with nuoc cham, cucumber, and mint"
             ]
         },
         {
@@ -2049,7 +2049,7 @@
             "label": "Ricotta",
             "count": 1,
             "recipes": [
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart"
             ]
         },
         {
@@ -2065,7 +2065,7 @@
             "label": "Sambal Oelek",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -2073,7 +2073,7 @@
             "label": "Scotch Bonnet Chili",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -2097,7 +2097,7 @@
             "label": "Sherry",
             "count": 1,
             "recipes": [
-                "vegetable_paella"
+                "Vegetable paella"
             ]
         },
         {
@@ -2105,7 +2105,7 @@
             "label": "Shortcrust Pastry",
             "count": 1,
             "recipes": [
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart"
             ]
         },
         {
@@ -2129,7 +2129,7 @@
             "label": "Sugar Snap Pea",
             "count": 1,
             "recipes": [
-                "thai_soup_with_red_lentils_and_aromatic_chili_oil"
+                "Thai soup with red lentils and aromatic chili oil"
             ]
         },
         {
@@ -2137,7 +2137,7 @@
             "label": "Sweet Mixed Spice",
             "count": 1,
             "recipes": [
-                "roast_chicken_thighs"
+                "Roast chicken thighs"
             ]
         },
         {
@@ -2153,7 +2153,7 @@
             "label": "Tofu",
             "count": 1,
             "recipes": [
-                "fried_noodles"
+                "Fried noodles"
             ]
         },
         {
@@ -2177,7 +2177,7 @@
             "label": "Vanilla Extract",
             "count": 1,
             "recipes": [
-                "blueberry_almond_and_lemon_cake"
+                "Blueberry Almond Lemon cake"
             ]
         },
         {
@@ -2185,7 +2185,7 @@
             "label": "Vanilla Sugar",
             "count": 1,
             "recipes": [
-                "pistachio_shortbreads"
+                "Pistachio shortbreads"
             ]
         },
         {
@@ -2201,7 +2201,7 @@
             "label": "White Pepper",
             "count": 1,
             "recipes": [
-                "parsnip_gnocchi_in_clear_soup"
+                "Parsnip gnocchi in clear soup"
             ]
         },
         {
@@ -2209,7 +2209,7 @@
             "label": "Zucchini",
             "count": 1,
             "recipes": [
-                "tart_with_all_the_good_things_from_the_mediterranean_garden"
+                "Mediterranean Tart"
             ]
         }
     ],
@@ -2450,7 +2450,7 @@
             "filename": "barley_and_lentils_with_mushrooms_and_sweet_spices.json"
         },
         {
-            "title": "blueberry_almond_and_lemon_cake",
+            "title": "Blueberry Almond Lemon cake",
             "keywords": [
                 "blueberry almond and lemon cake",
                 "blueberry lemon cake",
@@ -2514,7 +2514,7 @@
             "filename": "blueberry_almond_and_lemon_cake.json"
         },
         {
-            "title": "broccoli_and_gorgonzola_tart",
+            "title": "Brocolli and Gorgonzola Tart",
             "keywords": [
                 "broccoli and gorgonzola tart",
                 "broccoli gorgonzola tart",
@@ -2728,7 +2728,7 @@
             "filename": "butternut_tamarind_and_coconut_stew.json"
         },
         {
-            "title": "caramelized_fennel_with_fresh_goat_cheese",
+            "title": "Carmelized fennel with goat cheese",
             "keywords": [
                 "caramelized fennel with fresh goat cheese",
                 "caramelised fennel with fresh goat cheese",
@@ -2791,7 +2791,7 @@
             "filename": "caramelized_fennel_with_fresh_goat_cheese.json"
         },
         {
-            "title": "caramelized_garlic_tart",
+            "title": "Carmelized garlic tart",
             "keywords": [
                 "caramelized garlic tart",
                 "caramelised garlic tart",
@@ -3241,7 +3241,7 @@
             "filename": "crispy_roast_potatoes_with_rosemary_and_zaatar.json"
         },
         {
-            "title": "fettuccine_with_spiced_cherry_tomato_sauce",
+            "title": "Fettuccine with spiced cherry tomato sauce",
             "keywords": [
                 "fettuccine with spiced cherry tomato sauce",
                 "fettuccine",
@@ -3297,7 +3297,7 @@
             "filename": "fettuccine_with_spiced_cherry_tomato_sauce.json"
         },
         {
-            "title": "fried_noodles",
+            "title": "Fried noodles",
             "keywords": [
                 "fried noodles",
                 "stir fried noodles",
@@ -3375,7 +3375,7 @@
             "filename": "fried_noodles.json"
         },
         {
-            "title": "halloween_souffles",
+            "title": "Halloween souffles",
             "keywords": [
                 "halloween souffles",
                 "halloween soufflés",
@@ -3456,7 +3456,7 @@
             "filename": "halloween_souffles.json"
         },
         {
-            "title": "honey_glazed_carrots_with_tahini_yogurt",
+            "title": "Honey glazed carrots with tahini yogurt",
             "keywords": [
                 "honey glazed carrots with tahini yogurt",
                 "honey-glazed carrots",
@@ -3525,7 +3525,7 @@
             "filename": "honey_glazed_carrots_with_tahini_yogurt.json"
         },
         {
-            "title": "leek_cheese_and_zaatar_rugelach_rogale",
+            "title": "Leek Cheeese and Zaatar rugelach rogale",
             "keywords": [
                 "leek cheese and zaatar rugelach",
                 "leek rugelach",
@@ -3599,7 +3599,7 @@
             "filename": "leek_cheese_and_zaatar_rugelach_rogale.json"
         },
         {
-            "title": "lentil_soup_with_curry_tomatoes_and_coconut_milk",
+            "title": "Lentil soup with curry, tomatoes, and coconut milk",
             "keywords": [
                 "lentil soup with curry tomatoes and coconut milk",
                 "curry lentil soup",
@@ -3662,7 +3662,7 @@
             "filename": "lentil_soup_with_curry_tomatoes_and_coconut_milk.json"
         },
         {
-            "title": "meatballs_with_nuoc_cham_cucumber_and_mint",
+            "title": "Meatballs with nuoc cham, cucumber, and mint",
             "keywords": [
                 "meatballs with nuoc cham cucumber and mint",
                 "meatballs nuoc cham",
@@ -3751,6 +3751,87 @@
             },
             "image": "/app/images/recipes/meatballs_with_nuoc_cham_cucumber_and_mint.jpg",
             "filename": "meatballs_with_nuoc_cham_cucumber_and_mint.json"
+        },
+        {
+            "title": "Mediterranean Tart",
+            "keywords": [
+                "tart with all the good things from the mediterranean garden",
+                "mediterranean garden tart",
+                "mediterranean vegetable tart",
+                "roasted vegetable tart",
+                "vegetable tart",
+                "mediterranean tart",
+                "vegetable pie"
+            ],
+            "category": [
+                "dinner"
+            ],
+            "cooking_time": "",
+            "portion_size": "4 - 6",
+            "ingredients": [
+                "paprika",
+                "olive_oil",
+                "eggplant",
+                "sweet_potato",
+                "zucchini",
+                "onion",
+                "bay_leaf",
+                "shortcrust_pastry",
+                "thyme",
+                "ricotta",
+                "feta",
+                "cherry_tomato",
+                "egg",
+                "whipping_cream",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_ingredients": [
+                "1 red and 1 yellow paprika",
+                "1 dl olive oil",
+                "1 medium eggplant, cut into 4 cm cubes",
+                "1 small, sweet potato, peeled and cut into 3 cm cubes",
+                "1 small zucchini, peeled and cut into 3 cm cubes",
+                "2 medium onions, cut into thin wedges",
+                "2 bay leaves",
+                "300 g short crust pastry",
+                "8 strings of thyme leaves (only the leaves)",
+                "120 g ricotta",
+                "120 g feta",
+                "7 cherry tomatoes, halved",
+                "2 eggs",
+                "2 dl whipping cream",
+                "Salt and black pepper"
+            ],
+            "ingredients_list": [
+                "paprika",
+                "olive_oil",
+                "eggplant",
+                "sweet_potato",
+                "zucchini",
+                "onion",
+                "bay_leaf",
+                "shortcrust_pastry",
+                "thyme",
+                "ricotta",
+                "feta",
+                "cherry_tomato",
+                "egg",
+                "whipping_cream",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 230°C. Start with the peppers – remove the stems and the seeds with a little knife. Shake the peppers so the rest of the seeds go out. Place the peppers in a small tray, drizzle with a little bit of olive oil and place them in the oven at the highest rack.",
+                "2": "Mix the eggplant cubes with 4 tablespoons of olive oil and a little bit of salt and pepper in a bowl. Spread them out on a tray and place them in the oven below the peppers.",
+                "3": "After 12 minutes, add the sweet potato cubes and gently turn the other vegetables. Bake for 12 more minutes. Place the zucchini on a tray and bake for 10 – 12 more minutes. The peppers should be browned and the rest of the vegetables tender. Take all the vegetables out of oven and reduce the heat to 160°C. Cover the peppers loosely with an aluminum foil, let them cool down, peel them and tear them into coarse strips.",
+                "4": "Heat 2 tablespoons of olive oil in a pan over medium heat, while the vegetables are in the oven. Add the onions with the bay leaves and a bit of salt and fry them, stirring frequently for around 25 minutes until they are browned, soft and sweet. Remove from the heat, remove the bay leaves and allow them to cool.",
+                "5": "Grease a 22 cm tart pan with a removable base. Roll out the pastry into a circle about 3 mm thick and large enough to line the tart pan. Carefully fit the pastry into the pan and trim off any excess hanging over the edge. Line the pastry with baking paper and fill with baking beans or dried beans. Bake in the center of the oven for 30 minutes. Remove the parchment and beans, then bake for another 10–15 minutes, until golden brown. Remove from the oven and let cool slightly.",
+                "6": "Spread the soft onions and roasted vegetables evenly over the pastry base. Sprinkle half of the thyme leaves. Place small pieces of both cheeses on top. Place the tomatoes (skin down).",
+                "7": "Whisk together the eggs and cream, season with a little salt and black pepper, and pour gently the mixture over the filling. Scatter the remaining thyme leaves. Bake the tart for 35–45 minutes, until the filling is set and lightly golden. Allow to cool for at least 10 minutes before serving."
+            },
+            "image": "/app/images/recipes/tart_with_all_the_good_things_from_the_mediterranean_garden.jpg",
+            "filename": "tart_with_all_the_good_things_from_the_mediterranean_garden.json"
         },
         {
             "title": "Mejadra",
@@ -4122,7 +4203,7 @@
             "filename": "one_pot_chickpeas_with_carrots_dates_and_marinated_feta.json"
         },
         {
-            "title": "oven_fries_with_paprika",
+            "title": "Oven fries with paprika",
             "keywords": [
                 "oven fries with paprika",
                 "paprika oven fries",
@@ -4174,7 +4255,7 @@
             "filename": "oven_fries_with_paprika.json"
         },
         {
-            "title": "pan_fried_potatoes_with_rosemary_and_sumac",
+            "title": "Pan fried potatoes with rosemary and sumac",
             "keywords": [
                 "pan-fried potatoes with rosemary and sumac",
                 "pan fried potatoes",
@@ -4378,7 +4459,7 @@
             "filename": "parmigiana_pie_with_tomato_sauce.json"
         },
         {
-            "title": "parsnip_gnocchi_in_clear_soup",
+            "title": "Parsnip gnocchi in clear soup",
             "keywords": [
                 "parsnip gnocchi in clear soup",
                 "parsnip gnocchi",
@@ -4546,7 +4627,7 @@
             "filename": "pea_and_mint_fritters.json"
         },
         {
-            "title": "pistachio_shortbreads",
+            "title": "Pistachio shortbreads",
             "keywords": [
                 "pistachio shortbreads",
                 "pistachio shortbread",
@@ -4607,7 +4688,7 @@
             "filename": "pistachio_shortbreads.json"
         },
         {
-            "title": "roast_chicken",
+            "title": "Roast chicken",
             "keywords": [
                 "roast chicken",
                 "roasted chicken",
@@ -4674,7 +4755,7 @@
             "filename": "roast_chicken.json"
         },
         {
-            "title": "roast_chicken_thighs",
+            "title": "Roast chicken thighs",
             "keywords": [
                 "roast chicken thighs",
                 "roasted chicken thighs",
@@ -4753,71 +4834,7 @@
             "filename": "roast_chicken_thighs.json"
         },
         {
-            "title": "Roasted hispi cabbage with miso butter",
-            "keywords": [
-                "roasted hispi cabbage with miso butter",
-                "hispi cabbage",
-                "roasted cabbage",
-                "miso butter cabbage",
-                "hispi",
-                "hispi cabbages"
-            ],
-            "category": [],
-            "cooking_time": "",
-            "portion_size": "4",
-            "ingredients": [
-                "butter",
-                "garlic",
-                "miso_paste",
-                "ginger",
-                "sesame_oil",
-                "rice_vinegar",
-                "sesame_seed",
-                "chilli_flake",
-                "soy_sauce",
-                "spring_onion",
-                "hispi_cabbage",
-                "salt"
-            ],
-            "recipe_ingredients": [
-                "125 g unsalted butter, at room temperature",
-                "1 garlic clove, peeled and left whole",
-                "2 tbsp white miso paste",
-                "15g ginger, peeled and finely grated",
-                "2 tsp toasted sesame oil",
-                "1 tsp rice vinegar (or lemon juice)",
-                "2 tbsp toasted sesame seeds, plus 1 tsp extra to garnish",
-                "½ tsp chilli flakes",
-                "1tbsp light soy sauce",
-                "4 spring onions, thinly sliced (45g)",
-                "2-3 hispi cabbages (about 1.5kg)",
-                "salt"
-            ],
-            "ingredients_list": [
-                "butter",
-                "garlic",
-                "miso_paste",
-                "ginger",
-                "sesame_oil",
-                "rice_vinegar",
-                "sesame_seed",
-                "chilli_flake",
-                "soy_sauce",
-                "spring_onion",
-                "hispi_cabbage",
-                "salt"
-            ],
-            "recipe_steps": {
-                "1": "Preheat the oven to 180°C fan.",
-                "2": "Place the first eight ingredients in the small bowl of a food processor along with 2 teaspoons of the soy sauce, half the spring onions and ¾ teaspoon of salt. Blitz until smooth, then divide the mixture equally between the cabbage wedges, spreading it all over the cut sides.",
-                "3": "Place the cabbages, cut side up, in a parchment-lined baking tray or dish, about 35cm x 25cm. Cover the tray tightly with foil and roast for 50-60 minutes. Remove the foil and increase the oven temperature to 200°C fan. Mix the remaining teaspoon of soy sauce with 1 tablespoon of water and add to the pan. Roast for another 15-20 minutes, until nicely browned.",
-                "4": "Transfer the cabbages to a serving plate and serve, with the remaining spring onions and sesame seeds scattered over."
-            },
-            "image": "/app/images/recipes/roasted_hispi_cabbage_with_miso_butter.jpg",
-            "filename": "roasted_hispi_cabbage_with_miso_butter.json"
-        },
-        {
-            "title": "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili",
+            "title": "Roasted butternut squash with sweet spices, lime, and green chili",
             "keywords": [
                 "roasted butternut squash with sweet spices lime and green chili",
                 "roasted butternut squash",
@@ -4880,6 +4897,70 @@
             },
             "image": "/app/images/recipes/roasted_butternut_squash_with_sweet_spices_lime_and_green_chili.jpg",
             "filename": "roasted_butternut_squash_with_sweet_spices_lime_and_green_chili.json"
+        },
+        {
+            "title": "Roasted hispi cabbage with miso butter",
+            "keywords": [
+                "roasted hispi cabbage with miso butter",
+                "hispi cabbage",
+                "roasted cabbage",
+                "miso butter cabbage",
+                "hispi",
+                "hispi cabbages"
+            ],
+            "category": [],
+            "cooking_time": "",
+            "portion_size": "4",
+            "ingredients": [
+                "butter",
+                "garlic",
+                "miso_paste",
+                "ginger",
+                "sesame_oil",
+                "rice_vinegar",
+                "sesame_seed",
+                "chilli_flake",
+                "soy_sauce",
+                "spring_onion",
+                "hispi_cabbage",
+                "salt"
+            ],
+            "recipe_ingredients": [
+                "125 g unsalted butter, at room temperature",
+                "1 garlic clove, peeled and left whole",
+                "2 tbsp white miso paste",
+                "15g ginger, peeled and finely grated",
+                "2 tsp toasted sesame oil",
+                "1 tsp rice vinegar (or lemon juice)",
+                "2 tbsp toasted sesame seeds, plus 1 tsp extra to garnish",
+                "½ tsp chilli flakes",
+                "1tbsp light soy sauce",
+                "4 spring onions, thinly sliced (45g)",
+                "2-3 hispi cabbages (about 1.5kg)",
+                "salt"
+            ],
+            "ingredients_list": [
+                "butter",
+                "garlic",
+                "miso_paste",
+                "ginger",
+                "sesame_oil",
+                "rice_vinegar",
+                "sesame_seed",
+                "chilli_flake",
+                "soy_sauce",
+                "spring_onion",
+                "hispi_cabbage",
+                "salt"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 180°C fan.",
+                "2": "Place the first eight ingredients in the small bowl of a food processor along with 2 teaspoons of the soy sauce, half the spring onions and ¾ teaspoon of salt. Blitz until smooth, then divide the mixture equally between the cabbage wedges, spreading it all over the cut sides.",
+                "3": "Place the cabbages, cut side up, in a parchment-lined baking tray or dish, about 35cm x 25cm. Cover the tray tightly with foil and roast for 50-60 minutes. Remove the foil and increase the oven temperature to 200°C fan. Mix the remaining teaspoon of soy sauce with 1 tablespoon of water and add to the pan. Roast for another 15-20 minutes, until nicely browned.",
+                "4": "Transfer the cabbages to a serving plate and serve, with the remaining spring onions and sesame seeds scattered over."
+            },
+            "image": "/app/images/recipes/roasted_hispi_cabbage_with_miso_butter.jpg",
+            "filename": "roasted_hispi_cabbage_with_miso_butter.json"
         },
         {
             "title": "Slow-Cooked Lamb Shoulder with Fig and Pistachio Salsa",
@@ -4984,6 +5065,81 @@
             "filename": "slow_cooked_lamb_shoulder_with_fig_and_pistachio_salsa.json"
         },
         {
+            "title": "Sweet potato racuchy",
+            "keywords": [
+                "sweet potato racuchy",
+                "sweet potato pancakes",
+                "sweet potato fritters",
+                "racuchy",
+                "racuchy pancakes",
+                "sweetpotato racuchy",
+                "potato racuchy"
+            ],
+            "category": [
+                "dinner"
+            ],
+            "cooking_time": "",
+            "portion_size": "4",
+            "ingredients": [
+                "sweet_potato",
+                "soy_sauce",
+                "flour",
+                "salt",
+                "sugar",
+                "spring_onion",
+                "red_chili",
+                "butter",
+                "greek_yogurt",
+                "sour_cream",
+                "olive_oil",
+                "lemon",
+                "coriander",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_ingredients": [
+                "1 kg sweet potatoes, peeled and cut into large chunks",
+                "2 tsp soy sauce",
+                "100 g flour",
+                "1 tsp salt",
+                "½ tsp sugar",
+                "3 tbsp finely chopped spring onions",
+                "½ tsp finely chopped fresh red chili (or more, if desired)",
+                "Butter, for frying",
+                "50 g Greek yogurt",
+                "50 g sour cream",
+                "2 tbsp olive oil",
+                "1 tbsp lemon juice",
+                "1 tbsp chopped coriander (cilantro)",
+                "Salt and black pepper"
+            ],
+            "ingredients_list": [
+                "sweet_potato",
+                "soy_sauce",
+                "flour",
+                "salt",
+                "sugar",
+                "spring_onion",
+                "red_chili",
+                "butter",
+                "greek_yogurt",
+                "sour_cream",
+                "olive_oil",
+                "lemon",
+                "coriander",
+                "salt",
+                "black_pepper"
+            ],
+            "recipe_steps": {
+                "1": "Boil the sweet potatoes until very tender. Drain them and leave them in a colander for at least 1 hour so excess moisture can evaporate.",
+                "2": "Meanwhile, mix all the sauce ingredients together and set aside.",
+                "3": "Transfer the sweet potatoes to a bowl once they have released most of their liquid. Add the remaining pancake ingredients (except the butter). Mix everything together, preferably by hand, until the batter is smooth and uniform. Avoid overmixing. The batter should be sticky and fairly thick. Add a little more flour if it seems too loose.",
+                "4": "Melt a little butter in a non-stick frying pan. Place a tablespoon of batter in the pan and flatten it with the back of the spoon into a rough circle about 5 cm in diameter and 1 cm thick. Fry the sweet potato pancakes over medium heat for about 6 minutes on each side, or until they develop a beautiful golden-brown crust. Transfer the cooked pancakes to paper towels to absorb excess butter. Serve warm or lukewarm with yogurt sauce."
+            },
+            "image": "/app/images/recipes/sweet_potato_racuchy.jpg",
+            "filename": "sweet_potato_racuchy.json"
+        },
+        {
             "title": "Sweet spiced mushroom and rice pilaf",
             "keywords": [
                 "sweet spiced mushroom and rice pilaf",
@@ -5064,81 +5220,6 @@
             "filename": "sweet_spiced_mushroom_and_rice_pilaf.json"
         },
         {
-            "title": "sweet_potato_racuchy",
-            "keywords": [
-                "sweet potato racuchy",
-                "sweet potato pancakes",
-                "sweet potato fritters",
-                "racuchy",
-                "racuchy pancakes",
-                "sweetpotato racuchy",
-                "potato racuchy"
-            ],
-            "category": [
-                "dinner"
-            ],
-            "cooking_time": "",
-            "portion_size": "4",
-            "ingredients": [
-                "sweet_potato",
-                "soy_sauce",
-                "flour",
-                "salt",
-                "sugar",
-                "spring_onion",
-                "red_chili",
-                "butter",
-                "greek_yogurt",
-                "sour_cream",
-                "olive_oil",
-                "lemon",
-                "coriander",
-                "salt",
-                "black_pepper"
-            ],
-            "recipe_ingredients": [
-                "1 kg sweet potatoes, peeled and cut into large chunks",
-                "2 tsp soy sauce",
-                "100 g flour",
-                "1 tsp salt",
-                "½ tsp sugar",
-                "3 tbsp finely chopped spring onions",
-                "½ tsp finely chopped fresh red chili (or more, if desired)",
-                "Butter, for frying",
-                "50 g Greek yogurt",
-                "50 g sour cream",
-                "2 tbsp olive oil",
-                "1 tbsp lemon juice",
-                "1 tbsp chopped coriander (cilantro)",
-                "Salt and black pepper"
-            ],
-            "ingredients_list": [
-                "sweet_potato",
-                "soy_sauce",
-                "flour",
-                "salt",
-                "sugar",
-                "spring_onion",
-                "red_chili",
-                "butter",
-                "greek_yogurt",
-                "sour_cream",
-                "olive_oil",
-                "lemon",
-                "coriander",
-                "salt",
-                "black_pepper"
-            ],
-            "recipe_steps": {
-                "1": "Boil the sweet potatoes until very tender. Drain them and leave them in a colander for at least 1 hour so excess moisture can evaporate.",
-                "2": "Meanwhile, mix all the sauce ingredients together and set aside.",
-                "3": "Transfer the sweet potatoes to a bowl once they have released most of their liquid. Add the remaining pancake ingredients (except the butter). Mix everything together, preferably by hand, until the batter is smooth and uniform. Avoid overmixing. The batter should be sticky and fairly thick. Add a little more flour if it seems too loose.",
-                "4": "Melt a little butter in a non-stick frying pan. Place a tablespoon of batter in the pan and flatten it with the back of the spoon into a rough circle about 5 cm in diameter and 1 cm thick. Fry the sweet potato pancakes over medium heat for about 6 minutes on each side, or until they develop a beautiful golden-brown crust. Transfer the cooked pancakes to paper towels to absorb excess butter. Serve warm or lukewarm with yogurt sauce."
-            },
-            "image": "/app/images/recipes/sweet_potato_racuchy.jpg",
-            "filename": "sweet_potato_racuchy.json"
-        },
-        {
             "title": "Tabbouleh",
             "keywords": [
                 "tabullah",
@@ -5204,88 +5285,7 @@
             "filename": "tabbouleh.json"
         },
         {
-            "title": "tart_with_all_the_good_things_from_the_mediterranean_garden",
-            "keywords": [
-                "tart with all the good things from the mediterranean garden",
-                "mediterranean garden tart",
-                "mediterranean vegetable tart",
-                "roasted vegetable tart",
-                "vegetable tart",
-                "mediterranean tart",
-                "vegetable pie"
-            ],
-            "category": [
-                "dinner"
-            ],
-            "cooking_time": "",
-            "portion_size": "4 - 6",
-            "ingredients": [
-                "paprika",
-                "olive_oil",
-                "eggplant",
-                "sweet_potato",
-                "zucchini",
-                "onion",
-                "bay_leaf",
-                "shortcrust_pastry",
-                "thyme",
-                "ricotta",
-                "feta",
-                "cherry_tomato",
-                "egg",
-                "whipping_cream",
-                "salt",
-                "black_pepper"
-            ],
-            "recipe_ingredients": [
-                "1 red and 1 yellow paprika",
-                "1 dl olive oil",
-                "1 medium eggplant, cut into 4 cm cubes",
-                "1 small, sweet potato, peeled and cut into 3 cm cubes",
-                "1 small zucchini, peeled and cut into 3 cm cubes",
-                "2 medium onions, cut into thin wedges",
-                "2 bay leaves",
-                "300 g short crust pastry",
-                "8 strings of thyme leaves (only the leaves)",
-                "120 g ricotta",
-                "120 g feta",
-                "7 cherry tomatoes, halved",
-                "2 eggs",
-                "2 dl whipping cream",
-                "Salt and black pepper"
-            ],
-            "ingredients_list": [
-                "paprika",
-                "olive_oil",
-                "eggplant",
-                "sweet_potato",
-                "zucchini",
-                "onion",
-                "bay_leaf",
-                "shortcrust_pastry",
-                "thyme",
-                "ricotta",
-                "feta",
-                "cherry_tomato",
-                "egg",
-                "whipping_cream",
-                "salt",
-                "black_pepper"
-            ],
-            "recipe_steps": {
-                "1": "Preheat the oven to 230°C. Start with the peppers – remove the stems and the seeds with a little knife. Shake the peppers so the rest of the seeds go out. Place the peppers in a small tray, drizzle with a little bit of olive oil and place them in the oven at the highest rack.",
-                "2": "Mix the eggplant cubes with 4 tablespoons of olive oil and a little bit of salt and pepper in a bowl. Spread them out on a tray and place them in the oven below the peppers.",
-                "3": "After 12 minutes, add the sweet potato cubes and gently turn the other vegetables. Bake for 12 more minutes. Place the zucchini on a tray and bake for 10 – 12 more minutes. The peppers should be browned and the rest of the vegetables tender. Take all the vegetables out of oven and reduce the heat to 160°C. Cover the peppers loosely with an aluminum foil, let them cool down, peel them and tear them into coarse strips.",
-                "4": "Heat 2 tablespoons of olive oil in a pan over medium heat, while the vegetables are in the oven. Add the onions with the bay leaves and a bit of salt and fry them, stirring frequently for around 25 minutes until they are browned, soft and sweet. Remove from the heat, remove the bay leaves and allow them to cool.",
-                "5": "Grease a 22 cm tart pan with a removable base. Roll out the pastry into a circle about 3 mm thick and large enough to line the tart pan. Carefully fit the pastry into the pan and trim off any excess hanging over the edge. Line the pastry with baking paper and fill with baking beans or dried beans. Bake in the center of the oven for 30 minutes. Remove the parchment and beans, then bake for another 10–15 minutes, until golden brown. Remove from the oven and let cool slightly.",
-                "6": "Spread the soft onions and roasted vegetables evenly over the pastry base. Sprinkle half of the thyme leaves. Place small pieces of both cheeses on top. Place the tomatoes (skin down).",
-                "7": "Whisk together the eggs and cream, season with a little salt and black pepper, and pour gently the mixture over the filling. Scatter the remaining thyme leaves. Bake the tart for 35–45 minutes, until the filling is set and lightly golden. Allow to cool for at least 10 minutes before serving."
-            },
-            "image": "/app/images/recipes/tart_with_all_the_good_things_from_the_mediterranean_garden.jpg",
-            "filename": "tart_with_all_the_good_things_from_the_mediterranean_garden.json"
-        },
-        {
-            "title": "thai_soup_with_red_lentils_and_aromatic_chili_oil",
+            "title": "Thai soup with red lentils and aromatic chili oil",
             "keywords": [
                 "thai soup with red lentils and aromatic chili oil",
                 "thai red lentil soup",
@@ -5379,107 +5379,7 @@
             "filename": "thai_soup_with_red_lentils_and_aromatic_chili_oil.json"
         },
         {
-            "title": "the_ultimate_winter_couscous",
-            "keywords": [
-                "the ultimate winter couscous",
-                "ultimate winter couscous",
-                "winter couscous",
-                "vegetable couscous",
-                "roasted vegetable couscous",
-                "spiced couscous",
-                "moroccan couscous"
-            ],
-            "category": [
-                "dinner"
-            ],
-            "cooking_time": "",
-            "portion_size": "4 (or even 5-6)",
-            "ingredients": [
-                "carrot",
-                "parsnip",
-                "shallot",
-                "cinnamon",
-                "star_anise",
-                "bay_leaf",
-                "olive_oil",
-                "ginger",
-                "turmeric",
-                "paprika",
-                "chili_flake",
-                "butternut_squash",
-                "apricot",
-                "chickpea",
-                "water",
-                "couscous",
-                "saffron",
-                "vegetable_stock",
-                "butter",
-                "harissa",
-                "preserved_lemon",
-                "coriander",
-                "salt"
-            ],
-            "recipe_ingredients": [
-                "2 medium-size carrots, peeled and cut into 2 cm dice",
-                "2 medium-size parsnips, peeled and cut into 2 cm dice",
-                "8 shallots, peeled",
-                "2 cinnamon sticks",
-                "4 star anise",
-                "3 bay leaves",
-                "5 tbsp olive oil",
-                "½ tsp ground ginger",
-                "¼ tsp ground turmeric",
-                "¼ tsp hot paprika",
-                "¼ tsp chili flakes",
-                "300 g butternut squash, peeled and cut into 2 cm cubes",
-                "75 g dried apricots, roughly chopped",
-                "200 g boiled chickpeas (chickpeas in can is also ok)",
-                "3½ dl boiling water from the chickpeas (or water)",
-                "170 g couscous",
-                "½ tsp saffron threads",
-                "2 ½ dl boiling vegetable stock",
-                "20 g butter, sliced into smaller pieces",
-                "25 g harissa",
-                "25 g salted lemons, cut into thin slices",
-                "30 g coriander leaves",
-                "Salt"
-            ],
-            "ingredients_list": [
-                "carrot",
-                "parsnip",
-                "shallot",
-                "cinnamon",
-                "star_anise",
-                "bay_leaf",
-                "olive_oil",
-                "ginger",
-                "turmeric",
-                "paprika",
-                "chili_flake",
-                "butternut_squash",
-                "apricot",
-                "chickpea",
-                "water",
-                "couscous",
-                "saffron",
-                "vegetable_stock",
-                "butter",
-                "harissa",
-                "preserved_lemon",
-                "coriander",
-                "salt"
-            ],
-            "recipe_steps": {
-                "1": "Preheat the oven to 190°C. Place carrots, parsnips and shallots in a large ovenproof dish. Add the cinnamon sticks, star anis, bay leaves, 4 tablespoons olive oil and all the grounded spices, and mix thoroughly. Put the dish in the oven and bake the vegetables for 15 minutes.",
-                "2": "Add the butternut squash cubes, stir around, and return the dish to the oven. Leave the whole tray in for a further 35 minutes, until the vegetables are almost cooked. Then add the dried apricots and chickpeas together with water and mix everything together. Return the dish to the oven and bake for another 10 minutes, or until the sauce is warmed through.",
-                "3": "Meanwhile, place the couscous in a large heatproof bowl. Add the remaining olive oil, Saffron and ½ teaspoon of salt. Pour the boiling stock into couscous. Cover the bowl with cling film and leave for 10 minutes. Add the butter and loosen the couscous with a fork until the butter has melted and is evenly distributed. Cover with cling film again and leave for a moment.",
-                "4": "Place the couscous on a large serving platter or in a bowl. Add the harissa and the salted lemons to the vegetables and serve on top of the couscous. Finish with a large sprinkling of coriander leaves."
-            },
-            "image": "/app/images/recipes/the_ultimate_winter_couscous.jpg",
-            "filename": "the_ultimate_winter_couscous.json"
-        },
-        {
-            "title": "vegetable_paella",
+            "title": "Vegetable paella",
             "keywords": [
                 "vegetable paella",
                 "vegetarian paella",
@@ -5633,6 +5533,106 @@
             },
             "image": "/app/images/recipes/white_chocolate_and_macadamia_cookies.jpg",
             "filename": "white_chocolate_and_macadamia_cookies.json"
+        },
+        {
+            "title": "Winter Couscous",
+            "keywords": [
+                "the ultimate winter couscous",
+                "ultimate winter couscous",
+                "winter couscous",
+                "vegetable couscous",
+                "roasted vegetable couscous",
+                "spiced couscous",
+                "moroccan couscous"
+            ],
+            "category": [
+                "dinner"
+            ],
+            "cooking_time": "",
+            "portion_size": "4 (or even 5-6)",
+            "ingredients": [
+                "carrot",
+                "parsnip",
+                "shallot",
+                "cinnamon",
+                "star_anise",
+                "bay_leaf",
+                "olive_oil",
+                "ginger",
+                "turmeric",
+                "paprika",
+                "chili_flake",
+                "butternut_squash",
+                "apricot",
+                "chickpea",
+                "water",
+                "couscous",
+                "saffron",
+                "vegetable_stock",
+                "butter",
+                "harissa",
+                "preserved_lemon",
+                "coriander",
+                "salt"
+            ],
+            "recipe_ingredients": [
+                "2 medium-size carrots, peeled and cut into 2 cm dice",
+                "2 medium-size parsnips, peeled and cut into 2 cm dice",
+                "8 shallots, peeled",
+                "2 cinnamon sticks",
+                "4 star anise",
+                "3 bay leaves",
+                "5 tbsp olive oil",
+                "½ tsp ground ginger",
+                "¼ tsp ground turmeric",
+                "¼ tsp hot paprika",
+                "¼ tsp chili flakes",
+                "300 g butternut squash, peeled and cut into 2 cm cubes",
+                "75 g dried apricots, roughly chopped",
+                "200 g boiled chickpeas (chickpeas in can is also ok)",
+                "3½ dl boiling water from the chickpeas (or water)",
+                "170 g couscous",
+                "½ tsp saffron threads",
+                "2 ½ dl boiling vegetable stock",
+                "20 g butter, sliced into smaller pieces",
+                "25 g harissa",
+                "25 g salted lemons, cut into thin slices",
+                "30 g coriander leaves",
+                "Salt"
+            ],
+            "ingredients_list": [
+                "carrot",
+                "parsnip",
+                "shallot",
+                "cinnamon",
+                "star_anise",
+                "bay_leaf",
+                "olive_oil",
+                "ginger",
+                "turmeric",
+                "paprika",
+                "chili_flake",
+                "butternut_squash",
+                "apricot",
+                "chickpea",
+                "water",
+                "couscous",
+                "saffron",
+                "vegetable_stock",
+                "butter",
+                "harissa",
+                "preserved_lemon",
+                "coriander",
+                "salt"
+            ],
+            "recipe_steps": {
+                "1": "Preheat the oven to 190°C. Place carrots, parsnips and shallots in a large ovenproof dish. Add the cinnamon sticks, star anis, bay leaves, 4 tablespoons olive oil and all the grounded spices, and mix thoroughly. Put the dish in the oven and bake the vegetables for 15 minutes.",
+                "2": "Add the butternut squash cubes, stir around, and return the dish to the oven. Leave the whole tray in for a further 35 minutes, until the vegetables are almost cooked. Then add the dried apricots and chickpeas together with water and mix everything together. Return the dish to the oven and bake for another 10 minutes, or until the sauce is warmed through.",
+                "3": "Meanwhile, place the couscous in a large heatproof bowl. Add the remaining olive oil, Saffron and ½ teaspoon of salt. Pour the boiling stock into couscous. Cover the bowl with cling film and leave for 10 minutes. Add the butter and loosen the couscous with a fork until the butter has melted and is evenly distributed. Cover with cling film again and leave for a moment.",
+                "4": "Place the couscous on a large serving platter or in a bowl. Add the harissa and the salted lemons to the vegetables and serve on top of the couscous. Finish with a large sprinkling of coriander leaves."
+            },
+            "image": "/app/images/recipes/the_ultimate_winter_couscous.jpg",
+            "filename": "the_ultimate_winter_couscous.json"
         },
         {
             "title": "Zaatar salmon and tahini",
