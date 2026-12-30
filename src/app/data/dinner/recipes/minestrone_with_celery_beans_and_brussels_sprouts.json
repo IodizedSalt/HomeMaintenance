@@ -1,6 +1,6 @@
 {
     "Minestrone with celery, beans and brussels sprouts": {
-        "image": "/app/images/recipes/minestrone_with_celery_beans_and_brussels_sprouts.jpg",
+        "image": "/app//data/dinner/img/minestrone_with_celery_beans_and_brussels_sprouts.jpg",
         "category": ["dinner"],
         "cooking_time": "",
         "portion_size": "4",

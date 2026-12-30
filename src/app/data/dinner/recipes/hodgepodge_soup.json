@@ -1,6 +1,6 @@
 {
     "Hodgepodge soup": {
-        "image": "/app/images/recipes/hodgepodge_soup.jpg",
+        "image": "/app//data/dinner/img/hodgepodge_soup.jpg",
         "category": ["dinner"],
         "cooking_time": "34 minutes",
         "portion_size": "4",

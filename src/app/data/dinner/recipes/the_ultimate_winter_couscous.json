@@ -1,6 +1,6 @@
 {
   "Winter Couscous": {
-    "image": "/app/images/recipes/the_ultimate_winter_couscous.jpg",
+    "image": "/app//data/dinner/img/the_ultimate_winter_couscous.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "4 (or even 5-6)",

@@ -1,6 +1,6 @@
 {
     "Honey Roast Chicken": {
-        "image": "/app/images/recipes/honey_roast_chicken.jpg",
+        "image": "/app//data/dinner/img/honey_roast_chicken.jpg",
         "category": ["dinner"],
         "cooking_time": "Prep 16 minutes / Cook 50 minutes",
         "portion_size": "4",

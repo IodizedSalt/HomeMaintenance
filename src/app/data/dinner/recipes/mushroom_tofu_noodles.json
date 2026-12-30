@@ -1,6 +1,6 @@
 {
     "Mushroom Tofu Noodles": {
-        "image": "/app/images/recipes/mushroom_tofu_noodles.jpg",
+        "image": "/app//data/dinner/img/mushroom_tofu_noodles.jpg",
         "category": ["dinner"],
         "cooking_time": "41 minutes",
         "portion_size": "2",

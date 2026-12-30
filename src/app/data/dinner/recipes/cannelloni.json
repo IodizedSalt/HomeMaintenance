@@ -1,6 +1,6 @@
 {
     "Cannelloni": {
-        "image": "/app/images/recipes/cannelloni.jpg",
+        "image": "/app//data/dinner/img/cannelloni.jpg",
         "category": ["dinner"],
         "cooking_time": "30 minutes",
         "portion_size": "4",

@@ -23,14 +23,19 @@
     <div class="container my-4">
 
         <h2 class="mb-4"><%= recipeTitle %></h2>
-
         <% if (recipe.image) { %>
-            <img src="<%= recipe.image %>"
-                 class="img-fluid rounded mb-4 w-100"
-                 alt="<%= recipeTitle %>"
-                 style="max-height: 450px; object-fit: cover;">
+            <div class="card mb-4 border-0 overflow-hidden">
+                <div class="w-100"
+                     style="height: 650px; max-width: 1400px; margin: 0 auto;">
+        
+                    <img src="<%= recipe.image %>"
+                         class="w-100 h-100"
+                         alt="<%= recipeTitle %>"
+                         style="object-fit: cover;">
+        
+                </div>
+            </div>
         <% } %>
-
         <!-- Recipe details -->
         <div class="row">
 

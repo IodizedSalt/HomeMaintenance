@@ -1,6 +1,6 @@
 {
     "Sweet Red Onion Couscous Salad": {
-        "image": "/app/images/recipes/sweet_red_onion_couscous_salad.jpg",
+        "image": "/app//data/dinner/img/sweet_red_onion_couscous_salad.jpg",
         "category": ["dinner"],
         "cooking_time": "Prep 20 minutes / Cook 1 hour",
         "portion_size": "4",

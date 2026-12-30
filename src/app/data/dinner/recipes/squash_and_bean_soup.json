@@ -1,6 +1,6 @@
 {
     "Squash and bean soup": {
-        "image": "/app/images/recipes/squash_and_bean_soup.jpg",
+        "image": "/app//data/dinner/img/squash_and_bean_soup.jpg",
         "category": ["dinner"],
         "cooking_time": "50 minutes",
         "portion_size": "4",

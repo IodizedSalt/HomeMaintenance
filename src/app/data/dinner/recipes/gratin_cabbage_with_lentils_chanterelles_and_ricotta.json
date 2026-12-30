@@ -1,6 +1,6 @@
 {
     "Gratin Cabbage with lentils, Chanterelles and Ricotta": {
-        "image": "/app/images/recipes/gratin_cabbage_with_lentils_chanterelles_and_ricotta.jpg",
+        "image": "/app//data/dinner/img/gratin_cabbage_with_lentils_chanterelles_and_ricotta.jpg",
         "category": ["dinner"],
         "cooking_time": "",
         "portion_size": "4",

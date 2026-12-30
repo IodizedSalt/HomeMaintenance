@@ -1,6 +1,6 @@
 {
   "Fettuccine with spiced cherry tomato sauce": {
-    "image": "/app/images/recipes/fettuccine_with_spiced_cherry_tomato_sauce.jpg",
+    "image": "/app//data/dinner/img/fettuccine_with_spiced_cherry_tomato_sauce.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "4",

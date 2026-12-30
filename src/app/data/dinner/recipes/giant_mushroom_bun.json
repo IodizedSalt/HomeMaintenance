@@ -1,6 +1,6 @@
 {
     "Giant Mushroom Bun": {
-        "image": "/app/images/recipes/giant_mushroom_bun.jpg",
+        "image": "/app//data/dinner/img/giant_mushroom_bun.jpg",
         "category": ["dinner"],
         "cooking_time": "22 minutes",
         "portion_size": "2",

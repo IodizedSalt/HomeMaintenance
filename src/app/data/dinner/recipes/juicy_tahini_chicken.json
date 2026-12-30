@@ -1,6 +1,6 @@
 {
     "Juicy Tahini Chicken": {
-        "image": "/app/images/recipes/juicy_tahini_chicken.jpg",
+        "image": "/app//data/dinner/img/juicy_tahini_chicken.jpg",
         "category": ["dinner"],
         "cooking_time": "24 minutes",
         "portion_size": "2",

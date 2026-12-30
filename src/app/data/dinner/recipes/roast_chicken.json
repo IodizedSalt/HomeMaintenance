@@ -1,5 +1,5 @@
 {"Roast chicken": {
-    "image": "/app/images/recipes/roast_chicken.jpg",
+    "image": "/app//data/dinner/img/roast_chicken.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "",

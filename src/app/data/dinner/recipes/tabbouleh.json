@@ -1,6 +1,6 @@
 {
     "Tabbouleh": {
-        "image": "/app/images/recipes/tabbouleh.jpg",
+        "image": "/app//data/dinner/img/tabbouleh.jpg",
         "category": [
             "side_dish",
             "dinner"

@@ -1,6 +1,6 @@
 {
     "Chana Dal with Chili Tadka": {
-        "image": "/app/images/recipes/chana_dal_with_chili_tadka.jpg",
+        "image": "/app//data/dinner/img/chana_dal_with_chili_tadka.jpg",
         "category": ["dinner"],
         "cooking_time": "",
         "portion_size": "4",

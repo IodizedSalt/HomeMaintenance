@@ -1,6 +1,6 @@
 {
   "Sweet potato racuchy": {
-    "image": "/app/images/recipes/sweet_potato_racuchy.jpg",
+    "image": "/app//data/dinner/img/sweet_potato_racuchy.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "4",

@@ -1,6 +1,6 @@
 {
     "Mejadra":{
-        "image": "/app/images/recipes/mejadra.jpg",
+        "image": "/app//data/dinner/img/mejadra.jpg",
         "category": ["dinner"],
         "cooking_time": "??",
         "portion_size": "??",

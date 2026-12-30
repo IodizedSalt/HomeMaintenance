@@ -1,6 +1,6 @@
 {
   "Carmelized garlic tart": {
-    "image": "/app/images/recipes/caramelized_garlic_tart.jpg",
+    "image": "/app//data/dinner/img/caramelized_garlic_tart.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "8",

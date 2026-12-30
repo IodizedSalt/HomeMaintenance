@@ -1,6 +1,6 @@
 {
   "Fried noodles": {
-    "image": "/app/images/recipes/fried_noodles.jpg",
+    "image": "/app//data/dinner/img/fried_noodles.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "2",

@@ -1,6 +1,6 @@
 {
     "Sweet and Sour Chicken Roast": {
-        "image": "/app/images/recipes/sweet_and_sour_chicken_roast.jpg",
+        "image": "/app//data/dinner/img/sweet_and_sour_chicken_roast.jpg",
         "category": ["dinner"],
         "cooking_time": "Prep 12 minutes, Cook 1 hour 55 minutes",
         "portion_size": "6",

@@ -1,6 +1,6 @@
 {
     "Vanilla Pecan Tart": {
-        "image": "/app/images/recipes/vanilla_pecan_tart.jpg",
+        "image": "/app//data/dinner/img/vanilla_pecan_tart.jpg",
         "category": ["dessert"],
         "cooking_time": "",
         "portion_size": "10 - 12",

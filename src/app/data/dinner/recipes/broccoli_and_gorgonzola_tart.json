@@ -1,6 +1,6 @@
 {
   "Brocolli and Gorgonzola Tart": {
-    "image": "/app/images/recipes/broccoli_and_gorgonzola_tart.jpg",
+    "image": "/app//data/dinner/img/broccoli_and_gorgonzola_tart.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "6",

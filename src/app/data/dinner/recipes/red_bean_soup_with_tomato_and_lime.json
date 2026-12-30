@@ -1,6 +1,6 @@
 {
     "Red bean soup with tomato and lime": {
-        "image": "/app/images/recipes/red_bean_soup_with_tomato_and_lime.jpg",
+        "image": "/app//data/dinner/img/red_bean_soup_with_tomato_and_lime.jpg",
         "category": [
             "dinner"
         ],

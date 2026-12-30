@@ -1,6 +1,6 @@
 {
     "Rosy rice": {
-        "image": "/app/images/recipes/rosy_rice.jpg",
+        "image": "/app//data/dinner/img/rosy_rice.jpg",
         "category": ["dinner"],
         "cooking_time": "Prep 10 minutes / Cook 1 hour",
         "portion_size": "6",

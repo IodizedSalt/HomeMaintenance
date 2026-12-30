@@ -1,6 +1,6 @@
 {
   "Vegetable paella": {
-    "image": "/app/images/recipes/vegetable_paella.jpg",
+    "image": "/app//data/dinner/img/vegetable_paella.jpg",
     "category": ["dinner"],
     "cooking_time": "",
     "portion_size": "2 (big portions)",

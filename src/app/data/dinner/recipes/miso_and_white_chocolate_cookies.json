@@ -1,6 +1,6 @@
 {
     "Miso and White chocolate cookies": {
-        "image": "/app/images/recipes/miso_and_white_chocolate_cookies.jpg",
+        "image": "/app//data/dinner/img/miso_and_white_chocolate_cookies.jpg",
         "category": ["dessert"],
         "cooking_time": "",
         "portion_size": "12",
