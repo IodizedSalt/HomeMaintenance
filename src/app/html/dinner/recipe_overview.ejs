@@ -76,7 +76,7 @@
         <div class="row">
             <div class="col-md-10 mb-4">
 
-                <h3>Comments</h3>
+                <!-- <h3>Comments</h3> -->
 
                 <% if (recipe.comments && recipe.comments.length) { %>
                     <ul class="list-group list-group-flush mb-4">
@@ -97,7 +97,7 @@
 
                     </ul>
                 <% } else { %>
-                    <p class="text-muted">No comments yet.</p>
+                    <p class="text-muted">Bremeat</p>
                 <% } %>
 
                 <hr>
@@ -109,14 +109,14 @@
                         id="recipe-comment"
                         rows="3"
                         maxlength="1000"
-                        placeholder="Write your comment..."
+                        placeholder="Provide pinse"
                         required></textarea>
                 </div>
 
                 <button type="button"
                         class="btn btn-primary"
                         onclick="recipeUtil.addComment('<%= encodeURIComponent(recipeFile) %>')">
-                    Add comment
+                    Submit
                 </button>
 
                 <p id="comment-status" class="mt-2"></p>
