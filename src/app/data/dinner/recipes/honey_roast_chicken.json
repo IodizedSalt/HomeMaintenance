@@ -1,0 +1,42 @@
+{
+    "Honey Roast Chicken": {
+        "image": "/app/images/recipes/honey_roast_chicken.jpg",
+        "category": ["dinner"],
+        "cooking_time": "Prep 16 minutes / Cook 50 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "honey roast chicken",
+            "honey roasted chicken",
+            "roast chicken with honey",
+            "honey chicken thighs",
+            "honey chicken drumsticks",
+            "orange honey chicken",
+            "pistachio feta chicken"
+        ],
+        "recipe_ingredients": [
+            "1 kg mixed chicken thighs & drumsticks, skin on, bone in",
+            "2 red onions",
+            "1 bunch of oregano (20g)",
+            "2 oranges",
+            "160 g ripe mixed-colour cherry tomatoes",
+            "2 tablespoons runny honey",
+            "20 g shelled unsalted pistachios",
+            "20 g feta cheese"
+        ],
+        "ingredients_list": [
+            "chicken",
+            "onion",
+            "oregano",
+            "orange",
+            "cherry_tomato",
+            "honey",
+            "pistachio",
+            "feta_cheese"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 180°C. Put the chicken into a large cold shallow casserole pan and place on a high heat. Fry for 10 minutes, or until golden all over, turning regularly, while you peel and roughly chop the onions and pick the oregano leaves. Use a speed-peeler to strip the orange peel into the pan, add the onions, oregano and 2 tablespoons of red wine vinegar, season with sea salt and black pepper and mix well. Make sure the chicken is skin side up, then roast for 45 minutes, or until the chicken pulls easily away from the bone.",
+            "2": "Move the pan to a medium-high heat on the hob. Squeeze in the orange juice, quarter and add the tomatoes, and let it start to sizzle and bubble. Drizzle the honey over the chicken, finely chop and scatter over the pistachios, crumble over the feta, and serve. I like it with couscous or a simple salad."
+        }
+    }
+}

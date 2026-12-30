@@ -1,0 +1,54 @@
+{
+    "Miso and White chocolate cookies": {
+        "image": "/app/images/recipes/miso_and_white_chocolate_cookies.jpg",
+        "category": ["dessert"],
+        "cooking_time": "",
+        "portion_size": "12",
+        "comments": [],
+        "keywords": [
+            "miso and white chocolate cookies",
+            "miso white chocolate cookies",
+            "white chocolate miso cookies",
+            "miso cookies",
+            "white chocolate cookies",
+            "miso cookie",
+            "miso chocolate chip cookies"
+        ],
+        "recipe_ingredients": [
+            "225 g unsalted butter, room temperature",
+            "200 g light brown sugar",
+            "150 g caster sugar",
+            "2 large eggs",
+            "65 g white miso paste",
+            "1 tsp vanilla extract",
+            "300 g wheat flour",
+            "100 g wholemeal plain flour",
+            "½ tsp fine sea salt",
+            "¾ tsp baking soda",
+            "¾ tsp baking powder",
+            "350 g white chocolate discs or roughly chopped bar",
+            "flaked sea salt, for garnish (optional)"
+        ],
+        "ingredients_list": [
+            "butter",
+            "brown_sugar",
+            "caster_sugar",
+            "egg",
+            "white_miso",
+            "vanilla_extract",
+            "wheat_flour",
+            "wholemeal_flour",
+            "sea_salt",
+            "baking_soda",
+            "baking_powder",
+            "white_chocolate",
+            "sea_salt"
+        ],
+        "recipe_steps": {
+            "1": "Add the butter and sugars to the bowl of a stand mixer, or use an electric hand mixer and large bowl, and beat until light and fluffy, about 5 minutes. Add the eggs, one at a time, beating until fully combined before adding the second. Add the miso and vanilla and mix until evenly combined. In a separate bowl, whisk together the flours, salt, baking soda and baking powder. Add the flour mixture to the butter mixture and mix on low speed just until an evenly mixed cookie dough is formed. Add the chocolate and mix briefly, just until evenly distributed.",
+            "2": "Cover the bowl and refrigerate the dough for 4 hours until firm.",
+            "3": "Preheat the oven to 180°C/160°C Fan and line two large baking trays with baking parchment. Roll the dough into balls weighing roughly 70 g each and place six balls onto each of the prepared trays, spacing them out evenly. Sprinkle each cookie with a little flaked sea salt and bake for 13–15 minutes or until golden around the edges but still a little pale in the center. Leave to cool on the trays for 5 minutes before transferring to a wire rack to cool completely. Repeat with the second batch of dough balls.",
+            "4": "Kept covered, these cookies will keep for 3–4 days."
+        }
+    }
+}

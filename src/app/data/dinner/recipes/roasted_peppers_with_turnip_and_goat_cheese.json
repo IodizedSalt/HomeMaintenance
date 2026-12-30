@@ -1,0 +1,53 @@
+{
+    "Roasted Peppers with Turnip and Goat cheese": {
+        "image": "/app/images/recipes/roasted_peppers_with_turnip_and_goat_cheese.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "6",
+        "comments": [],
+        "keywords": [
+            "roasted peppers with turnip and goat cheese",
+            "roasted peppers turnip goat cheese",
+            "roasted peppers",
+            "turnip and goat cheese",
+            "goat cheese peppers",
+            "goats cheese peppers",
+            "stuffed roasted peppers"
+        ],
+        "recipe_ingredients": [
+            "150 g butter",
+            "1 big turnip, sliced in 1 cm pieces",
+            "10 g thyme leaves",
+            "100 g parmesan, finely grated",
+            "2 garlic cloves, crushed",
+            "40 g capers, coarsely chopped",
+            "3 small red peppers (280 g)",
+            "3 small yellow peppers (280 g)",
+            "2 tsp olive oil",
+            "180 g goat's cheese, crumbled in 1 cm pieces",
+            "10 g parsley, coarsely chopped",
+            "Salt and black pepper"
+        ],
+        "ingredients_list": [
+            "butter",
+            "turnip",
+            "thyme",
+            "parmesan",
+            "garlic",
+            "capers",
+            "red_pepper",
+            "yellow_pepper",
+            "olive_oil",
+            "goat_cheese",
+            "parsley",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Melt the butter in a big pan on a medium heat. Add the turnip, thyme and 1 ¼ tsp of salt and a big grind of black pepper. Lower down the heat and let the turnip simmer under a lid for about 50 minutes. Drizzle them with the butter on the way, until they are soft and caramelized. Take them out of the butter with a spoon (with holes) and place it in a large bowl together with parmesan, garlic, capers and put it aside.",
+            "2": "Preheat the oven to 250°C.",
+            "3": "Cut the peppers into halves and remove the seeds but leave the stalks intact. Place them on a baking tray lined with baking paper, skin facing the paper. Drizzle them with the olive oil and a bit of salt. Roast them in the oven for 30–35 minutes, until the skins are a little blackened and the peppers are tender. Remove the peppers from the oven and turn the oven down to 220°C.",
+            "4": "Place the turnip mix in the peppers and drizzle with the goat cheese. Bake it for 10-15 minutes until the cheese is golden. Take them out of the oven to cool down. Serve it with parsley in warm or room temperature."
+        }
+    }
+}

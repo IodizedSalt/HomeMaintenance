@@ -1,0 +1,65 @@
+{
+    "Chana Dal with Chili Tadka": {
+        "image": "/app/images/recipes/chana_dal_with_chili_tadka.jpg",
+        "category": ["dinner"],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "chana dal with chili tadka",
+            "chana dal",
+            "chana dhal",
+            "chana daal",
+            "chana dal curry",
+            "chili tadka",
+            "chilli tadka"
+        ],
+        "recipe_ingredients": [
+            "250 g split peas",
+            "2 onions",
+            "1 dl grapeseed oil",
+            "1 tbsp ginger",
+            "4 cloves garlic",
+            "3 tomatoes",
+            "2 green chilies",
+            "1 tsp ground cumin",
+            "1 tsp chili powder",
+            "½ tsp ground turmeric",
+            "1 tsp ground coriander",
+            "½ tsp garam masala",
+            "1 handful curry leaves",
+            "2 tbsp butter",
+            "Salt",
+            "2 tbsp butter",
+            "1 tsp cumin seeds",
+            "4 cloves garlic",
+            "2 chilies"
+        ],
+        "ingredients_list": [
+            "split_pea",
+            "onion",
+            "grapeseed_oil",
+            "ginger",
+            "garlic",
+            "tomato",
+            "green_chili",
+            "cumin",
+            "chili_powder",
+            "turmeric",
+            "coriander",
+            "garam_masala",
+            "curry_leaf",
+            "butter",
+            "salt",
+            "butter",
+            "cumin_seed",
+            "garlic",
+            "chili"
+        ],
+        "recipe_steps": {
+            "1": "Soak the split peas in cold water for at least 2 hours, drain the water, and cook them in plenty of fresh water for 30–35 minutes, until the split peas are tender. Save a couple of deciliters of the cooking water and drain off the rest.",
+            "2": "Cut the onions into thin half-rings. Fry the onions in the oil over medium heat until they are golden and caramelized, approximately 15 minutes. Stir well along the way. Add the grated garlic and ginger and fry for a couple of minutes. Cut the tomatoes into quarters, remove most of the seeds, and cut the tomato flesh into large pieces. Add them to the saucepan together with the chilies cut into thin rings and let everything fry for 7–10 minutes. Add the split peas together with 1–2 dl of the cooking water, cumin, chili powder, turmeric, ground coriander, garam masala and curry leaves, and let everything simmer for 5–7 minutes without a lid. Finally, stir in the butter and season with salt.",
+            "3": "Heat the butter in a small saucepan and add the cumin seeds. When the seeds begin to pop, turn down the heat and add the chilies together with the whole garlic cloves. Let everything simmer until the chilies and garlic have browned slightly. Place the chana dal in a bowl and drizzle the warm tadka over it."
+        }
+    }
+}

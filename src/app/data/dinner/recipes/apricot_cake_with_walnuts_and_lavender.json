@@ -1,0 +1,57 @@
+{
+    "Apricot Cake with Walnuts and Lavender": {
+        "image": "/app/images/recipes/apricot_cake_with_walnuts_and_lavender.jpg",
+        "category": [],
+        "cooking_time": "",
+        "portion_size": "8",
+        "comments": [],
+        "keywords": [
+            "apricot cake with walnuts and lavender",
+            "apricot cake",
+            "apricot and walnut cake",
+            "apricot lavender cake",
+            "walnut lavender cake",
+            "apricot cakes",
+            "lavender cake",
+            "apricotcake"
+        ],
+        "recipe_ingredients": [
+            "185 g unsalted butter, cut into cubes and at room temperature",
+            "2 tbsp walnut oil",
+            "220 g sugar",
+            "120 g almond flour",
+            "120 g walnuts, chopped in a food processor",
+            "4 eggs, beaten together",
+            "90 g wheat flour",
+            "½ tsp vanilla extract",
+            "Grated skin from 1 lemon",
+            "1½ tsp lavender, fresh or dried",
+            "600 g fresh apricots, halved and pitted",
+            "Salt",
+            "50 g icing sugar",
+            "1 tbsp lemon juice"
+        ],
+        "ingredients_list": [
+            "butter",
+            "walnut_oil",
+            "sugar",
+            "almond_flour",
+            "walnut",
+            "egg",
+            "wheat_flour",
+            "vanilla_extract",
+            "lemon",
+            "lavender",
+            "apricot",
+            "salt",
+            "icing_sugar",
+            "lemon_juice"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 190°C.",
+            "2": "Whisk the softened butter, oil, sugar and ground almonds together in a bowl until the mixture is light and airy. Add the eggs little by little, whisking constantly. Stir in the walnuts, flour, vanilla, lemon zest, 1 tsp lavender and 1 pinch of salt carefully.",
+            "3": "Line a 23 cm tin with baking paper. Pour the batter into the tin and smooth it out with a spatula so that it is evenly distributed. Place the apricots on top, so they overlap each other. Bake the cake in the oven for 70–80 minutes. Place the aluminum foil over it if the surface becomes too dark.",
+            "4": "Prepare the glaze. Mix icing sugar and lemon juice together in a bowl (the glaze should have a light and smooth consistency – add more sugar or lemon to achieve the right consistency). Brush the cake with the glaze as soon as it comes out of the oven. Sprinkle the remaining lavender over it and let the cake cool before serving."
+        }
+    }
+}

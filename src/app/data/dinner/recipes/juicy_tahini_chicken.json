@@ -1,0 +1,42 @@
+{
+    "Juicy Tahini Chicken": {
+        "image": "/app/images/recipes/juicy_tahini_chicken.jpg",
+        "category": ["dinner"],
+        "cooking_time": "24 minutes",
+        "portion_size": "2",
+        "comments": [],
+        "keywords": [
+            "juicy tahini chicken",
+            "tahini chicken",
+            "chicken with tahini",
+            "lemon tahini chicken",
+            "chicken couscous",
+            "tahini chicken couscous",
+            "parsley courgette couscous"
+        ],
+        "recipe_ingredients": [
+            "2 mixed-colour courgettes",
+            "1 lemon",
+            "150g couscous",
+            "1 bunch of parsley (30g)",
+            "2 cloves of garlic",
+            "2 × 150g skinless chicken breasts",
+            "2 tbsp tahini",
+            "2 tbsp natural yoghurt"
+        ],
+        "ingredients_list": [
+            "courgette",
+            "lemon",
+            "couscous",
+            "parsley",
+            "garlic",
+            "chicken",
+            "tahini",
+            "yoghurt"
+        ],
+        "recipe_steps": {
+            "1": "Boil the kettle. Put a 30cm non-stick frying pan on a high heat. Trim the courgettes, quarter lengthways, and char in the dry pan for 5 minutes, turning halfway. Halve the lemon, and place one half cut side down in a serving bowl. Sprinkle the couscous around it and cover with 300ml of boiling kettle water. Finely slice and scatter over the parsley stalks, then dress the leaves with the remaining lemon juice and put aside. Peel and finely slice the garlic. Move the courgettes to your board, roughly chop, and pile on to the couscous, leaving the pan on the heat.",
+            "2": "Score the chicken lengthways at 1cm intervals, going about halfway through, then rub with most of the tahini, the garlic and a pinch of sea salt and black pepper. Cook in the hot dry pan for 4 minutes on each side, or until golden and cooked through. Use tongs to squeeze the lemon half over the couscous, then toss the couscous, parsley stalks and courgettes together, season to perfection and pile the dressed leaves on top. Ripple the remaining tahini through the yoghurt, drizzle with a little extra virgin olive oil, if you like, and serve with the juicy tahini chicken."
+        }
+    }
+}

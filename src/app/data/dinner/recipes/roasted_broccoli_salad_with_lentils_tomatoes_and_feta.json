@@ -1,0 +1,57 @@
+{
+    "Roasted Broccoli salad with lentils, tomatoes and feta": {
+        "image": "/app/images/recipes/roasted_broccoli_salad_with_lentils_tomatoes_and_feta.jpg",
+        "category": [
+            "side dish"
+        ],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "roasted broccoli salad with lentils tomatoes and feta",
+            "roasted broccoli salad",
+            "broccoli lentil salad",
+            "broccoli salad with feta",
+            "roasted broccoli",
+            "lentil salad",
+            "broccoli and feta salad",
+            "broccoli salads"
+        ],
+        "recipe_ingredients": [
+            "1 large broccoli",
+            "Oil for brushing",
+            "Salt and pepper",
+            "½ dl apple cider vinegar",
+            "2 tbsp honey",
+            "½ clove garlic, crushed",
+            "1 tbsp mustard",
+            "1½ dl olive oil for the dressing",
+            "240 g cooked green or black lentils (canned or home cooked)",
+            "200 g cherry tomatoes",
+            "1 handful parsley",
+            "150 g feta cheese"
+        ],
+        "ingredients_list": [
+            "broccoli",
+            "oil",
+            "salt",
+            "black_pepper",
+            "apple_cider_vinegar",
+            "honey",
+            "garlic",
+            "mustard",
+            "olive_oil",
+            "lentils",
+            "cherry_tomato",
+            "parsley",
+            "feta_cheese"
+        ],
+        "recipe_steps": {
+            "1": "Cut the broccoli into quarters lengthwise. Place the broccoli pieces on a baking tray lined with baking paper, brush them with oil, and season with salt and pepper. Bake them in the oven at 200°C for 15–18 minutes, until they are lightly browned.",
+            "2": "Mix the vinegar, honey, garlic and mustard together with a whisk. Slowly pour in the oil while whisking to obtain a smooth, even dressing. Season the dressing with salt and pepper.",
+            "3": "Toss the cooked, drained and cooled lentils with half of the dressing.",
+            "4": "Cut the tomatoes into quarters and pick the parsley leaves.",
+            "5": "Arrange the broccoli with the lentils, tomatoes, parsley and crumbled feta, and distribute the remaining dressing over the entire salad."
+        }
+    }
+}

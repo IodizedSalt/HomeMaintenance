@@ -1,0 +1,44 @@
+{
+    "Rosy rice": {
+        "image": "/app/images/recipes/rosy_rice.jpg",
+        "category": ["dinner"],
+        "cooking_time": "Prep 10 minutes / Cook 1 hour",
+        "portion_size": "6",
+        "comments": [],
+        "keywords": [
+            "rosy rice",
+            "rosy rice jamie oliver",
+            "rice with kidney beans",
+            "roasted vegetable rice",
+            "feta rice",
+            "basmati rice",
+            "rice casserole"
+        ],
+        "recipe_ingredients": [
+            "3 red onions",
+            "3 red peppers",
+            "9 fresh bay leaves",
+            "400g tin of kidney beans",
+            "100g sun-dried tomato paste",
+            "450g basmati rice",
+            "200g feta cheese",
+            "160g of watercress, spinach & rocket"
+        ],
+        "ingredients_list": [
+            "onion",
+            "red_pepper",
+            "bay_leaf",
+            "kidney_bean",
+            "sun_dried_tomato_paste",
+            "rice",
+            "feta_cheese",
+            "watercress",
+            "spinach",
+            "rocket"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 220°C. Peel the onions, deseed the peppers, then roughly chop it all and place in a large shallow casserole pan with the bay leaves, 2 tablespoons each of olive oil and red wine vinegar, a pinch of sea salt and lots of black pepper. Toss together well and roast in the oven for 30 minutes.",
+            "2": "Remove the pan from the oven, pour in the beans, juice and all, add 2 tins’ worth of water, and stir in the tomato paste and rice. Cut the feta into six equal chunks, gently plop into the pan, then cover and return to the oven for another 30 minutes, or until the rice is cooked through. Dress the salad leaves with a little extra virgin olive oil and red wine vinegar, season, and serve on the side."
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "Red bean soup with tomato and lime": {
+        "image": "/app/images/recipes/red_bean_soup_with_tomato_and_lime.jpg",
+        "category": [
+            "dinner"
+        ],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [
+            "There are many possibilities for variation here. For example, try replacing the red beans with butter beans and the tomatoes with roasted celeriac or parsley roots, and you will have a light and delicious winter soup."
+        ],
+        "keywords": [
+            "red bean soup with tomato and lime",
+            "red bean soup",
+            "kidney bean soup",
+            "tomato bean soup",
+            "bean soup with lime",
+            "red kidney bean soup",
+            "red beans soup",
+            "tomato and lime soup"
+        ],
+        "recipe_ingredients": [
+            "4 tbsp olive oil",
+            "3 cloves garlic",
+            "3 tsp coriander seeds, crushed in a mortar",
+            "600 g chopped tomatoes",
+            "360 g cooked kidney beans (canned or home-cooked)",
+            "1¼ liters vegetable stock",
+            "1½ dl whipping cream",
+            "1½ large unwaxed limes"
+        ],
+        "ingredients_list": [
+            "olive_oil",
+            "garlic",
+            "coriander_seed",
+            "tomato",
+            "kidney_beans",
+            "vegetable_stock",
+            "whipping_cream",
+            "lime"
+        ],
+        "recipe_steps": {
+            "1": "Heat the oil in a saucepan and sauté the coarsely chopped garlic over medium heat for 2 minutes, until it becomes lightly golden, but stop before it turns dark.",
+            "2": "Add the coriander seeds, chopped tomatoes, cooked beans, stock and cream. Simmer over low heat for 5–6 minutes, stirring regularly.",
+            "3": "Blend the soup until smooth and creamy using a hand blender. Season with lime juice, salt and pepper.",
+            "4": "Once the soup has been poured into bowls, grate a little lime zest over the top and finish with a drizzle of olive oil."
+        }
+    }
+}

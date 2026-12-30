@@ -1,0 +1,50 @@
+{
+    "Pumpkin and Cabbage salad with roasted chickpeas and pumpkin hummus": {
+        "image": "/app/images/recipes/pumpkin_and_cabbage_salad_with_roasted_chickpeas_and_pumpkin_hummus.jpg",
+        "category": [
+            "side dish"
+        ],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "pumpkin and cabbage salad with roasted chickpeas and pumpkin hummus",
+            "pumpkin cabbage salad",
+            "pumpkin salad",
+            "roasted chickpea salad",
+            "pumpkin hummus",
+            "chickpea hummus",
+            "hokkaido pumpkin salad",
+            "pumpkin and chickpea salad"
+        ],
+        "recipe_ingredients": [
+            "1 Hokkaido pumpkin (approx. 1.2 kg)",
+            "400 g cooked chickpeas (canned or home-cooked)",
+            "4 cloves garlic, unpeeled",
+            "Olive oil",
+            "Salt and pepper",
+            "200 g savoy cabbage, in large pieces",
+            "1 tbsp tahini",
+            "½ tsp chili powder",
+            "2 lemons"
+        ],
+        "ingredients_list": [
+            "hokkaido_pumpkin",
+            "chickpeas",
+            "garlic",
+            "olive_oil",
+            "salt",
+            "black_pepper",
+            "savoy_cabbage",
+            "tahini",
+            "chili_powder",
+            "lemon"
+        ],
+        "recipe_steps": {
+            "1": "Rinse and halve the pumpkin. It should not be peeled. Scoop out the seeds with a spoon. Cut the pumpkin into wedges and spread them on a baking tray lined with baking paper, together with 250 g of the cooked chickpeas and the whole garlic cloves with their skins on. Drizzle generously with olive oil and season with salt and pepper. Roast at 220°C until the pumpkin is tender and has developed a good colour, approximately 20 minutes. Toss the cabbage with a little oil and salt, spread it over the pumpkin, and roast for approximately 4 more minutes, until the cabbage has wilted slightly. Remove everything from the oven.",
+            "2": "Blend the remaining cooked chickpeas in a high-speed blender or with a hand blender, together with approximately ¼ of the roasted pumpkin, the roasted garlic cloves squeezed out of their skins, tahini, chili, juice of ½ lemon, ½ dl water and 3 tbsp olive oil. Season with salt and pepper.",
+            "3": "Spread the pumpkin hummus onto a serving platter.",
+            "4": "Toss the grated zest and juice of 1 lemon with a couple of tablespoons of olive oil and season the marinade with plenty of salt and a good amount of pepper. Toss the roasted pumpkin pieces and chickpeas with the marinade and arrange them on top of the hummus."
+        }
+    }
+}

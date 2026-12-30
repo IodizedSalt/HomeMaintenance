@@ -1,0 +1,42 @@
+{
+    "Hodgepodge soup": {
+        "image": "/app/images/recipes/hodgepodge_soup.jpg",
+        "category": ["dinner"],
+        "cooking_time": "34 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "hodgepodge soup",
+            "hodge podge soup",
+            "vegetable curry soup",
+            "carrot spinach soup",
+            "coconut curry soup",
+            "basmati rice soup",
+            "madras curry soup"
+        ],
+        "recipe_ingredients": [
+            "400g carrots",
+            "2 onions",
+            "1 bunch of coriander (30g)",
+            "1 tbsp Madras curry paste",
+            "150g basmati rice",
+            "320g frozen leaf spinach",
+            "400ml tin of light coconut milk",
+            "4 uncooked poppadoms"
+        ],
+        "ingredients_list": [
+            "carrot",
+            "onion",
+            "coriander",
+            "madras_curry_paste",
+            "rice",
+            "spinach",
+            "coconut_milk",
+            "poppadom"
+        ],
+        "recipe_steps": {
+            "1": "Put a large shallow casserole pan on a medium-high heat. Adding to the pan as you go, along with 1 tablespoon of olive oil, wash the carrots and slice erratically nice and fine. Peel, finely chop and add the onions with a pinch of sea salt and black pepper. Cook for 10 minutes, stirring regularly. Finely chop and add the coriander stalks, reserving the leaves, followed a minute later by the curry paste, rice and frozen spinach, and cook for another 5 minutes, stirring regularly.",
+            "2": "Pour in the coconut milk and add 3 tins’ worth of water. Bring to the boil, snap the poppadoms into small pieces and stir into the soup, then cover and simmer for a final 10 minutes. Tear in the coriander leaves, season to perfection and serve."
+        }
+    }
+}

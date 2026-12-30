@@ -1,0 +1,38 @@
+{
+    "Giant Mushroom Bun": {
+        "image": "/app/images/recipes/giant_mushroom_bun.jpg",
+        "category": ["dinner"],
+        "cooking_time": "22 minutes",
+        "portion_size": "2",
+        "comments": [],
+        "keywords": [
+            "giant mushroom bun",
+            "mushroom bun",
+            "mushroom bread"
+        ],
+        "recipe_ingredients": [
+            "400g mixed mushrooms",
+            "300g self-raising flour",
+            "2 tbsp mango chutney",
+            "2 tbsp natural yoghurt",
+            "2 tbsp coconut flakes",
+            "2 limes",
+            "1 bunch of coriander (30g)",
+            "2 spring onions"
+        ],
+        "ingredients_list": [
+            "mushroom",
+            "flour",
+            "mango_chutney",
+            "yoghurt",
+            "coconut",
+            "lime",
+            "coriander",
+            "spring_onion"
+        ],
+        "recipe_steps": {
+            "1": "Put a 28cm non-stick frying pan on a medium-high heat. Trim the mushrooms, tearing up any larger ones, place in the hot pan with a little drizzle of olive oil and 50ml of water, then cover and steam for 5 minutes. Meanwhile, in a large bowl, mix the flour, a pinch of sea salt and 200ml of water together into a dough, knead for a couple of minutes, then roll out to the size of your pan.",
+            "2": "Uncover the pan, then toss in the mango chutney. Shake the mushrooms into one layer, then place the dough on top, gently tucking it in at the edges. Cover the pan again and cook on a medium heat for 5 minutes, or until puffed up and cooked through. While it cooks, put the yoghurt and half the coconut into a blender with the juice of 1 lime. Tear in most of the coriander leaves, trim, chop and add the spring onions, blitz until smooth, then season to perfection and decant into a bowl for drizzling and dunking, sprinkling the remaining coconut on top. Confidently turn out the mushroom bun, spooning over any sticky bits from the pan, sprinkle over the remaining coriander leaves and serve with lime wedges, for squeezing over."
+        }
+    }
+}

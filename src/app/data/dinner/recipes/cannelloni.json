@@ -1,0 +1,38 @@
+{
+    "Cannelloni": {
+        "image": "/app/images/recipes/cannelloni.jpg",
+        "category": ["dinner"],
+        "cooking_time": "30 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "cannelloni",
+            "cannelloni pasta",
+            "baked cannelloni"
+        ],
+        "recipe_ingredients": [
+            "4 cloves of garlic",
+            "1 tablespoon pine nuts",
+            "2 × 190g jars of chargrilled cooked aubergines",
+            "2 × 400g tins of plum tomatoes",
+            "250g spinach",
+            "250g dried cannelloni tubes",
+            "25g Parmesan cheese",
+            "125g ball of mozzarella cheese"
+        ],
+        "ingredients_list": [
+            "garlic",
+            "pine_nut",
+            "aubergine",
+            "tomato",
+            "spinach",
+            "cannelloni",
+            "parmesan",
+            "mozzarella"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 200°C. Put a large shallow casserole pan on a high heat. Peel and finely slice the garlic and place in the pan with 1 tablespoon of olive oil and the pine nuts. Stir regularly until lightly golden, then add the aubergines. Stir for a minute, then pour in the tomatoes and 1½ tins’ worth of water. Roughly chop and stir in the spinach. Bring to the boil, let it bubble away for 5 minutes, then mash it all up with a potato masher and season to perfection. Turn the heat off.",
+            "2": "Now, gently submerge each pasta tube in the sauce, making sure they’re all well covered – as they cook, they’ll suck up moisture and flavour from the sauce, creating something incredibly tasty. Finely grate over the Parmesan, tear over the mozzarella, then transfer to the oven for 20 minutes, or until golden, bubbling and the pasta is cooked through. Perfect served with a lovely fresh salad."
+        }
+    }
+}

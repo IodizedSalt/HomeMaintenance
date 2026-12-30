@@ -1,0 +1,42 @@
+{
+    "Mushroom Tofu Noodles": {
+        "image": "/app/images/recipes/mushroom_tofu_noodles.jpg",
+        "category": ["dinner"],
+        "cooking_time": "41 minutes",
+        "portion_size": "2",
+        "comments": [],
+        "keywords": [
+            "mushroom tofu noodles",
+            "tofu mushroom noodles",
+            "mushroom and tofu noodles",
+            "asian tofu noodles",
+            "oyster mushroom noodles",
+            "vermicelli rice noodles",
+            "hoisin tofu noodles"
+        ],
+        "recipe_ingredients": [
+            "280g firm tofu",
+            "300g oyster mushrooms",
+            "1 bunch of spring onions",
+            "5cm piece of ginger",
+            "1 tbsp Sichuan chilli oil",
+            "2 nests of vermicelli rice noodles",
+            "2 tbsp hoisin sauce",
+            "prawn crackers, to serve"
+        ],
+        "ingredients_list": [
+            "tofu",
+            "oyster_mushroom",
+            "spring_onion",
+            "ginger",
+            "chilli_oil",
+            "rice_noodle",
+            "hoisin_sauce",
+            "prawn_cracker"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 200°C. Cut the tofu into 8 equal-sized chunks and place in a 25cm × 35cm roasting tray with the mushrooms. Trim the spring onions, finely slice the green tops and put aside for garnish, then chop the white halves into 3cm lengths and add to the tray. Peel and finely grate in the ginger. Add 1 tablespoon each of chilli oil and olive oil, season with sea salt and black pepper, toss together well, and roast for 25 minutes. Meanwhile, scrunch the noodles and break into two serving bowls. Boil the kettle. Cover the noodles with boiling kettle water and leave for 4 minutes.",
+            "2": "Remove the tray from the oven and push everything to one side. Add the hoisin and scrape up any sticky bits, then briefly drain and stir in the noodles. Season to perfection and divide the noodles, tofu and veg between your bowls. Sprinkle over the green spring onion tops, crumble over some crackers, and serve."
+        }
+    }
+}

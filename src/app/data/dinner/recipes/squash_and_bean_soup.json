@@ -1,0 +1,39 @@
+{
+    "Squash and bean soup": {
+        "image": "/app/images/recipes/squash_and_bean_soup.jpg",
+        "category": ["dinner"],
+        "cooking_time": "50 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "squash and bean soup",
+            "butternut squash soup",
+            "borlotti bean soup",
+            "squash soup"
+        ],
+        "recipe_ingredients": [
+            "1 butternut squash (1.2kg)",
+            "2 red onions",
+            "4 cloves of garlic",
+            "2 sprigs of rosemary",
+            "400g tin of borlotti beans",
+            "1 veg or chicken stock cube",
+            "4 thick slices of sourdough bread",
+            "40g Parmesan cheese"
+        ],
+        "ingredients_list": [
+            "squash",
+            "onion",
+            "garlic",
+            "rosemary",
+            "borlotti_bean",
+            "stock_cube",
+            "bread",
+            "parmesan"
+        ],
+        "recipe_steps": {
+            "1": "Trim the squash, carefully halve lengthways and deseed, then peel and chop into 2cm dice. Place it in a large shallow casserole pan on a medium heat with 1 tablespoon of olive oil, stirring occasionally. Peel the onions and chop the same size, peel and roughly chop the garlic, and add them all to the pan. Pick and finely chop the rosemary leaves, stir into the mix, season with sea salt and black pepper, then cover and cook for 10 minutes, stirring regularly. Uncover, and cook for another 5 minutes, or until starting to get golden, stirring every now and then.",
+            "2": "Pour in the beans, juice and all, then crumble in the stock cube and add 1½ tins’ worth of water (600ml). Bring to the boil, then simmer for another 10 minutes, or until the squash is soft and you have a lovely thick soupy texture. Season to perfection. Toast the bread. Drizzle the soup and the toast with a little extra virgin olive oil, if you like. Finely grate the Parmesan over the toast, then serve."
+        }
+    }
+}

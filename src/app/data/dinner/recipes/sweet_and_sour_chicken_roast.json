@@ -1,0 +1,42 @@
+{
+    "Sweet and Sour Chicken Roast": {
+        "image": "/app/images/recipes/sweet_and_sour_chicken_roast.jpg",
+        "category": ["dinner"],
+        "cooking_time": "Prep 12 minutes, Cook 1 hour 55 minutes",
+        "portion_size": "6",
+        "comments": [],
+        "keywords": [
+            "sweet and sour chicken roast",
+            "sweet and sour roast chicken",
+            "sweet sour chicken",
+            "roast chicken with pineapple",
+            "pineapple chicken roast",
+            "chinese five spice chicken",
+            "sweet and sour chicken jamie oliver"
+        ],
+        "recipe_ingredients": [
+            "3 mixed-colour peppers",
+            "3 red onions",
+            "10 cm piece of ginger",
+            "820g tin of pineapple rings in juice",
+            "1.5kg whole chicken",
+            "1 tbsp Chinese five-spice powder",
+            "1 mug of basmati rice (300g)",
+            "3 tablespoons roasted salted peanuts"
+        ],
+        "ingredients_list": [
+            "pepper",
+            "onion",
+            "ginger",
+            "pineapple",
+            "chicken",
+            "chinese_five_spice",
+            "rice",
+            "peanut"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 180°C. Deseed the peppers, peel the onions, and chop into 3cm chunks, then chuck it all into a 25cm × 35cm roasting tray. Peel and finely chop the ginger, and add to the tray with the pineapple rings, reserving the juice. Toss it all with 2 tablespoons each of olive oil and red wine vinegar and a pinch of sea salt and black pepper. Add the chicken to the tray and coat it in all those juices, then rub it all over with the 5-spice powder. Place the tray of veg in the oven, using tongs to sit the chicken directly on the bars above the tray. Roast for 1 hour 20 minutes, or until the chicken is golden and cooked through.",
+            "2": "Move the chicken to a plate and leave to rest. Stir 1 mug of rice into the veg, then pour the reserved pineapple juice into the mug, top up with water and pour into the tray, adding an extra mug of water (600ml total liquid). Stir well, carefully cover the tray with tin foil and return to the oven for 35 minutes, or until the rice is fluffy, with 5 minutes to go, shred all the chicken meat and crispy skin off the bones, then stir through the rice and veg. Crush and scatter over the nuts, and serve."
+        }
+    }
+}

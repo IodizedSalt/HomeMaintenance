@@ -1,0 +1,42 @@
+{
+    "Rosemary Roast Chicken": {
+        "image": "/app/images/recipes/rosemary_roast_chicken.jpg",
+        "category": ["dinner"],
+        "cooking_time": "Prep 15 minutes / Cook 50 minutes",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "rosemary roast chicken",
+            "rosemary roasted chicken",
+            "roast chicken with rosemary",
+            "garlic rosemary chicken",
+            "chicken with butter beans",
+            "cider roast chicken",
+            "blue cheese chicken"
+        ],
+        "recipe_ingredients": [
+            "1 kg mixed chicken thighs & drumsticks, skin on, bone in",
+            "3 cloves of garlic",
+            "3 leeks",
+            "3 sprigs of rosemary",
+            "250 ml nice cider",
+            "400 g tin of butter beans",
+            "30 g blue cheese",
+            "3 tbsp half-fat creme fraiche"
+        ],
+        "ingredients_list": [
+            "chicken",
+            "garlic",
+            "leek",
+            "rosemary",
+            "cider",
+            "butter_bean",
+            "blue_cheese",
+            "creme_fraiche"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 180°C. Put the chicken into a large cold shallow casserole pan and place on a high heat. Fry for 10 minutes, or until golden all over, turning regularly, while you peel and finely slice the garlic, and wash, trim and very finely slice the leeks. Pick and roughly chop the rosemary leaves, then add to the pan with the garlic and leeks, season with sea salt and black pepper, mix well and cook for a couple of minutes to soften slightly. Make sure the chicken is skin side up, then pour in the cider, half-drain and add the beans, and roast for 45 minutes, or until the chicken pulls easily away from the bone.",
+            "2": "Move the pan to a medium-high heat on the hob. Bomb in little nuggets of blue cheese and add the creme fraiche. Mix well, simmer for a just few minutes, then you're ready to serve. I like it just as it is, or with a side of steamed greens."
+        }
+    }
+}

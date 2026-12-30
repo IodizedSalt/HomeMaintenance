@@ -1,0 +1,51 @@
+{
+    "Gratin Cabbage with lentils, Chanterelles and Ricotta": {
+        "image": "/app/images/recipes/gratin_cabbage_with_lentils_chanterelles_and_ricotta.jpg",
+        "category": ["dinner"],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [
+            "You can prepare this dish well in advance by baking it almost until done, taking it out of the oven, and then giving it the final ten minutes at high heat just before serving. If you want some extra colour, use the oven's grill function at the end, but keep a close eye on it so that it does not burn."
+        ],
+        "keywords": [
+            "gratin cabbage with lentils chanterelles and ricotta",
+            "cabbage gratin",
+            "lentil cabbage gratin",
+            "chanterelle gratin",
+            "ricotta cabbage",
+            "cabbage with lentils",
+            "gratin cabbage"
+        ],
+        "recipe_ingredients": [
+            "300 g chanterelles",
+            "4 slices of bread",
+            "1 clove garlic",
+            "1 pointed cabbage (approx. 500 g)",
+            "400 g cooked green, black or brown lentils (canned or home-cooked)",
+            "1 onion",
+            "½ dl olive oil",
+            "250 g ricotta",
+            "50 g Parmesan, grated",
+            "Juice and zest of 1 lemon",
+            "Salt and pepper"
+        ],
+        "ingredients_list": [
+            "chanterelle",
+            "bread",
+            "garlic",
+            "pointed_cabbage",
+            "lentils",
+            "onion",
+            "olive_oil",
+            "ricotta",
+            "parmesan",
+            "lemon",
+            "salt",
+            "black_pepper"
+        ],
+        "recipe_steps": {
+            "1": "Clean the chanterelles with a brush or rinse them briefly in cold water if necessary. Tear the bread into coarse pieces. Toast the bread and chanterelles for 4–5 minutes in a hot frying pan in olive oil together with coarsely chopped garlic.",
+            "2": "Chop the onion finely and mix it with the lentils. Cut the pointed cabbage into quarters lengthwise and place them in an ovenproof dish together with the lentils. Top with the bread and mushrooms. Season with salt and pepper. Distribute the ricotta in pieces, and top with grated hard cheese, lemon juice and lemon zest (grated or in thin strips). Place the dish in the oven at 200°C for 30 minutes, until the pointed cabbage is tender and lightly golden."
+        }
+    }
+}	

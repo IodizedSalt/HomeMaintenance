@@ -1,0 +1,43 @@
+{
+    "Sweet Red Onion Couscous Salad": {
+        "image": "/app/images/recipes/sweet_red_onion_couscous_salad.jpg",
+        "category": ["dinner"],
+        "cooking_time": "Prep 20 minutes / Cook 1 hour",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "sweet red onion couscous salad",
+            "red onion couscous salad",
+            "couscous salad",
+            "sweet onion salad"
+        ],
+        "recipe_ingredients": [
+            "3 large red onions",
+            "1 bulb of garlic",
+            "1 mug of couscous (300g)",
+            "1 bunch of fresh mint (30g)",
+            "8 green olives, stone in",
+            "2 tablespoons blanched hazelnuts",
+            "1 teaspoon sumac, plus extra for sprinkling",
+            "100g feta cheese",
+            "Olive oil",
+            "Red wine vinegar"
+        ],
+        "ingredients_list": [
+            "onion",
+            "garlic",
+            "couscous",
+            "mint",
+            "olive",
+            "hazelnut",
+            "sumac",
+            "feta",
+            "olive_oil",
+            "red_wine_vinegar"
+        ],
+        "recipe_steps": {
+            "1": "Preheat the oven to 180°C. Peel the onions and halve across the middle, place in a roasting tray with the whole unpeeled garlic bulb and toss with 1 tablespoon each of olive oil and red wine vinegar. Season with sea salt and black pepper, add a splash of water and arrange the onions cut side up. Roast on the top shelf of the oven for 1 hour, or until beautifully soft and sweet.",
+            "2": "Boil the kettle. Remove the soft onions and garlic to your board, and scatter the couscous into the tray. Roughly chop and add the mint leaves, reserving a few pretty ones for garnish, then stir in 2 mugs of boiling kettle water (600ml), scraping up the sticky bits from the base of the tray. Leave aside for 10 minutes while you squeeze the soft garlic flesh out of the skins and gently pull the onion rings apart. Squash, destone and tear up the olives. Roughly chop the hazelnuts and – on the board – toss it all with the sumac. Serve in the tray or on a platter – simply fluff up the couscous, pile the dressed sweet red onions on top, crumble over the feta, sprinkle with the reserved mint, and finish with an extra dusting of sumac and a little drizzle of extra virgin olive oil, if you like. Toss together, and tuck in."
+        }
+    }
+}

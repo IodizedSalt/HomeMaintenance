@@ -1,0 +1,62 @@
+{
+    "Minestrone with celery, beans and brussels sprouts": {
+        "image": "/app/images/recipes/minestrone_with_celery_beans_and_brussels_sprouts.jpg",
+        "category": ["dinner"],
+        "cooking_time": "",
+        "portion_size": "4",
+        "comments": [],
+        "keywords": [
+            "minestrone with celery beans and brussels sprouts",
+            "minestrone",
+            "minestrone soup",
+            "celery minestrone",
+            "bean minestrone",
+            "brussels sprouts soup",
+            "minestrone with beans"
+        ],
+        "recipe_ingredients": [
+            "200 g onions",
+            "2 cloves garlic",
+            "250 g carrots",
+            "200 g celery",
+            "3–4 tbsp olive oil",
+            "1 tbsp tomato puree",
+            "1 tsp chili powder",
+            "2 sprigs rosemary",
+            "4 sage leaves",
+            "½ tsp fennel seeds",
+            "1 liter vegetable stock",
+            "200 g brussels sprouts",
+            "100 g pasta, e.g. small orecchiette",
+            "450 g cooked cannellini beans or other white beans (canned or home-cooked)",
+            "Salt and pepper",
+            "Apple cider vinegar",
+            "1 handful parsley"
+        ],
+        "ingredients_list": [
+            "onion",
+            "garlic",
+            "carrot",
+            "celery",
+            "olive_oil",
+            "tomato_puree",
+            "chili_powder",
+            "rosemary",
+            "sage",
+            "fennel_seed",
+            "vegetable_stock",
+            "brussels_sprout",
+            "pasta",
+            "cannellini_beans",
+            "salt",
+            "black_pepper",
+            "apple_cider_vinegar",
+            "parsley"
+        ],
+        "recipe_steps": {
+            "1": "Peel the onions, garlic and carrots. Coarsely chop the onions, garlic, carrots and celery. Fry them in olive oil in a pot over low heat for at least 15 minutes, preferably longer, together with the tomato purée and chili powder. Make sure the vegetables do not get too hot but slowly become golden and caramelized.",
+            "2": "Add the rosemary, sage, fennel seeds and stock, and let everything simmer for the first 30 minutes. Cut the brussels sprouts into quarters, add the brussels sprouts, pasta and beans to the soup, and let it simmer for another 10 minutes.",
+            "3": "Season the soup with salt, pepper and vinegar. Rinse the parsley and chop it coarsely. Sprinkle it over the soup immediately before serving."
+        }
+    }
+}
