@@ -42,15 +42,25 @@ const recipeUtil = {
 
         });
     },
-
     removeComment: function (recipeFile, commentIndex) {
 
+        commentIndex = Number(commentIndex);
+    
+        if (!recipeFile || !Number.isInteger(commentIndex) || commentIndex < 0) {
+            console.error("Invalid recipe file or comment index:", recipeFile, commentIndex);
+            alert("Invalid comment reference. Nothing was deleted.");
+            return;
+        }
+    
         if (!confirm("Are you sure you want to remove this comment?")) {
             return;
         }
     
+        console.log("Removing comment from", recipeFile, "at index", commentIndex);
+    
         fetch("/routes/dinner/recipe/comment/" + recipeFile + "/" + commentIndex, {
-            method: "DELETE"
+            method: "DELETE",
+            cache: "no-store"
         })
         .then(function (response) {
     
