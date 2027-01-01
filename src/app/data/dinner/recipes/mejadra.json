@@ -1,12 +1,13 @@
 {
-    "Mejadra":{
+    "Mejadra": {
         "image": "/app//data/dinner/img/mejadra.jpg",
-        "category": ["dinner"],
+        "category": [
+            "dinner"
+        ],
         "cooking_time": "??",
         "portion_size": "??",
         "comments": [],
-        "keywords":
-        [
+        "keywords": [
             "mejadra",
             "meajadra",
             "majadra",
@@ -16,7 +17,7 @@
             "medara",
             "madara"
         ],
-        "recipe_ingredients":[
+        "recipe_ingredients": [
             "250 g brown or green lentils",
             "4 onions (about 700 g before peeling)",
             "3 tbsp wheat flour",
@@ -32,8 +33,7 @@
             "3½ dl water",
             "Salt and black pepper"
         ],
-        "ingredients_list":
-        [
+        "ingredients_list": [
             "lentils",
             "onion",
             "flour",
@@ -48,8 +48,7 @@
             "sugar",
             "water"
         ],
-        "recipe_steps":
-        {
+        "recipe_steps": {
             "1": "Rinse the lentils and place them in a saucepan with plenty of water.",
             "2": "Bring to a boil and simmer for 12–15 minutes, until tender but not falling apart. Drain and set aside.",
             "3": "Peel the onions and slice them thinly.",
@@ -60,13 +59,13 @@
             "8": "Repeat with the remaining onions.",
             "9": "Wipe out the saucepan, leaving a little oil behind.",
             "10": "Add the cumin and coriander seeds and cook over medium heat for 1–2 minutes, stirring, until fragrant.",
-            "11":"Add the rice, olive oil, turmeric, allspice, cinnamon, sugar, ½ tsp salt, and a generous amount of black pepper.",
-            "12":"Stir well to coat the rice with the spices.",
-            "13":"Add the cooked lentils and 3½ dl water.",
-            "14":"Bring to a boil, cover, and simmer over very low heat for 15 minutes.",
-            "15":"Remove from the heat, lift the lid, place a clean kitchen towel over the pot, replace the lid, and let stand for 10 minutes.",
-            "16":"Gently fold half of the fried onions into the rice and lentils.",
-            "17":"Transfer to a serving dish and top with the remaining fried onions."
+            "11": "Add the rice, olive oil, turmeric, allspice, cinnamon, sugar, ½ tsp salt, and a generous amount of black pepper.",
+            "12": "Stir well to coat the rice with the spices.",
+            "13": "Add the cooked lentils and 3½ dl water.",
+            "14": "Bring to a boil, cover, and simmer over very low heat for 15 minutes.",
+            "15": "Remove from the heat, lift the lid, place a clean kitchen towel over the pot, replace the lid, and let stand for 10 minutes.",
+            "16": "Gently fold half of the fried onions into the rice and lentils.",
+            "17": "Transfer to a serving dish and top with the remaining fried onions."
         }
     }
 }
